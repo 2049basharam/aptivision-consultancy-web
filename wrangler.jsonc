@@ -27,7 +27,7 @@
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://www.aptivisionconsultancy.com",
     "EMAIL_FROM": "consult@aptivisionconsultancy.com",
-    "EMAIL_NOTIFY_TO": "Rakshith@aptivisiontechnologies.com",
+    "EMAIL_NOTIFY_TO": "basha.s@aptivisiontechnologies.com",
     "SUPABASE_STORAGE_BUCKET": "aptivision-uploads"
   }
 }
