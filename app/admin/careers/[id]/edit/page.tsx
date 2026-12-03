@@ -33,16 +33,16 @@ export default async function AdminEditCareerPage({
     <div className="space-y-6">
       <div className="flex items-center justify-between gap-4">
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#4A0FA6]">
+          <p className="font-mono text-xs uppercase tracking-[0.16em] text-brand font-semibold">
             Edit Internal Vacancy
           </p>
-          <h1 className="mt-1 font-serif text-3xl font-semibold text-[#160A2E]">
+          <h1 className="mt-1 font-editorial text-3xl font-semibold text-ink">
             {job.title}
           </h1>
         </div>
         <Link
           href="/admin/careers"
-          className="text-sm font-medium text-[#5A516D] hover:text-[#4A0FA6]"
+          className="text-sm font-semibold text-ink-secondary hover:text-brand"
         >
           &larr; Back to Vacancies
         </Link>

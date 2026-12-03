@@ -29,6 +29,8 @@ export default async function AdminEnquiriesPage() {
     jobTitle: row.jobTitle,
     phone: row.phone,
     projectScope: row.projectScope,
+    hasAttachment: Boolean(row.attachmentObjectKey),
+    attachmentFilename: row.attachmentFilename,
     status: row.status,
     createdAt: new Date(row.createdAt).toISOString(),
   }));
@@ -36,15 +38,15 @@ export default async function AdminEnquiriesPage() {
   return (
     <div className="space-y-6">
       <div>
-        <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#4A0FA6]">
+        <p className="font-mono text-xs uppercase tracking-[0.16em] text-brand font-semibold">
           B2B Lead Pipeline
         </p>
-        <h1 className="mt-1 font-serif text-3xl font-semibold text-[#160A2E]">
+        <h1 className="mt-1 font-editorial text-3xl font-semibold text-ink">
           Client Consultation Enquiries
         </h1>
-        <p className="mt-1 text-sm text-[#5A516D]">
+        <p className="mt-1 text-sm text-ink-secondary">
           All employer enquiries submitted through /contact are persisted here
-          with corporate-domain qualification flags.
+          with corporate-domain qualification and attached RFP/JD briefs.
         </p>
       </div>
 

@@ -150,9 +150,13 @@ test.describe("Aptivision Consultancy E2E", () => {
     expect(download.suggestedFilename()).toContain("karthik_cv");
 
     await page.getByRole("button", { name: /Anonymize \(DPDP\)/i }).click();
+    await page.getByRole("button", { name: /Confirm Erase PII/i }).click();
     await expect(page.getByText("[Anonymized under DPDP]")).toBeVisible({
       timeout: 10_000,
     });
+
+    await page.goto("/admin/applications", { waitUntil: "networkidle" });
+    await expect(page.getByText("[Anonymized under DPDP]").first()).toBeVisible();
 
     // Archive vacancy & confirm it disappears from public /careers
     await page.goto("/admin/careers");

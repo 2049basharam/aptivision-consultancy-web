@@ -56,20 +56,20 @@ export default async function AdminCareerApplicationsPage({
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#4A0FA6]">
+          <p className="font-mono text-xs uppercase tracking-[0.16em] text-brand font-semibold">
             Candidate Submissions
           </p>
-          <h1 className="mt-1 font-serif text-3xl font-semibold text-[#160A2E]">
+          <h1 className="mt-1 font-editorial text-3xl font-semibold text-ink">
             {job.title}
           </h1>
-          <p className="mt-1 text-sm text-[#5A516D]">
-            {job.department} · {job.location} · {serialized.length} application(s)
+          <p className="mt-1 text-sm text-ink-secondary">
+            {job.department} &middot; {job.location} &middot; {serialized.length} application(s)
           </p>
         </div>
 
         <Link
           href="/admin/careers"
-          className="text-sm font-medium text-[#5A516D] hover:text-[#4A0FA6]"
+          className="text-sm font-semibold text-ink-secondary hover:text-brand"
         >
           &larr; Back to Vacancies
         </Link>

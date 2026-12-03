@@ -47,13 +47,13 @@ export default async function AdminCareersPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#4A0FA6]">
+          <p className="font-mono text-xs uppercase tracking-[0.16em] text-brand font-semibold">
             Internal Hiring Only
           </p>
-          <h1 className="mt-1 font-serif text-3xl font-semibold text-[#160A2E]">
+          <h1 className="mt-1 font-editorial text-3xl font-semibold text-ink">
             Internal Vacancies
           </h1>
-          <p className="mt-1 text-sm text-[#5A516D]">
+          <p className="mt-1 text-sm text-ink-secondary">
             Publish, unpublish, edit, or archive roles for Aptivision
             Consultancy&apos;s own team.
           </p>
@@ -61,7 +61,7 @@ export default async function AdminCareersPage() {
 
         <Link
           href="/admin/careers/new"
-          className="rounded-lg bg-[#160A2E] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#4A0FA6]"
+          className="rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-hover"
         >
           + Create Vacancy
         </Link>

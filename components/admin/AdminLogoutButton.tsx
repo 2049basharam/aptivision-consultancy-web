@@ -23,7 +23,7 @@ export function AdminLogoutButton() {
       type="button"
       onClick={handleLogout}
       disabled={busy}
-      className="rounded-md border border-[#E7E2F0] bg-white px-3 py-1.5 text-xs font-medium text-[#160A2E] transition hover:border-[#4A0FA6] hover:text-[#4A0FA6] disabled:opacity-60"
+      className="cursor-pointer rounded-md border border-hairline-strong bg-surface px-3 py-1.5 text-xs font-semibold text-ink transition hover:border-brand hover:text-brand disabled:opacity-60"
     >
       {busy ? "Signing out..." : "Sign out"}
     </button>
