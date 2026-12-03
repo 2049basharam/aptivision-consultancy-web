@@ -439,29 +439,44 @@ export default function HomePage() {
 
       {/* 7. Answer-Engine FAQ Section (AEO) */}
       <section className="border-t border-hairline bg-surface">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-8">
-          <div className="max-w-2xl space-y-2">
-            <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
-              Common Executive Questions
-            </p>
-            <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
-              Engagement Scope, Geography &amp; Governance
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {HOME_FAQS.map((faq) => (
-              <details
-                key={faq.q}
-                className="group border border-hairline rounded-xl bg-canvas p-5"
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-4 space-y-3 lg:sticky lg:top-24">
+              <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+                Common Executive Questions
+              </p>
+              <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
+                Engagement Scope, Geography &amp; Governance
+              </h2>
+              <p className="text-sm text-ink-secondary leading-relaxed">
+                Direct answers on our core B2B practices, entity separation, compliance standards,
+                and candidate-protection rules.
+              </p>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline pt-1"
               >
-                <summary className="font-semibold text-sm text-ink cursor-pointer list-none flex items-start justify-between gap-4">
-                  <span>{faq.q}</span>
-                  <span className="faq-plus font-mono text-brand text-base leading-none shrink-0">+</span>
-                </summary>
-                <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{faq.a}</p>
-              </details>
-            ))}
+                <span>Speak With an Advisor</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+
+            <div className="lg:col-span-8 space-y-3">
+              {HOME_FAQS.map((faq) => (
+                <details
+                  key={faq.q}
+                  className="group border border-hairline rounded-xl bg-canvas p-5"
+                >
+                  <summary className="font-semibold text-sm text-ink cursor-pointer list-none flex items-start justify-between gap-4">
+                    <span>{faq.q}</span>
+                    <span className="faq-plus font-mono text-brand text-base leading-none shrink-0">
+                      +
+                    </span>
+                  </summary>
+                  <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{faq.a}</p>
+                </details>
+              ))}
+            </div>
           </div>
         </div>
       </section>
