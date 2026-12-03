@@ -11,7 +11,10 @@ export function buildPageMetadata(params: {
 }): Metadata {
   const fullTitle =
     params.absoluteTitle || `${params.title} | ${siteConfig.name}`;
-  const ogImage = `${siteConfig.siteUrl}/brand/aptivision-og.png`;
+  const ogAlt =
+    params.title === siteConfig.name
+      ? `${siteConfig.name} — HR Advisory & Talent Acquisition`
+      : `${siteConfig.name} — ${params.title}`;
 
   return {
     title: params.absoluteTitle ? { absolute: params.absoluteTitle } : params.title,
@@ -20,17 +23,18 @@ export function buildPageMetadata(params: {
     openGraph: {
       type: params.type ?? "website",
       locale: "en_IN",
-      url: `${siteConfig.siteUrl}${params.path === "/" ? "" : params.path}`,
+      url: params.path,
       siteName: siteConfig.name,
       title: fullTitle,
       description: params.description,
       ...(params.publishedTime ? { publishedTime: params.publishedTime } : {}),
       images: [
         {
-          url: ogImage,
+          url: "/brand/aptivision-og.png",
+          type: "image/png",
           width: 1200,
           height: 630,
-          alt: `${siteConfig.name} — ${params.title}`,
+          alt: ogAlt,
         },
       ],
     },
@@ -38,7 +42,7 @@ export function buildPageMetadata(params: {
       card: "summary_large_image",
       title: fullTitle,
       description: params.description,
-      images: [ogImage],
+      images: ["/brand/aptivision-og.png"],
     },
   };
 }

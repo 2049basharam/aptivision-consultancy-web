@@ -1,47 +1,81 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
-export const metadata: Metadata = {
-  metadataBase: new URL(siteConfig.siteUrl),
-  title: {
-    default: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
-    template: "%s | Aptivision Consultancy",
-  },
-  description:
-    "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
-  icons: {
-    icon: "/brand/aptivision-icon.svg",
-    apple: "/brand/aptivision-consultancy-logo.png",
-  },
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    url: siteConfig.siteUrl,
-    siteName: siteConfig.name,
-    title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+async function resolveMetadataBaseOrigin(): Promise<string> {
+  try {
+    const reqHeaders = await headers();
+    const rawHost = (
+      reqHeaders.get("x-forwarded-host") ||
+      reqHeaders.get("host") ||
+      ""
+    )
+      .split(",")[0]
+      .trim()
+      .toLowerCase()
+      .replace(/:\d+$/, "");
+
+    if (rawHost.endsWith(".workers.dev")) {
+      return `https://${rawHost}`;
+    }
+    if (
+      rawHost === "aptivisionconsultancy.com" ||
+      rawHost === "www.aptivisionconsultancy.com"
+    ) {
+      return `https://${rawHost}`;
+    }
+  } catch {
+    // Fallback during static analysis/build without request headers
+  }
+  return siteConfig.siteUrl;
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const origin = await resolveMetadataBaseOrigin();
+
+  return {
+    metadataBase: new URL(origin),
+    title: {
+      default: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+      template: "%s | Aptivision Consultancy",
+    },
     description:
       "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
-    images: [
-      {
-        url: "/brand/aptivision-og.png",
-        width: 1200,
-        height: 630,
-        alt: "Aptivision Consultancy — HR Advisory & Talent Acquisition",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
-    description:
-      "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
-    images: ["/brand/aptivision-og.png"],
-  },
-};
+    icons: {
+      icon: "/brand/aptivision-icon.svg",
+      apple: "/brand/aptivision-consultancy-logo.png",
+    },
+    alternates: {
+      canonical: "/",
+    },
+    openGraph: {
+      type: "website",
+      locale: "en_IN",
+      url: "/",
+      siteName: siteConfig.name,
+      title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+      description:
+        "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+      images: [
+        {
+          url: "/brand/aptivision-og.png",
+          type: "image/png",
+          width: 1200,
+          height: 630,
+          alt: "Aptivision Consultancy — HR Advisory & Talent Acquisition",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+      description:
+        "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+      images: ["/brand/aptivision-og.png"],
+    },
+  };
+}
 
 export default function RootLayout({
   children,

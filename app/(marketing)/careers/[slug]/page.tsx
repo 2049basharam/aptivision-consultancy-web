@@ -8,6 +8,7 @@ import { getDb } from "@/db";
 import { internalJobs } from "@/db/schema";
 import { siteConfig } from "@/config/site";
 import { CareerApplyForm } from "@/components/forms/CareerApplyForm";
+import { buildPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -26,11 +27,11 @@ export async function generateMetadata({
 
   const job = rows[0];
   if (!job) return {};
-  return {
+  return buildPageMetadata({
     title: `${job.title} — Internal Careers`,
     description: job.summary,
-    alternates: { canonical: `/careers/${job.slug}` },
-  };
+    path: `/careers/${job.slug}`,
+  });
 }
 
 export default async function CareerDetailPage({
