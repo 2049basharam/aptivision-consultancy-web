@@ -12,6 +12,25 @@ export function generateStaticParams() {
   return INDUSTRY_VERTICALS.map((i) => ({ slug: i.slug }));
 }
 
+const INDUSTRY_IMAGES: Record<string, { src: string; alt: string }> = {
+  "global-capability-centers": {
+    src: "/images/gcc-engineering-studio.webp",
+    alt: "Global Capability Center engineering collaboration in India",
+  },
+  "technology-saas": {
+    src: "/images/gcc-engineering-studio.webp",
+    alt: "Technology and SaaS engineering team collaborating",
+  },
+  "bfsi-fintech": {
+    src: "/images/executive-advisory.webp",
+    alt: "Financial services and FinTech advisory boardroom",
+  },
+  "engineering-manufacturing": {
+    src: "/images/campus-hyderabad.webp",
+    alt: "Modern industrial and engineering enterprise campus",
+  },
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -71,31 +90,46 @@ export default async function IndustryDetailPage({
       />
 
       <section className="border-b border-hairline bg-canvas">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-6">
-          <div className="flex items-center gap-2 text-xs font-mono text-ink-muted">
-            <Link href="/industries" className="hover:text-brand">
-              Industries
-            </Link>
-            <span>/</span>
-            <span className="text-brand font-semibold">{industry.shortName}</span>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <div className="flex items-center gap-2 text-xs font-mono text-ink-muted">
+              <Link href="/industries" className="hover:text-brand">
+                Industries
+              </Link>
+              <span>/</span>
+              <span className="text-brand font-semibold">{industry.shortName}</span>
+            </div>
+
+            <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink leading-[1.14]">
+              {industry.h1}
+            </h1>
+            <p className="text-lg text-ink-secondary leading-relaxed">
+              {industry.summary}
+            </p>
+
+            <div className="pt-2">
+              <Link
+                href={`/contact?industry=${industry.slug}`}
+                className="inline-flex items-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-6 py-3.5 transition-colors"
+              >
+                <span>Discuss {industry.shortName} Hiring</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
           </div>
 
-          <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink max-w-4xl leading-[1.14]">
-            {industry.h1}
-          </h1>
-          <p className="text-lg text-ink-secondary max-w-3xl leading-relaxed">
-            {industry.summary}
-          </p>
-
-          <div className="pt-2">
-            <Link
-              href={`/contact?industry=${industry.slug}`}
-              className="inline-flex items-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-6 py-3.5 transition-colors"
-            >
-              <span>Discuss {industry.shortName} Hiring</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
+          {INDUSTRY_IMAGES[industry.slug] ? (
+            <div className="lg:col-span-5">
+              <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+                <img
+                  src={INDUSTRY_IMAGES[industry.slug].src}
+                  alt={INDUSTRY_IMAGES[industry.slug].alt}
+                  className="w-full h-full object-cover"
+                  fetchPriority="high"
+                />
+              </div>
+            </div>
+          ) : null}
         </div>
       </section>
 

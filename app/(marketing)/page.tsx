@@ -117,53 +117,63 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="bg-surface border border-hairline rounded-xl p-6 sm:p-8 space-y-6">
-                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 border-b border-hairline pb-4">
-                  <span className="font-mono text-xs uppercase tracking-[0.1em] text-ink-muted font-semibold">
-                    Operating Standard
-                  </span>
-                  <span className="font-mono text-xs font-semibold text-brand">
-                    Hyderabad &bull; Pan-India &bull; Global
-                  </span>
+              <div className="bg-surface border border-hairline rounded-xl overflow-hidden">
+                <div className="aspect-[16/9] w-full bg-surface-tint border-b border-hairline">
+                  <img
+                    src="/images/campus-hyderabad.webp"
+                    alt="Modern glass corporate courtyard in Hyderabad Financial District"
+                    className="w-full h-full object-cover"
+                    fetchPriority="high"
+                  />
                 </div>
-
-                <div className="space-y-4">
-                  <div className="flex items-start gap-3">
-                    <Building2 className="w-5 h-5 text-brand shrink-0 mt-0.5" />
-                    <div>
-                      <div className="text-sm font-semibold text-ink">
-                        Built for Enterprises &amp; India GCCs
-                      </div>
-                      <p className="text-sm text-ink-secondary mt-0.5">
-                        Dedicated search, Project RPO pods, and advisory tailored for R&amp;D and
-                        product hubs.
-                      </p>
-                    </div>
+                <div className="p-6 sm:p-7 space-y-5">
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 border-b border-hairline pb-4">
+                    <span className="font-mono text-xs uppercase tracking-[0.1em] text-ink-muted font-semibold">
+                      Operating Standard
+                    </span>
+                    <span className="font-mono text-xs font-semibold text-brand">
+                      Hyderabad &bull; Pan-India &bull; Global
+                    </span>
                   </div>
 
-                  <div className="flex items-start gap-3">
-                    <ShieldCheck className="w-5 h-5 text-brand shrink-0 mt-0.5" />
-                    <div>
-                      <div className="text-sm font-semibold text-ink">
-                        2026 Labour Codes &amp; DPDP Alignment
+                  <div className="space-y-4">
+                    <div className="flex items-start gap-3">
+                      <Building2 className="w-5 h-5 text-brand shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-sm font-semibold text-ink">
+                          Built for Enterprises &amp; India GCCs
+                        </div>
+                        <p className="text-sm text-ink-secondary mt-0.5">
+                          Dedicated search, Project RPO pods, and advisory tailored for R&amp;D and
+                          product hubs.
+                        </p>
                       </div>
-                      <p className="text-sm text-ink-secondary mt-0.5">
-                        Explicit candidate consent hygiene and statutory readiness baked into every
-                        mandate.
-                      </p>
                     </div>
-                  </div>
 
-                  <div className="flex items-start gap-3">
-                    <Clock className="w-5 h-5 text-brand shrink-0 mt-0.5" />
-                    <div>
-                      <div className="text-sm font-semibold text-ink">
-                        1-Business-Day Practice-Lead Response
+                    <div className="flex items-start gap-3">
+                      <ShieldCheck className="w-5 h-5 text-brand shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-sm font-semibold text-ink">
+                          2026 Labour Codes &amp; DPDP Alignment
+                        </div>
+                        <p className="text-sm text-ink-secondary mt-0.5">
+                          Explicit candidate consent hygiene and statutory readiness baked into every
+                          mandate.
+                        </p>
                       </div>
-                      <p className="text-sm text-ink-secondary mt-0.5">
-                        Direct principal accountability across IST, UK/EU, and US time-zone
-                        overlaps.
-                      </p>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <Clock className="w-5 h-5 text-brand shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-sm font-semibold text-ink">
+                          1-Business-Day Practice-Lead Response
+                        </div>
+                        <p className="text-sm text-ink-secondary mt-0.5">
+                          Direct principal accountability across IST, UK/EU, and US time-zone
+                          overlaps.
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -330,22 +340,36 @@ export default function HomePage() {
       {/* 5. How We Work */}
       <section className="border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <div className="max-w-2xl space-y-2">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-4">
               <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
                 Delivery Methodology
               </p>
               <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
                 How Aptivision Delivers Calibrated Talent Decisions
               </h2>
+              <p className="text-sm sm:text-base text-ink-secondary leading-relaxed max-w-2xl">
+                Every engagement starts with technical scope alignment, compensation benchmarking, and
+                1-page calibrated candidate dossiers before formal interviewing begins.
+              </p>
+              <Link
+                href="/approach"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline pt-1"
+              >
+                <span>Explore Our Approach</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
-            <Link
-              href="/approach"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
-            >
-              <span>Explore Our Approach</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="lg:col-span-5">
+              <div className="aspect-[16/9] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+                <img
+                  src="/images/executive-advisory.webp"
+                  alt="Senior executive advisors reviewing talent strategy in boardroom"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

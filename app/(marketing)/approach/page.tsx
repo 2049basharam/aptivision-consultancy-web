@@ -39,26 +39,38 @@ export default function ApproachPage() {
   return (
     <>
       <section className="border-b border-hairline bg-canvas">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-6">
-          <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
-            Our Approach
-          </p>
-          <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink max-w-4xl leading-[1.14]">
-            A Disciplined, Transparent Standard for Talent and Workforce Decisions
-          </h1>
-          <p className="text-lg text-ink-secondary max-w-3xl leading-relaxed">
-            Hiring failures rarely stem from a lack of resumes; they stem from unclear role
-            calibration, unstructured interviews, and overlooked compliance risks. Our methodology
-            brings consulting rigor to every stage of talent delivery.
-          </p>
-          <div className="pt-2">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-6 py-3.5 transition-colors"
-            >
-              <span>Work With Us</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+              Our Approach
+            </p>
+            <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink leading-[1.14]">
+              A Disciplined, Transparent Standard for Talent and Workforce Decisions
+            </h1>
+            <p className="text-lg text-ink-secondary leading-relaxed">
+              Hiring failures rarely stem from a lack of resumes; they stem from unclear role
+              calibration, unstructured interviews, and overlooked compliance risks. Our methodology
+              brings consulting rigor to every stage of talent delivery.
+            </p>
+            <div className="pt-2">
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-6 py-3.5 transition-colors"
+              >
+                <span>Work With Us</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+              <img
+                src="/images/campus-hyderabad.webp"
+                alt="Architectural corporate courtyard reflecting structured advisory standards"
+                className="w-full h-full object-cover"
+                fetchPriority="high"
+              />
+            </div>
           </div>
         </div>
       </section>

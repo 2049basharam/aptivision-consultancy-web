@@ -17,17 +17,29 @@ export default function IndustriesOverviewPage() {
   return (
     <>
       <section className="border-b border-hairline bg-canvas">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-6">
-          <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
-            Industries Served
-          </p>
-          <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink max-w-4xl leading-[1.14]">
-            Domain-Focused Workforce Expertise Across Core Growth Sectors
-          </h1>
-          <p className="text-lg text-ink-secondary max-w-3xl leading-relaxed">
-            Different industries face distinct regulatory, technical, and leadership bottlenecks.
-            Our vertical practices align domain knowledge with structured talent mapping.
-          </p>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+              Industries Served
+            </p>
+            <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink leading-[1.14]">
+              Domain-Focused Workforce Expertise Across Core Growth Sectors
+            </h1>
+            <p className="text-lg text-ink-secondary leading-relaxed">
+              Different industries face distinct regulatory, technical, and leadership bottlenecks.
+              Our vertical practices align domain knowledge with structured talent mapping.
+            </p>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+              <img
+                src="/images/gcc-engineering-studio.webp"
+                alt="Software engineering and product leadership collaboration in modern studio"
+                className="w-full h-full object-cover"
+                fetchPriority="high"
+              />
+            </div>
+          </div>
         </div>
       </section>
 

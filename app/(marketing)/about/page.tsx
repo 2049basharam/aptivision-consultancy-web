@@ -133,6 +133,15 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-8">
+            <div className="aspect-[16/9] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+              <img
+                src="/images/consulting-library.webp"
+                alt="Aptivision Consultancy practice lounge and advisory space"
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
+            </div>
+
             <div className="space-y-3">
                 <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
                   Governance &amp; Independent Practice Charter

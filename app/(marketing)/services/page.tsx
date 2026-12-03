@@ -17,26 +17,38 @@ export default function ServicesOverviewPage() {
   return (
     <>
       <section className="border-b border-hairline bg-canvas">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-6">
-          <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
-            Services Portfolio
-          </p>
-          <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink max-w-4xl leading-[1.14]">
-            Workforce Solutions Engineered for Accountability and Speed
-          </h1>
-          <p className="text-lg text-ink-secondary max-w-3xl leading-relaxed">
-            Whether you are filling a single strategic leadership mandate, scaling a new Global
-            Capability Center, or aligning HR policies with evolving Indian labour regulations, our
-            engagements are structured around clear deliverables and measurable outcomes.
-          </p>
-          <div className="pt-2">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-6 py-3.5 transition-colors"
-            >
-              <span>Discuss Your Requirements</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+              Services Portfolio
+            </p>
+            <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink leading-[1.14]">
+              Workforce Solutions Engineered for Accountability and Speed
+            </h1>
+            <p className="text-lg text-ink-secondary leading-relaxed">
+              Whether you are filling a single strategic leadership mandate, scaling a new Global
+              Capability Center, or aligning HR policies with evolving Indian labour regulations, our
+              engagements are structured around clear deliverables and measurable outcomes.
+            </p>
+            <div className="pt-2">
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-6 py-3.5 transition-colors"
+              >
+                <span>Discuss Your Requirements</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+              <img
+                src="/images/executive-advisory.webp"
+                alt="Executive talent strategy consultation session"
+                className="w-full h-full object-cover"
+                fetchPriority="high"
+              />
+            </div>
           </div>
         </div>
       </section>

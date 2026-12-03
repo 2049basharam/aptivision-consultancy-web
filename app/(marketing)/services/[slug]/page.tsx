@@ -12,6 +12,25 @@ export function generateStaticParams() {
   return SERVICE_PILLARS.map((s) => ({ slug: s.slug }));
 }
 
+const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
+  "talent-acquisition": {
+    src: "/images/executive-advisory.webp",
+    alt: "Executive search advisors evaluating leadership shortlists",
+  },
+  "rpo-gcc-hiring": {
+    src: "/images/gcc-engineering-studio.webp",
+    alt: "India Global Capability Center software engineering studio collaboration",
+  },
+  "specialized-staffing": {
+    src: "/images/gcc-engineering-studio.webp",
+    alt: "Specialist engineering and technology project team in studio",
+  },
+  "hr-advisory": {
+    src: "/images/consulting-library.webp",
+    alt: "Calm HR consulting advisory practice workspace",
+  },
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -166,6 +185,17 @@ export default async function ServiceDetailPage({
 
           {/* Right Execution Workflow & Deliverables */}
           <div className="lg:col-span-8 space-y-12">
+            {SERVICE_IMAGES[service.slug] ? (
+              <div className="aspect-[16/9] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+                <img
+                  src={SERVICE_IMAGES[service.slug].src}
+                  alt={SERVICE_IMAGES[service.slug].alt}
+                  className="w-full h-full object-cover"
+                  fetchPriority="high"
+                />
+              </div>
+            ) : null}
+
             <div className="space-y-4">
               <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
                 Core Deliverables

@@ -37,33 +37,46 @@ export default async function CareersPage() {
   return (
     <>
       <section className="border-b border-hairline bg-canvas">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-6">
-          <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
-            Internal Careers
-          </p>
-          <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink max-w-3xl leading-[1.14]">
-            Careers at Aptivision Consultancy
-          </h1>
-          <p className="text-lg text-ink-secondary max-w-3xl leading-relaxed">
-            Join our consulting, delivery, and operations team in Hyderabad and across India. Below
-            are current internal openings with Aptivision Consultancy.
-          </p>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+              Internal Careers
+            </p>
+            <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink leading-[1.14]">
+              Careers at Aptivision Consultancy
+            </h1>
+            <p className="text-lg text-ink-secondary leading-relaxed">
+              Join our consulting, delivery, and operations team in Hyderabad and across India. Below
+              are current internal openings with Aptivision Consultancy.
+            </p>
 
-          {/* Explicit Scope Boundary Notice */}
-          <div className="flex items-start gap-3 p-4 rounded-lg bg-surface-tint border border-hairline max-w-3xl text-sm text-ink-secondary">
-            <Info className="w-5 h-5 text-brand shrink-0 mt-0.5" />
-            <div>
-              <strong className="text-ink">Looking to hire talent for your organization?</strong>{" "}
-              Visit{" "}
-              <Link href="/services" className="text-brand font-semibold underline">
-                Our Services
-              </Link>{" "}
-              or{" "}
-              <Link href="/contact" className="text-brand font-semibold underline">
-                Request a Consultation
-              </Link>
-              . The vacancies listed here are strictly internal roles to join Aptivision&rsquo;s own
-              team. We do not operate a public client job board.
+            {/* Explicit Scope Boundary Notice */}
+            <div className="flex items-start gap-3 p-4 rounded-lg bg-surface-tint border border-hairline text-sm text-ink-secondary">
+              <Info className="w-5 h-5 text-brand shrink-0 mt-0.5" />
+              <div>
+                <strong className="text-ink">Looking to hire talent for your organization?</strong>{" "}
+                Visit{" "}
+                <Link href="/services" className="text-brand font-semibold underline">
+                  Our Services
+                </Link>{" "}
+                or{" "}
+                <Link href="/contact" className="text-brand font-semibold underline">
+                  Request a Consultation
+                </Link>
+                . The vacancies listed here are strictly internal roles to join Aptivision&rsquo;s own
+                team. We do not operate a public client job board.
+              </div>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5">
+            <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
+              <img
+                src="/images/consulting-library.webp"
+                alt="Calm modern consulting workspace interior at Aptivision Consultancy"
+                className="w-full h-full object-cover"
+                fetchPriority="high"
+              />
             </div>
           </div>
         </div>
