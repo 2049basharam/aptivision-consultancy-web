@@ -3,13 +3,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ShieldCheck, CheckCircle2 } from "lucide-react";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Our Approach & Hiring Methodology",
   description:
     "How Aptivision Consultancy delivers calibrated shortlists, structured competency validation, and DPDP-compliant workforce operations.",
-  alternates: { canonical: "/approach" },
-};
+  path: "/approach",
+});
 
 const OPERATING_PRINCIPLES = [
   {

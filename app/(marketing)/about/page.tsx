@@ -5,17 +5,43 @@ import { ArrowRight, ExternalLink, MapPin, Mail, Phone, ShieldCheck } from "luci
 import { siteConfig } from "@/config/site";
 import { BrandLogo } from "@/components/layout/BrandLogo";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About Aptivision Consultancy | Leadership & Governance",
+export const metadata: Metadata = buildPageMetadata({
+  title: "About Us | Leadership & Governance",
   description:
     "Learn about Aptivision Consultancy, our Hyderabad headquarters, leadership, and commitment to ethical Indian and international talent consulting.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
+  const aboutJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": `${siteConfig.siteUrl}/about#page`,
+        url: `${siteConfig.siteUrl}/about`,
+        name: "About Aptivision Consultancy",
+        about: { "@id": `${siteConfig.siteUrl}/#organization` },
+      },
+      {
+        "@type": "Person",
+        name: siteConfig.contact.founderName,
+        jobTitle: siteConfig.contact.founderTitle,
+        worksFor: { "@id": `${siteConfig.siteUrl}/#organization` },
+        email: siteConfig.contact.email,
+        sameAs: [siteConfig.contact.founderLinkedIn],
+      },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      />
       <section className="border-b border-hairline bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-8 space-y-6">

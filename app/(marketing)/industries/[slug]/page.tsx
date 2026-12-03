@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { INDUSTRY_VERTICALS, getIndustryBySlug } from "@/content/industries";
 import { siteConfig } from "@/config/site";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return INDUSTRY_VERTICALS.map((i) => ({ slug: i.slug }));
@@ -19,11 +20,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const industry = getIndustryBySlug(slug);
   if (!industry) return {};
-  return {
+  return buildPageMetadata({
     title: industry.seoTitle,
     description: industry.seoDescription,
-    alternates: { canonical: `/industries/${industry.slug}` },
-  };
+    path: `/industries/${industry.slug}`,
+  });
 }
 
 export default async function IndustryDetailPage({
@@ -37,15 +38,27 @@ export default async function IndustryDetailPage({
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.siteUrl },
-      { "@type": "ListItem", position: 2, name: "Industries", item: `${siteConfig.siteUrl}/industries` },
+    "@graph": [
       {
-        "@type": "ListItem",
-        position: 3,
-        name: industry.name,
-        item: `${siteConfig.siteUrl}/industries/${industry.slug}`,
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.siteUrl },
+          { "@type": "ListItem", position: 2, name: "Industries", item: `${siteConfig.siteUrl}/industries` },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: industry.name,
+            item: `${siteConfig.siteUrl}/industries/${industry.slug}`,
+          },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: industry.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
       },
     ],
   };
@@ -136,6 +149,26 @@ export default async function IndustryDetailPage({
                   </Link>
                 ))}
               </div>
+            </div>
+          </div>
+
+          <div className="space-y-4 pt-4 border-t border-hairline">
+            <h2 className="font-editorial text-2xl font-semibold text-ink">
+              Sector Hiring Questions &amp; Answers
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {industry.faqs.map((faq) => (
+                <details
+                  key={faq.q}
+                  className="group border border-hairline rounded-lg bg-canvas p-5"
+                >
+                  <summary className="font-semibold text-sm text-ink cursor-pointer list-none flex items-center justify-between gap-4">
+                    <span>{faq.q}</span>
+                    <span className="font-mono text-brand text-xs">+</span>
+                  </summary>
+                  <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{faq.a}</p>
+                </details>
+              ))}
             </div>
           </div>
         </div>

@@ -9,6 +9,7 @@ export interface IndustryVertical {
   challenges: { title: string; detail: string }[];
   rolesWeSupport: string[];
   applicableServices: { slug: string; label: string }[];
+  faqs: { q: string; a: string }[];
 }
 
 export const INDUSTRY_VERTICALS: IndustryVertical[] = [
@@ -49,6 +50,16 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
       { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
     ],
+    faqs: [
+      {
+        q: "How does Aptivision support new or expanding India Global Capability Centers?",
+        a: "We deploy dedicated GCC hiring pods alongside site leadership search and Tier-1 vs. Tier-2 compensation benchmarking across Hyderabad, Bengaluru, Pune, and NCR.",
+      },
+      {
+        q: "Can international engineering leaders collaborate directly with our hiring team?",
+        a: "Yes. Our Hyderabad advisory desk maintains US, UK, EU, UAE, and Singapore overlap windows for weekly calibration and structured candidate dossier reviews.",
+      },
+    ],
   },
   {
     slug: "technology-saas",
@@ -86,6 +97,16 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
       { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+    ],
+    faqs: [
+      {
+        q: "How do you reduce senior engineering interview fatigue?",
+        a: "Every shortlist is capped at 3–5 calibrated profiles with a 1-page domain-evidence dossier, avoiding high-volume keyword-matched resumes.",
+      },
+      {
+        q: "Can Aptivision provide flexible engineering capacity during roadmap peaks?",
+        a: "Yes. Through Specialized Contract Staffing, we deploy vetted cloud, AI/ML, and full-stack specialists aligned with statutory compliance.",
+      },
     ],
   },
   {
@@ -125,6 +146,16 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
       { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
     ],
+    faqs: [
+      {
+        q: "How does Aptivision protect candidate privacy in regulated BFSI mandates?",
+        a: "We follow India DPDP Act Section 5/6 unbundled consent standards, defined data-retention limits, and partner-backed verification readiness.",
+      },
+      {
+        q: "Do you support both technology modernization and risk governance leadership roles?",
+        a: "Yes. Mandates cover core banking/payments architects alongside cybersecurity, credit risk, regulatory compliance, and internal audit heads.",
+      },
+    ],
   },
   {
     slug: "engineering-manufacturing",
@@ -162,6 +193,16 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
       { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+    ],
+    faqs: [
+      {
+        q: "Do you recruit technical and plant leaders outside metro cities?",
+        a: "Yes. We conduct structured market mapping across both metro R&D hubs and Tier-2 industrial, EV, and manufacturing corridors.",
+      },
+      {
+        q: "How do you address 2026 Indian Labour Code compliance for contract specialists?",
+        a: "Our advisory and specialist staffing frameworks align engagement terms and statutory documentation with OSH and wage compliance requirements.",
+      },
     ],
   },
 ];

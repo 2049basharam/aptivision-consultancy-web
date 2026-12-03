@@ -4,13 +4,14 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
 import { SERVICE_PILLARS } from "@/content/services";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "HR & Recruitment Services",
   description:
     "Explore Aptivision Consultancy services: specialist talent acquisition, project RPO, India GCC hiring, IT contract staffing, and HR advisory.",
-  alternates: { canonical: "/services" },
-};
+  path: "/services",
+});
 
 export default function ServicesOverviewPage() {
   return (

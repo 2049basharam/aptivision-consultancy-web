@@ -3,13 +3,14 @@ import type { Metadata } from "next";
 import { INSIGHT_ARTICLES } from "@/content/insights";
 import { InsightsClientGrid } from "@/components/marketing/InsightsClientGrid";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "HR & Workforce Insights",
   description:
     "Read Aptivision Consultancy briefings on India GCC recruitment, Labour Code compliance, compensation trends, and structured hiring methodologies.",
-  alternates: { canonical: "/insights" },
-};
+  path: "/insights",
+});
 
 export default function InsightsPage() {
   return (

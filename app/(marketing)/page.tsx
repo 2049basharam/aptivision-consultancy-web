@@ -6,13 +6,38 @@ import { SERVICE_PILLARS } from "@/content/services";
 import { INDUSTRY_VERTICALS } from "@/content/industries";
 import { INSIGHT_ARTICLES } from "@/content/insights";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Aptivision Consultancy",
+  absoluteTitle: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
   description:
     "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
-  alternates: { canonical: "/" },
-};
+  path: "/",
+});
+
+const HOME_FAQS = [
+  {
+    q: "What HR consulting and recruitment services does Aptivision Consultancy provide?",
+    a: "Aptivision Consultancy focuses on four high-impact B2B pillars: Talent Acquisition & Executive Search, Project RPO & India GCC Hiring Solutions, Specialized Contract Staffing, and Workforce & HR Operations Advisory.",
+  },
+  {
+    q: "Which geographies and cities do you cover for enterprise and GCC hiring?",
+    a: "Headquartered in Hyderabad, we recruit across Bengaluru, Pune, Chennai, Mumbai, Delhi NCR, and Tier-2 Indian talent hubs while partnering with international teams across the US, UK, Europe, UAE, and Singapore.",
+  },
+  {
+    q: "How does Aptivision differ from high-volume contingent staffing vendors?",
+    a: "Every mandate begins with hiring-bar calibration and compensation realism before outreach, yielding 3–5 competency-verified shortlists with 1-page evidence dossiers instead of unvetted resume forwarding.",
+  },
+  {
+    q: "How do you handle Indian Labour Code readiness and DPDP data protection?",
+    a: "Our workflows incorporate unbundled DPDP candidate consent notices, defined data retention schedules, and statutory alignment under India's 2026 Labour Codes.",
+  },
+  {
+    q: "Does Aptivision Consultancy charge job seekers any placement or interview fee?",
+    a: "No. Aptivision Consultancy never charges candidates any registration, interview, training, or placement fee. Candidates can verify any outreach under our Anti-Recruitment-Fraud Advisory.",
+  },
+];
 
 const DELIVERY_STEPS = [
   {
@@ -38,8 +63,22 @@ const DELIVERY_STEPS = [
 ];
 
 export default function HomePage() {
+  const homeFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: HOME_FAQS.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}
+      />
       {/* 1. Asymmetric Executive Hero */}
       <section className="border-b border-hairline bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
@@ -365,6 +404,35 @@ export default function HomePage() {
                   <ArrowRight className="w-3.5 h-3.5" />
                 </span>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 7. Answer-Engine FAQ Section (AEO) */}
+      <section className="border-t border-hairline bg-surface">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-8">
+          <div className="max-w-2xl space-y-2">
+            <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+              Common Executive Questions
+            </p>
+            <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
+              Engagement Scope, Geography &amp; Governance
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {HOME_FAQS.map((faq) => (
+              <details
+                key={faq.q}
+                className="group border border-hairline rounded-xl bg-canvas p-5"
+              >
+                <summary className="font-semibold text-sm text-ink cursor-pointer list-none flex items-start justify-between gap-4">
+                  <span>{faq.q}</span>
+                  <span className="font-mono text-brand text-xs shrink-0">+</span>
+                </summary>
+                <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{faq.a}</p>
+              </details>
             ))}
           </div>
         </div>

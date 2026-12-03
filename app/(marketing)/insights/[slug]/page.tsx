@@ -6,6 +6,7 @@ import { ArrowRight, ArrowLeft } from "lucide-react";
 import { INSIGHT_ARTICLES, getInsightBySlug } from "@/content/insights";
 import { siteConfig } from "@/config/site";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return INSIGHT_ARTICLES.map((a) => ({ slug: a.slug }));
@@ -19,11 +20,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const article = getInsightBySlug(slug);
   if (!article) return {};
-  return {
+  return buildPageMetadata({
     title: article.title,
     description: article.excerpt,
-    alternates: { canonical: `/insights/${article.slug}` },
-  };
+    path: `/insights/${article.slug}`,
+    type: "article",
+    publishedTime: article.publishedAt,
+  });
 }
 
 export default async function InsightArticlePage({
@@ -37,21 +40,42 @@ export default async function InsightArticlePage({
 
   const articleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    headline: article.title,
-    description: article.excerpt,
-    datePublished: article.publishedAt,
-    dateModified: article.publishedAt,
-    author: {
-      "@type": "Person",
-      name: article.authorName,
-      jobTitle: article.authorRole,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: siteConfig.name,
-      url: siteConfig.siteUrl,
-    },
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.siteUrl },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Insights",
+            item: `${siteConfig.siteUrl}/insights`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: article.title,
+            item: `${siteConfig.siteUrl}/insights/${article.slug}`,
+          },
+        ],
+      },
+      {
+        "@type": "Article",
+        headline: article.title,
+        description: article.excerpt,
+        mainEntityOfPage: `${siteConfig.siteUrl}/insights/${article.slug}`,
+        articleSection: article.category,
+        datePublished: article.publishedAt,
+        dateModified: article.publishedAt,
+        image: `${siteConfig.siteUrl}/brand/aptivision-og.png`,
+        author: {
+          "@type": "Person",
+          name: article.authorName,
+          jobTitle: article.authorRole,
+        },
+        publisher: { "@id": `${siteConfig.siteUrl}/#organization` },
+      },
+    ],
   };
 
   return (

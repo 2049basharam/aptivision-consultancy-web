@@ -4,13 +4,14 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { INDUSTRY_VERTICALS } from "@/content/industries";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Industries Served",
   description:
     "Sector-specific HR consulting, talent acquisition, and contract staffing across India GCCs, Technology, BFSI, and Engineering.",
-  alternates: { canonical: "/industries" },
-};
+  path: "/industries",
+});
 
 export default function IndustriesOverviewPage() {
   return (

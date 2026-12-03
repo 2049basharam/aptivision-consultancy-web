@@ -8,7 +8,7 @@ import {
   validateUploadedDocument,
 } from "@/lib/validators";
 import { storePrivateDocument } from "@/lib/storage";
-import { sendTransactionalEmail } from "@/lib/email";
+import { sendTransactionalEmail, escapeHtml } from "@/lib/email";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 import { siteConfig } from "@/config/site";
 import { getCfEnv } from "@/lib/cloudflare";
@@ -112,9 +112,13 @@ export async function POST(request: Request) {
     const env = await getCfEnv();
     const notifyTo =
       env?.EMAIL_NOTIFY_TO || process.env.EMAIL_NOTIFY_TO || siteConfig.contact.email;
+    const notifyName =
+      notifyTo.toLowerCase() === siteConfig.contact.email.toLowerCase()
+        ? siteConfig.contact.founderName
+        : "Aptivision Advisory Desk";
 
     const internalMail = await sendTransactionalEmail({
-      to: { email: notifyTo, name: siteConfig.contact.founderName },
+      to: { email: notifyTo, name: notifyName },
       replyTo: parsed.data.workEmail,
       subject: `[B2B Enquiry] ${parsed.data.serviceIntent} — ${parsed.data.companyName}`,
       text: [
@@ -186,12 +190,4 @@ export async function POST(request: Request) {
       { status: 500 }
     );
   }
-}
-
-function escapeHtml(value: string): string {
-  return value
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
 }

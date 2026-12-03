@@ -6,15 +6,16 @@ import { ShieldAlert, Info } from "lucide-react";
 import { getDb } from "@/db";
 import { internalJobs } from "@/db/schema";
 import { CareersListClient } from "@/components/careers/CareersListClient";
+import { buildPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Internal Careers at Aptivision Consultancy",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Internal Careers",
   description:
     "Explore internal career opportunities at Aptivision Consultancy in HR consulting, specialist recruitment, delivery operations, and client advisory.",
-  alternates: { canonical: "/careers" },
-};
+  path: "/careers",
+});
 
 export default async function CareersPage() {
   const db = await getDb();

@@ -10,6 +10,10 @@ export const metadata: Metadata = {
   },
   description:
     "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+  icons: {
+    icon: "/brand/aptivision-icon.svg",
+    apple: "/brand/aptivision-consultancy-logo.png",
+  },
   alternates: {
     canonical: "/",
   },
@@ -23,10 +27,10 @@ export const metadata: Metadata = {
       "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
     images: [
       {
-        url: "/brand/aptivision-consultancy-logo.png",
-        width: 1600,
-        height: 1600,
-        alt: "Aptivision Consultancy",
+        url: "/brand/aptivision-og.png",
+        width: 1200,
+        height: 630,
+        alt: "Aptivision Consultancy — HR Advisory & Talent Acquisition",
       },
     ],
   },
@@ -35,6 +39,7 @@ export const metadata: Metadata = {
     title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
     description:
       "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+    images: ["/brand/aptivision-og.png"],
   },
 };
 

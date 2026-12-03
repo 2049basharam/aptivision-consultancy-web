@@ -1,4 +1,5 @@
 import { desc, eq } from "drizzle-orm";
+import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
 
 import { getDb } from "@/db";
@@ -98,6 +99,13 @@ export async function POST(request: Request) {
     }),
     createdAt: now,
   });
+
+  try {
+    revalidatePath("/careers");
+    revalidatePath("/sitemap.xml");
+  } catch {
+    // ignore outside request cache context
+  }
 
   return NextResponse.json({ ok: true, id: jobId, slug: parsed.data.slug }, { status: 201 });
 }

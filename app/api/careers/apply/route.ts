@@ -4,7 +4,7 @@ import { getDb } from "@/db";
 import { adminAuditLogs, internalJobs, jobApplications } from "@/db/schema";
 import { careerApplySchema, validateUploadedDocument } from "@/lib/validators";
 import { storePrivateDocument } from "@/lib/storage";
-import { sendTransactionalEmail } from "@/lib/email";
+import { sendTransactionalEmail, escapeHtml } from "@/lib/email";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 import { siteConfig } from "@/config/site";
 import { getCfEnv } from "@/lib/cloudflare";
@@ -121,20 +121,24 @@ export async function POST(request: Request) {
     const env = await getCfEnv();
     const notifyTo =
       env?.EMAIL_NOTIFY_TO || process.env.EMAIL_NOTIFY_TO || siteConfig.contact.email;
+    const notifyName =
+      notifyTo.toLowerCase() === siteConfig.contact.email.toLowerCase()
+        ? siteConfig.contact.founderName
+        : "Aptivision Careers Desk";
 
     await sendTransactionalEmail({
-      to: { email: notifyTo, name: siteConfig.contact.founderName },
+      to: { email: notifyTo, name: notifyName },
       replyTo: parsed.data.email,
       subject: `[Internal Career Application] ${roleTitle} — ${parsed.data.fullName}`,
       text: `Internal application received (${applicationId})\nRole: ${roleTitle}\nCandidate: ${parsed.data.fullName}\nEmail: ${parsed.data.email}\nPhone: ${parsed.data.phone}\nCity: ${parsed.data.city}`,
-      html: `<h2>New Internal Application</h2><p><strong>Role:</strong> ${roleTitle}</p><p><strong>Candidate:</strong> ${parsed.data.fullName} (${parsed.data.email}, ${parsed.data.phone}, ${parsed.data.city})</p>`,
+      html: `<h2>New Internal Application</h2><p><strong>Role:</strong> ${escapeHtml(roleTitle)}</p><p><strong>Candidate:</strong> ${escapeHtml(parsed.data.fullName)} (${escapeHtml(parsed.data.email)}, ${escapeHtml(parsed.data.phone)}, ${escapeHtml(parsed.data.city)})</p>`,
     });
 
     await sendTransactionalEmail({
       to: { email: parsed.data.email, name: parsed.data.fullName },
       subject: `Application received: ${roleTitle} — Aptivision Consultancy`,
       text: `Hello ${parsed.data.fullName},\n\nThank you for applying for ${roleTitle} at Aptivision Consultancy. Our hiring team will review your profile.\n\nNote: Aptivision Consultancy never charges candidates any fee.`,
-      html: `<p>Hello ${parsed.data.fullName},</p><p>Thank you for applying for <strong>${roleTitle}</strong> at Aptivision Consultancy. Our internal hiring team will review your application.</p>`,
+      html: `<p>Hello ${escapeHtml(parsed.data.fullName)},</p><p>Thank you for applying for <strong>${escapeHtml(roleTitle)}</strong> at Aptivision Consultancy. Our internal hiring team will review your application.</p><p>Note: Aptivision Consultancy never charges candidates any fee.</p>`,
     });
 
     await db.insert(adminAuditLogs).values({

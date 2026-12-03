@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { SERVICE_PILLARS, getServiceBySlug } from "@/content/services";
 import { siteConfig } from "@/config/site";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return SERVICE_PILLARS.map((s) => ({ slug: s.slug }));
@@ -19,11 +20,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) return {};
-  return {
+  return buildPageMetadata({
     title: service.seoTitle,
     description: service.seoDescription,
-    alternates: { canonical: `/services/${service.slug}` },
-  };
+    path: `/services/${service.slug}`,
+  });
 }
 
 export default async function ServiceDetailPage({
@@ -55,6 +56,16 @@ export default async function ServiceDetailPage({
             item: `${siteConfig.siteUrl}/services/${service.slug}`,
           },
         ],
+      },
+      {
+        "@type": "Service",
+        "@id": `${siteConfig.siteUrl}/services/${service.slug}#service`,
+        name: service.title,
+        serviceType: service.shortTitle,
+        description: service.seoDescription,
+        url: `${siteConfig.siteUrl}/services/${service.slug}`,
+        provider: { "@id": `${siteConfig.siteUrl}/#organization` },
+        areaServed: ["IN", "US", "GB", "AE", "SG"],
       },
       {
         "@type": "FAQPage",

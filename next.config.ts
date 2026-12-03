@@ -4,6 +4,15 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/favicon.ico",
+        destination: "/brand/aptivision-icon.svg",
+        permanent: false,
+      },
+    ];
+  },
   async headers() {
     return [
       {

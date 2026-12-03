@@ -166,8 +166,12 @@ export function SiteFooter() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-2">
             <div>
               <span className="text-slate-200 font-medium">{siteConfig.legalEntityName}</span>
-              <span className="mx-2">&bull;</span>
-              <span className="font-mono">{siteConfig.cin}</span>
+              {siteConfig.cin ? (
+                <>
+                  <span className="mx-2">&bull;</span>
+                  <span className="font-mono">{siteConfig.cin}</span>
+                </>
+              ) : null}
               <span className="mx-2">&bull;</span>
               <span>Grievance Officer: {siteConfig.contact.grievanceEmail}</span>
             </div>

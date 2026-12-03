@@ -4,9 +4,7 @@ export const siteConfig = {
   legalEntityName:
     process.env.NEXT_PUBLIC_LEGAL_ENTITY_NAME ||
     "Aptivision Technologies Private Limited",
-  cin:
-    process.env.NEXT_PUBLIC_COMPANY_CIN ||
-    "CIN Pending Public Disclosure (Update Before Cutover)",
+  cin: process.env.NEXT_PUBLIC_COMPANY_CIN || "",
   registeredAddress:
     process.env.NEXT_PUBLIC_REGISTERED_ADDRESS ||
     "Hyderabad, Telangana, India",

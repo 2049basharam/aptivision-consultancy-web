@@ -4,13 +4,14 @@ import Link from "next/link";
 import { Mail, Phone, MapPin, Clock, MessageSquare, ArrowRight, ExternalLink } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { ConsultationWizard } from "@/components/forms/ConsultationWizard";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact Aptivision Consultancy | Book an HR Consultation",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Contact & Consultation Request",
   description:
     "Get in touch with Aptivision Consultancy to discuss permanent hiring, India GCC recruitment, contract staffing, or HR advisory mandates.",
-  alternates: { canonical: "/contact" },
-};
+  path: "/contact",
+});
 
 export default async function ContactPage({
   searchParams,
@@ -18,9 +19,28 @@ export default async function ContactPage({
   searchParams: Promise<{ intent?: string; industry?: string }>;
 }) {
   const params = await searchParams;
+  const contactJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    url: `${siteConfig.siteUrl}/contact`,
+    name: "Contact Aptivision Consultancy",
+    mainEntity: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: siteConfig.contact.email,
+      telephone: siteConfig.contact.phoneDisplay,
+      areaServed: ["IN", "US", "GB", "AE", "SG"],
+      availableLanguage: ["English"],
+    },
+  };
 
   return (
-    <section className="bg-canvas border-b border-hairline">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd) }}
+      />
+      <section className="bg-canvas border-b border-hairline">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-10">
         <div className="max-w-3xl space-y-4">
           <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
@@ -133,5 +153,6 @@ export default async function ContactPage({
         </div>
       </div>
     </section>
+    </>
   );
 }
