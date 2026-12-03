@@ -118,7 +118,7 @@ export default function HomePage() {
 
             <div className="lg:col-span-5">
               <div className="bg-surface border border-hairline rounded-xl p-6 sm:p-8 space-y-6">
-                <div className="flex items-center justify-between border-b border-hairline pb-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 border-b border-hairline pb-4">
                   <span className="font-mono text-xs uppercase tracking-[0.1em] text-ink-muted font-semibold">
                     Operating Standard
                   </span>
@@ -262,17 +262,17 @@ export default function HomePage() {
                   </ul>
                 </div>
 
-                <div className="pt-4 border-t border-hairline flex items-center justify-between">
+                <div className="pt-4 border-t border-hairline flex flex-wrap items-center justify-between gap-2">
                   <Link
                     href={`/services/${service.slug}`}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
+                    className="inline-flex items-center gap-1.5 py-2 text-sm font-semibold text-brand hover:underline"
                   >
                     <span>Explore Practice</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
                     href={`/contact?intent=${service.intentParam}`}
-                    className="text-xs font-medium text-ink-muted hover:text-ink"
+                    className="inline-flex items-center py-2 px-1 text-xs font-medium text-ink-muted hover:text-ink"
                   >
                     Scope Mandate &rarr;
                   </Link>
@@ -433,7 +433,7 @@ export default function HomePage() {
               >
                 <summary className="font-semibold text-sm text-ink cursor-pointer list-none flex items-start justify-between gap-4">
                   <span>{faq.q}</span>
-                  <span className="font-mono text-brand text-xs shrink-0">+</span>
+                  <span className="faq-plus font-mono text-brand text-base leading-none shrink-0">+</span>
                 </summary>
                 <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{faq.a}</p>
               </details>

@@ -48,5 +48,14 @@
 }
 
 .font-editorial {
-  font-family: var(--font-source-serif), Georgia, serif;
+  font-family: var(--font-serif);
+}
+
+details summary .faq-plus {
+  display: inline-block;
+  transition: transform 150ms ease;
+}
+
+details[open] summary .faq-plus {
+  transform: rotate(45deg);
 }

@@ -93,7 +93,11 @@ export function SiteHeader() {
                 setOpenDropdown((prev) => (prev === "services" ? null : "services"))
               }
               aria-expanded={openDropdown === "services"}
-              className="inline-flex items-center gap-1 text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+              className={`inline-flex items-center gap-1 text-sm font-medium py-2 transition-colors cursor-pointer ${
+                pathname.startsWith("/services")
+                  ? "text-brand font-semibold"
+                  : "text-ink-secondary hover:text-ink"
+              }`}
             >
               <span>Services</span>
               <ChevronDown className="w-4 h-4" />
@@ -137,7 +141,11 @@ export function SiteHeader() {
                 setOpenDropdown((prev) => (prev === "industries" ? null : "industries"))
               }
               aria-expanded={openDropdown === "industries"}
-              className="inline-flex items-center gap-1 text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+              className={`inline-flex items-center gap-1 text-sm font-medium py-2 transition-colors cursor-pointer ${
+                pathname.startsWith("/industries")
+                  ? "text-brand font-semibold"
+                  : "text-ink-secondary hover:text-ink"
+              }`}
             >
               <span>Industries</span>
               <ChevronDown className="w-4 h-4" />
@@ -172,19 +180,31 @@ export function SiteHeader() {
 
           <Link
             href="/approach"
-            className="text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+            className={`text-sm font-medium py-2 transition-colors ${
+              pathname === "/approach"
+                ? "text-brand font-semibold"
+                : "text-ink-secondary hover:text-ink"
+            }`}
           >
             Approach
           </Link>
           <Link
             href="/insights"
-            className="text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+            className={`text-sm font-medium py-2 transition-colors ${
+              pathname.startsWith("/insights")
+                ? "text-brand font-semibold"
+                : "text-ink-secondary hover:text-ink"
+            }`}
           >
             Insights
           </Link>
           <Link
             href="/about"
-            className="text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+            className={`text-sm font-medium py-2 transition-colors ${
+              pathname === "/about"
+                ? "text-brand font-semibold"
+                : "text-ink-secondary hover:text-ink"
+            }`}
           >
             About
           </Link>

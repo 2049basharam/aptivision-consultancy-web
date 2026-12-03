@@ -198,22 +198,33 @@ export function ConsultationWizard({
   return (
     <div className="bg-surface border border-hairline rounded-xl p-6 sm:p-8 space-y-6">
       {/* Stepper Header */}
-      <div className="flex items-center justify-between border-b border-hairline pb-4">
-        <div className="flex items-center gap-3">
-          <span
-            className={`font-mono text-xs font-semibold px-2.5 py-1 rounded ${
-              step === 1 ? "bg-brand text-white" : "bg-surface-tint text-brand"
-            }`}
-          >
-            Step 1 of 2 &bull; Scope
+      <div className="space-y-3 border-b border-hairline pb-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <span
+              className={`font-mono text-xs font-semibold px-2.5 py-1 rounded ${
+                step === 1 ? "bg-brand text-white" : "bg-surface-tint text-brand"
+              }`}
+            >
+              Step 1 of 2 &bull; Scope
+            </span>
+            <span
+              className={`font-mono text-xs font-semibold px-2.5 py-1 rounded ${
+                step === 2 ? "bg-brand text-white" : "bg-canvas text-ink-muted"
+              }`}
+            >
+              Step 2 of 2 &bull; Contact
+            </span>
+          </div>
+          <span className="font-mono text-[11px] text-ink-muted">
+            {step === 1 ? "50% complete" : "Final step"}
           </span>
-          <span
-            className={`font-mono text-xs font-semibold px-2.5 py-1 rounded ${
-              step === 2 ? "bg-brand text-white" : "bg-canvas text-ink-muted"
-            }`}
-          >
-            Step 2 of 2 &bull; Contact
-          </span>
+        </div>
+        <div className="h-1 w-full rounded-full bg-surface-tint overflow-hidden">
+          <div
+            className="h-full bg-brand transition-all duration-300"
+            style={{ width: step === 1 ? "50%" : "100%" }}
+          />
         </div>
       </div>
 
@@ -239,15 +250,26 @@ export function ConsultationWizard({
                   <button
                     key={opt.value}
                     type="button"
+                    aria-pressed={selected}
                     onClick={() => setServiceIntent(opt.value)}
-                    className={`text-left p-3.5 rounded-lg border transition-colors ${
+                    className={`cursor-pointer text-left p-3.5 rounded-lg border transition-colors flex items-start gap-3 ${
                       selected
                         ? "border-brand bg-surface-tint"
                         : "border-hairline bg-canvas hover:border-hairline-strong"
                     }`}
                   >
-                    <div className="text-sm font-semibold text-ink">{opt.label}</div>
-                    <div className="text-xs text-ink-secondary mt-0.5">{opt.desc}</div>
+                    <span
+                      aria-hidden="true"
+                      className={`mt-1 h-4 w-4 rounded-full border shrink-0 flex items-center justify-center ${
+                        selected ? "border-brand bg-brand" : "border-hairline-strong bg-white"
+                      }`}
+                    >
+                      {selected ? <span className="h-1.5 w-1.5 rounded-full bg-white" /> : null}
+                    </span>
+                    <div>
+                      <div className="text-sm font-semibold text-ink">{opt.label}</div>
+                      <div className="text-xs text-ink-secondary mt-0.5">{opt.desc}</div>
+                    </div>
                   </button>
                 );
               })}

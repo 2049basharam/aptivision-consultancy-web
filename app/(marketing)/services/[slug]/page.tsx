@@ -213,7 +213,7 @@ export default async function ServiceDetailPage({
                   >
                     <summary className="font-semibold text-sm text-ink cursor-pointer list-none flex items-center justify-between gap-4">
                       <span>{faq.q}</span>
-                      <span className="font-mono text-brand text-xs">+</span>
+                      <span className="faq-plus font-mono text-brand text-base leading-none">+</span>
                     </summary>
                     <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{faq.a}</p>
                   </details>

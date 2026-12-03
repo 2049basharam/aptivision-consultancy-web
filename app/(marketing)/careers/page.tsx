@@ -72,9 +72,11 @@ export default async function CareersPage() {
       <section className="border-b border-hairline bg-surface">
         <div className="max-w-5xl mx-auto px-5 sm:px-8 py-14 space-y-10">
           <div className="space-y-4">
-            <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
-              Open Internal Vacancies
-            </h2>
+            {jobs.length > 0 ? (
+              <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
+                Open Internal Vacancies
+              </h2>
+            ) : null}
             <CareersListClient jobs={jobs} />
           </div>
 
