@@ -16,7 +16,7 @@ function toHex(bytes) {
 }
 
 async function hashPassword(password) {
-  const iterations = 120_000;
+  const iterations = 100_000;
   const salt = crypto.getRandomValues(new Uint8Array(16));
   const keyMaterial = await crypto.subtle.importKey(
     "raw",

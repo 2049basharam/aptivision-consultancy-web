@@ -5,7 +5,7 @@ import { adminSessions, adminUsers, type AdminUser } from "@/db/schema";
 
 export const SESSION_COOKIE_NAME = "apti_cons_session";
 const SESSION_TTL_MS = 1000 * 60 * 60 * 12; // 12 hours
-const PBKDF2_ITERATIONS = 120_000;
+const PBKDF2_ITERATIONS = 100_000;
 
 function toHex(bytes: Uint8Array): string {
   return Array.from(bytes)

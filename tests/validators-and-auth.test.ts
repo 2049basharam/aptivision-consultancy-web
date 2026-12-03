@@ -113,7 +113,7 @@ describe("Validators & Security", () => {
 
   it("hashes and verifies passwords with Web Crypto PBKDF2", async () => {
     const hash = await hashPassword("StrongEnterprisePass!2026");
-    assert.equal(hash.startsWith("pbkdf2_sha256$120000$"), true);
+    assert.equal(hash.startsWith("pbkdf2_sha256$100000$"), true);
     assert.equal(await verifyPassword("StrongEnterprisePass!2026", hash), true);
     assert.equal(await verifyPassword("WrongPassword", hash), false);
   });
