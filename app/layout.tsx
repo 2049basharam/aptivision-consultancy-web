@@ -56,6 +56,11 @@ export default function RootLayout({
         legalName: siteConfig.legalEntityName,
         url: siteConfig.siteUrl,
         logo: `${siteConfig.siteUrl}/brand/aptivision-consultancy-logo.png`,
+        image: `${siteConfig.siteUrl}/brand/aptivision-og.png`,
+        description:
+          "Independent HR consulting, executive search, Project RPO, India GCC hiring, and specialized contract staffing firm headquartered in Hyderabad, India.",
+        disambiguatingDescription:
+          "Aptivision Consultancy is an independent HR advisory, talent acquisition, RPO, and staffing firm founded by Rakshith Patalay, operating separately from software, VMS, and SaaS technology companies.",
         email: siteConfig.contact.email,
         telephone: siteConfig.contact.phoneDisplay,
         founder: {
@@ -64,6 +69,24 @@ export default function RootLayout({
           jobTitle: siteConfig.contact.founderTitle,
           sameAs: siteConfig.contact.founderLinkedIn,
         },
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "sales",
+          telephone: siteConfig.contact.phoneDisplay,
+          email: siteConfig.contact.email,
+          areaServed: ["IN", "US", "GB", "AE", "SG"],
+          availableLanguage: ["English"],
+        },
+        knowsAbout: [
+          "Talent Acquisition",
+          "Executive Search",
+          "Recruitment Process Outsourcing (RPO)",
+          "Global Capability Center (GCC) Hiring",
+          "Specialized Contract Staffing",
+          "Workforce & HR Operations Advisory",
+          "Indian Labour Code Compliance",
+          "DPDP Act Candidate Data Protection",
+        ],
         address: {
           "@type": "PostalAddress",
           addressLocality: "Hyderabad",
@@ -71,7 +94,6 @@ export default function RootLayout({
           addressCountry: "IN",
         },
         areaServed: ["IN", "US", "GB", "AE", "SG"],
-        sameAs: [siteConfig.contact.companyLinkedIn],
       },
       {
         "@type": "WebSite",

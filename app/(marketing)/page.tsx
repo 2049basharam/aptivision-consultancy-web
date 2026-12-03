@@ -34,6 +34,10 @@ const HOME_FAQS = [
     a: "Our workflows incorporate unbundled DPDP candidate consent notices, defined data retention schedules, and statutory alignment under India's 2026 Labour Codes.",
   },
   {
+    q: "How is Aptivision Consultancy distinct from Aptivision Technologies?",
+    a: "While founded by Rakshith Patalay, Aptivision Consultancy is established as an independent HR consulting, talent acquisition, RPO, and contract staffing firm (www.aptivisionconsultancy.com, +91-8143206723), separate from SaaS, VMS, or software product ventures.",
+  },
+  {
     q: "Does Aptivision Consultancy charge job seekers any placement or interview fee?",
     a: "No. Aptivision Consultancy never charges candidates any registration, interview, training, or placement fee. Candidates can verify any outreach under our Anti-Recruitment-Fraud Advisory.",
   },

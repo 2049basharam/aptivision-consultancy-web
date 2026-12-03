@@ -134,14 +134,16 @@ export default function AboutPage() {
 
           <div className="lg:col-span-7 space-y-8">
             <div className="space-y-3">
-              <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
-                Governance &amp; Operational Charter
-              </h2>
-              <p className="text-sm text-ink-secondary leading-relaxed">
-                Aptivision Consultancy operates with an independent B2B advisory charter under{" "}
-                <strong className="text-ink">{siteConfig.legalEntityName}</strong>, combining
-                structured engineering discipline with accountable human-capital execution.
-              </p>
+                <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
+                  Governance &amp; Independent Practice Charter
+                </h2>
+                <p className="text-sm text-ink-secondary leading-relaxed">
+                  <strong className="text-ink">{siteConfig.name}</strong> operates as an
+                  independent B2B human capital advisory, executive search, RPO, and specialized
+                  staffing practice founded by{" "}
+                  <strong className="text-ink">{siteConfig.contact.founderName}</strong>, separate
+                  from software and SaaS technology ventures.
+                </p>
               <p className="text-sm text-ink-secondary leading-relaxed">
                 From Hyderabad, we serve enterprise product firms and Global Capability Centers across
                 Bengaluru, Pune, Chennai, and NCR, while supporting international stakeholders

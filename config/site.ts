@@ -2,8 +2,7 @@ export const siteConfig = {
   name: "Aptivision Consultancy",
   shortName: "Aptivision",
   legalEntityName:
-    process.env.NEXT_PUBLIC_LEGAL_ENTITY_NAME ||
-    "Aptivision Technologies Private Limited",
+    process.env.NEXT_PUBLIC_LEGAL_ENTITY_NAME || "Aptivision Consultancy",
   cin: process.env.NEXT_PUBLIC_COMPANY_CIN || "",
   registeredAddress:
     process.env.NEXT_PUBLIC_REGISTERED_ADDRESS ||

@@ -10,7 +10,7 @@ export function GET() {
   const lines = [
     `# ${siteConfig.name}`,
     "",
-    `> ${siteConfig.name} (${siteConfig.legalEntityName}) is a B2B HR consulting, specialist talent acquisition, Project RPO, India GCC hiring, and contract staffing firm headquartered in Hyderabad, Telangana, India.`,
+    `> ${siteConfig.name} is an independent B2B HR consulting, specialist talent acquisition, Project RPO, India GCC hiring, and contract staffing firm headquartered in Hyderabad, Telangana, India. Founded by ${siteConfig.contact.founderName}, ${siteConfig.name} operates independently from software, VMS, or SaaS technology ventures.`,
     "",
     `- Canonical Website: ${siteConfig.siteUrl}`,
     `- Headquarters: ${siteConfig.registeredAddress}`,
