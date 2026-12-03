@@ -48,6 +48,12 @@ export function AdminNavBar({
       active: pathname.startsWith("/admin/enquiries"),
       badge: newEnquiriesCount,
     },
+    {
+      href: "/admin/settings",
+      label: "Settings",
+      active: pathname.startsWith("/admin/settings"),
+      badge: 0,
+    },
   ];
 
   return (

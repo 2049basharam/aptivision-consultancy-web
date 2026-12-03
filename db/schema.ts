@@ -141,6 +141,12 @@ export const adminAuditLogs = sqliteTable("admin_audit_logs", {
   createdAt: integer("created_at", { mode: "timestamp_ms" }).notNull(),
 });
 
+export const rateLimits = sqliteTable("rate_limits", {
+  key: text("key").primaryKey(),
+  windowStartMs: integer("window_start_ms").notNull(),
+  count: integer("count").notNull(),
+});
+
 export type AdminUser = typeof adminUsers.$inferSelect;
 export type InternalJob = typeof internalJobs.$inferSelect;
 export type JobApplication = typeof jobApplications.$inferSelect;

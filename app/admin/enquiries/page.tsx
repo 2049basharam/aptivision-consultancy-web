@@ -31,6 +31,9 @@ export default async function AdminEnquiriesPage() {
     projectScope: row.projectScope,
     hasAttachment: Boolean(row.attachmentObjectKey),
     attachmentFilename: row.attachmentFilename,
+    emailDispatchedAt: row.emailDispatchedAt
+      ? new Date(row.emailDispatchedAt).toISOString()
+      : null,
     status: row.status,
     createdAt: new Date(row.createdAt).toISOString(),
   }));

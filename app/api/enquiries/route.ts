@@ -10,6 +10,7 @@ import {
 import { storePrivateDocument } from "@/lib/storage";
 import { sendTransactionalEmail, escapeHtml } from "@/lib/email";
 import { verifyTurnstileToken } from "@/lib/turnstile";
+import { checkPersistentRateLimit, getClientIp } from "@/lib/rate-limit";
 import { siteConfig } from "@/config/site";
 import { getCfEnv } from "@/lib/cloudflare";
 
@@ -21,6 +22,19 @@ export async function POST(request: Request) {
     const honeypot = String(formData.get("website") || "");
     if (honeypot.trim().length > 0) {
       return NextResponse.json({ success: true, id: "accepted" }, { status: 201 });
+    }
+
+    const rateOk = await checkPersistentRateLimit({
+      scope: "public_enquiry",
+      identifier: getClientIp(request),
+      maxRequests: 6,
+      windowMs: 60 * 60 * 1000,
+    });
+    if (!rateOk) {
+      return NextResponse.json(
+        { error: "Too many consultation requests from this network. Please email us directly." },
+        { status: 429 }
+      );
     }
 
     const rawPayload = {

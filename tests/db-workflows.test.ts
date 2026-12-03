@@ -9,7 +9,10 @@ import {
   businessEnquiries,
   internalJobs,
   jobApplications,
+  rateLimits,
 } from "../db/schema";
+import { purgeExpiredApplications } from "../lib/dpdp";
+import { checkPersistentRateLimit } from "../lib/rate-limit";
 
 describe("SQLite / D1 Schema & Workflows", () => {
   beforeEach(() => {
@@ -181,5 +184,131 @@ describe("SQLite / D1 Schema & Workflows", () => {
     assert.equal(row.fullName, "[Anonymized under DPDP]");
     assert.equal(row.resumeObjectKey, "REDACTED");
     assert.notEqual(row.anonymizedAt, null);
+  });
+
+  it("enforces persistent D1 rate limits and resets after window expiration", async () => {
+    const db = resetLocalTestDb(":memory:");
+
+    const first = await checkPersistentRateLimit({
+      scope: "test_scope",
+      identifier: "203.0.113.10",
+      maxRequests: 2,
+      windowMs: 60_000,
+    });
+    const second = await checkPersistentRateLimit({
+      scope: "test_scope",
+      identifier: "203.0.113.10",
+      maxRequests: 2,
+      windowMs: 60_000,
+    });
+    const blocked = await checkPersistentRateLimit({
+      scope: "test_scope",
+      identifier: "203.0.113.10",
+      maxRequests: 2,
+      windowMs: 60_000,
+    });
+    const differentIp = await checkPersistentRateLimit({
+      scope: "test_scope",
+      identifier: "203.0.113.11",
+      maxRequests: 2,
+      windowMs: 60_000,
+    });
+
+    assert.equal(first, true);
+    assert.equal(second, true);
+    assert.equal(blocked, false);
+    assert.equal(differentIp, true);
+
+    // Simulate expired window by winding back windowStartMs
+    await db
+      .update(rateLimits)
+      .set({ windowStartMs: Date.now() - 120_000 });
+
+    const afterExpiry = await checkPersistentRateLimit({
+      scope: "test_scope",
+      identifier: "203.0.113.10",
+      maxRequests: 2,
+      windowMs: 60_000,
+    });
+    assert.equal(afterExpiry, true);
+  });
+
+  it("purges only expired unredacted candidate records and logs DPDP audit event", async () => {
+    const db = resetLocalTestDb(":memory:");
+    const now = new Date();
+    const adminId = crypto.randomUUID();
+    const expiredAppId = crypto.randomUUID();
+    const activeAppId = crypto.randomUUID();
+
+    await db.insert(adminUsers).values({
+      id: adminId,
+      email: "admin@aptivisiontechnologies.com",
+      name: "Admin User",
+      passwordHash: "pbkdf2_sha256$100000$00$00",
+      role: "SUPER_ADMIN",
+      isActive: true,
+      createdAt: now,
+    });
+
+    await db.insert(jobApplications).values([
+      {
+        id: expiredAppId,
+        jobId: null,
+        fullName: "Expired Candidate",
+        email: "expired@example.com",
+        phone: "+91 9000000001",
+        city: "Mumbai",
+        resumeObjectKey: "resumes/nonexistent-expired.pdf",
+        resumeFilename: "expired.pdf",
+        resumeMime: "application/pdf",
+        resumeSizeBytes: 1024,
+        consentRoleEval: true,
+        consentTalentPool: false,
+        consentNoticeVersion: "2026-01",
+        retentionExpiresAt: new Date(now.getTime() - 24 * 60 * 60 * 1000),
+        status: "REJECTED",
+        createdAt: new Date(now.getTime() - 200 * 86400 * 1000),
+      },
+      {
+        id: activeAppId,
+        jobId: null,
+        fullName: "Active Candidate",
+        email: "active@example.com",
+        phone: "+91 9000000002",
+        city: "Hyderabad",
+        resumeObjectKey: "resumes/active.pdf",
+        resumeFilename: "active.pdf",
+        resumeMime: "application/pdf",
+        resumeSizeBytes: 2048,
+        consentRoleEval: true,
+        consentTalentPool: true,
+        consentNoticeVersion: "2026-01",
+        retentionExpiresAt: new Date(now.getTime() + 180 * 86400 * 1000),
+        status: "SHORTLISTED",
+        createdAt: now,
+      },
+    ]);
+
+    const result = await purgeExpiredApplications(db, adminId, now);
+    assert.equal(result.purgedCount, 1);
+    assert.deepEqual(result.purgedIds, [expiredAppId]);
+
+    const [expiredRow] = await db
+      .select()
+      .from(jobApplications)
+      .where(eq(jobApplications.id, expiredAppId));
+    assert.equal(expiredRow.fullName, "[Anonymized under DPDP]");
+    assert.equal(expiredRow.resumeObjectKey, "REDACTED");
+    assert.notEqual(expiredRow.anonymizedAt, null);
+
+    const [activeRow] = await db
+      .select()
+      .from(jobApplications)
+      .where(eq(jobApplications.id, activeAppId));
+    assert.equal(activeRow.fullName, "Active Candidate");
+    assert.equal(activeRow.anonymizedAt, null);
+
+    const logs = await db.select().from(adminAuditLogs);
+    assert.equal(logs.some((l) => l.action === "DPDP_EXPIRED_PURGED"), true);
   });
 });

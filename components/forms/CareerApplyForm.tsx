@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, ArrowRight } from "lucide-react";
+import { TurnstileField } from "@/components/forms/TurnstileField";
 
 interface CareerApplyFormProps {
   jobId?: string | null;
@@ -20,6 +21,7 @@ export function CareerApplyForm({ jobId, jobTitle }: CareerApplyFormProps) {
   const [consentRoleEval, setConsentRoleEval] = useState(false);
   const [consentTalentPool, setConsentTalentPool] = useState(false);
   const [honeypot, setHoneypot] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
 
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -37,6 +39,10 @@ export function CareerApplyForm({ jobId, jobTitle }: CareerApplyFormProps) {
       setErrorMsg("Please confirm consent to process your application data.");
       return;
     }
+    if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && !turnstileToken) {
+      setErrorMsg("Please complete the security check before submitting.");
+      return;
+    }
 
     setSubmitting(true);
     try {
@@ -51,6 +57,7 @@ export function CareerApplyForm({ jobId, jobTitle }: CareerApplyFormProps) {
       fd.set("consentRoleEval", "true");
       fd.set("consentTalentPool", consentTalentPool ? "true" : "false");
       fd.set("website", honeypot);
+      if (turnstileToken) fd.set("turnstileToken", turnstileToken);
       fd.set("resume", resume);
 
       const res = await fetch("/api/careers/apply", {
@@ -267,6 +274,8 @@ export function CareerApplyForm({ jobId, jobTitle }: CareerApplyFormProps) {
           </span>
         </label>
       </div>
+
+      <TurnstileField onToken={setTurnstileToken} />
 
       <button
         type="submit"

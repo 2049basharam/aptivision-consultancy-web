@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowLeft, CheckCircle2, Calendar } from "lucide-react";
 import { isCorporateEmail } from "@/lib/validators";
 import { siteConfig } from "@/config/site";
+import { TurnstileField } from "@/components/forms/TurnstileField";
 
 type ServiceIntent =
   | "TALENT_ACQUISITION"
@@ -79,6 +80,7 @@ export function ConsultationWizard({
   const [attachment, setAttachment] = useState<File | null>(null);
   const [privacyConsent, setPrivacyConsent] = useState(false);
   const [honeypot, setHoneypot] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
 
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -105,6 +107,10 @@ export function ConsultationWizard({
       setErrorMsg("Please confirm consent so our advisory team can respond to your brief.");
       return;
     }
+    if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && !turnstileToken) {
+      setErrorMsg("Please complete the security check before submitting.");
+      return;
+    }
 
     setSubmitting(true);
     try {
@@ -119,6 +125,7 @@ export function ConsultationWizard({
       fd.set("phone", phone.trim());
       fd.set("privacyConsent", "true");
       fd.set("website", honeypot);
+      if (turnstileToken) fd.set("turnstileToken", turnstileToken);
       fd.set(
         "sourcePage",
         typeof window !== "undefined" ? window.location.pathname + window.location.search : "/contact"
@@ -447,6 +454,8 @@ export function ConsultationWizard({
               .
             </span>
           </label>
+
+          <TurnstileField onToken={setTurnstileToken} />
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <button

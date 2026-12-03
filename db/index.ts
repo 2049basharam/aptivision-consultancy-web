@@ -98,6 +98,11 @@ const INIT_SQL_STATEMENTS = [
     metadata_json TEXT,
     created_at INTEGER NOT NULL
   );`,
+  `CREATE TABLE IF NOT EXISTS rate_limits (
+    key TEXT PRIMARY KEY NOT NULL,
+    window_start_ms INTEGER NOT NULL,
+    count INTEGER NOT NULL
+  );`,
 ];
 
 interface NodeSqliteStatement {

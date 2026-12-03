@@ -4,12 +4,12 @@ import { NextResponse } from "next/server";
 import { getDb } from "@/db";
 import { adminAuditLogs, adminUsers } from "@/db/schema";
 import {
-  checkLoginRateLimit,
   createAdminSession,
   SESSION_COOKIE_NAME,
   verifyPassword,
   verifySameOrigin,
 } from "@/lib/auth";
+import { checkPersistentRateLimit, getClientIp } from "@/lib/rate-limit";
 import { loginSchema } from "@/lib/validators";
 
 export async function POST(request: Request) {
@@ -33,12 +33,16 @@ export async function POST(request: Request) {
   }
 
   const email = parsed.data.email.trim().toLowerCase();
-  const ip =
-    request.headers.get("cf-connecting-ip") ||
-    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-    "local";
+  const ip = getClientIp(request);
 
-  if (!checkLoginRateLimit(`${ip}:${email}`)) {
+  const allowed = await checkPersistentRateLimit({
+    scope: "admin_login",
+    identifier: `${ip}:${email}`,
+    maxRequests: 10,
+    windowMs: 15 * 60 * 1000,
+  });
+
+  if (!allowed) {
     return NextResponse.json(
       { error: "Too many login attempts. Please wait 15 minutes and try again." },
       { status: 429 }
@@ -61,6 +65,15 @@ export async function POST(request: Request) {
 
   const valid = await verifyPassword(parsed.data.password, user.passwordHash);
   if (!valid) {
+    await db.insert(adminAuditLogs).values({
+      id: crypto.randomUUID(),
+      actorId: user.id,
+      action: "ADMIN_LOGIN_FAILED",
+      targetType: "ADMIN_USER",
+      targetId: user.id,
+      metadataJson: JSON.stringify({ email: user.email }),
+      createdAt: new Date(),
+    });
     return NextResponse.json(
       { error: "Invalid email or password." },
       { status: 401 }

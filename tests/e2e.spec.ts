@@ -156,7 +156,22 @@ test.describe("Aptivision Consultancy E2E", () => {
     });
 
     await page.goto("/admin/applications", { waitUntil: "networkidle" });
+    await expect(page.getByText(/Retention Compliance/i)).toBeVisible();
     await expect(page.getByText("[Anonymized under DPDP]").first()).toBeVisible();
+
+    await page.goto("/admin/enquiries", { waitUntil: "networkidle" });
+    await expect(page.getByRole("button", { name: /Export CSV/i })).toBeVisible();
+
+    await page.goto("/admin/settings", { waitUntil: "networkidle" });
+    await expect(
+      page.getByRole("heading", { name: /Admin Console Settings/i })
+    ).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: /Rotate Account Password/i })
+    ).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: /Team Admin Accounts/i })
+    ).toBeVisible();
 
     // Archive vacancy & confirm it disappears from public /careers
     await page.goto("/admin/careers");

@@ -42,6 +42,7 @@ export interface AptivisionCloudflareEnv {
   SUPABASE_URL?: string;
   SUPABASE_SERVICE_ROLE_KEY?: string;
   SUPABASE_STORAGE_BUCKET?: string;
+  RESEND_API_KEY?: string;
 }
 
 export async function getCfEnv(): Promise<AptivisionCloudflareEnv | null> {

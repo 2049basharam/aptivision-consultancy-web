@@ -3,6 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { ApplicationsTable } from "@/components/admin/ApplicationsTable";
+import { PurgeExpiredButton } from "@/components/admin/PurgeExpiredButton";
 import { getDb } from "@/db";
 import { internalJobs, jobApplications } from "@/db/schema";
 import { getSessionAdmin } from "@/lib/auth";
@@ -22,6 +23,12 @@ export default async function AdminAllApplicationsPage() {
     .from(jobApplications)
     .leftJoin(internalJobs, eq(jobApplications.jobId, internalJobs.id))
     .orderBy(desc(jobApplications.createdAt));
+
+  const nowMs = Date.now();
+  const expiredCount = rows.filter(
+    ({ app }) =>
+      !app.anonymizedAt && new Date(app.retentionExpiresAt).getTime() < nowMs
+  ).length;
 
   const serialized = rows.map(({ app, jobTitle }) => ({
     id: app.id,
@@ -64,6 +71,8 @@ export default async function AdminAllApplicationsPage() {
           Manage Internal Vacancies &rarr;
         </Link>
       </div>
+
+      <PurgeExpiredButton expiredCount={expiredCount} />
 
       <ApplicationsTable applications={serialized} showJobTitle />
     </div>
