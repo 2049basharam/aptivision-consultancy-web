@@ -1,0 +1,82 @@
+import React from "react";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { INDUSTRY_VERTICALS } from "@/content/industries";
+import { CtaBanner } from "@/components/marketing/CtaBanner";
+
+export const metadata: Metadata = {
+  title: "Industries Served",
+  description:
+    "Sector-specific HR consulting, talent acquisition, and contract staffing across India GCCs, Technology, BFSI, and Engineering.",
+  alternates: { canonical: "/industries" },
+};
+
+export default function IndustriesOverviewPage() {
+  return (
+    <>
+      <section className="border-b border-hairline bg-canvas">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-6">
+          <p className="font-mono text-xs uppercase tracking-[0.12em] text-brand font-semibold">
+            Industries Served
+          </p>
+          <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink max-w-4xl leading-[1.14]">
+            Domain-Focused Workforce Expertise Across Core Growth Sectors
+          </h1>
+          <p className="text-lg text-ink-secondary max-w-3xl leading-relaxed">
+            Different industries face distinct regulatory, technical, and leadership bottlenecks.
+            Our vertical practices align domain knowledge with structured talent mapping.
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-surface">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 grid grid-cols-1 md:grid-cols-2 gap-6">
+          {INDUSTRY_VERTICALS.map((ind) => (
+            <div
+              key={ind.slug}
+              className="bg-canvas border border-hairline rounded-xl p-7 flex flex-col justify-between space-y-6"
+            >
+              <div className="space-y-3">
+                <h2 className="font-editorial text-2xl font-semibold text-ink">{ind.name}</h2>
+                <p className="text-sm text-ink-secondary leading-relaxed">{ind.summary}</p>
+                <div className="pt-2">
+                  <div className="font-mono text-xs uppercase text-ink-muted mb-2">
+                    Representative Roles
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {ind.rolesWeSupport.slice(0, 4).map((role) => (
+                      <span
+                        key={role}
+                        className="text-xs bg-surface border border-hairline px-2.5 py-1 rounded text-ink-secondary"
+                      >
+                        {role}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-hairline flex items-center justify-between">
+                <Link
+                  href={`/industries/${ind.slug}`}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
+                >
+                  <span>Explore Sector Practice</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  href={`/contact?industry=${ind.slug}`}
+                  className="text-xs font-medium text-ink-muted hover:text-ink"
+                >
+                  Discuss Sector Hiring &rarr;
+                </Link>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <CtaBanner />
+    </>
+  );
+}

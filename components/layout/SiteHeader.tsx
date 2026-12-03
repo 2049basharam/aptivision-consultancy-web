@@ -1,0 +1,279 @@
+"use client";
+
+import React, { useEffect, useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
+import { BrandLogo } from "./BrandLogo";
+
+const SERVICES_MENU = [
+  {
+    href: "/services/talent-acquisition",
+    title: "Talent Acquisition & Executive Search",
+    desc: "Calibrated permanent and leadership shortlists.",
+  },
+  {
+    href: "/services/rpo-gcc-hiring",
+    title: "RPO & India GCC Hiring Solutions",
+    desc: "Dedicated recruitment pods and GCC ramp-up governance.",
+  },
+  {
+    href: "/services/specialized-staffing",
+    title: "Specialized Contract Staffing",
+    desc: "Compliant IT, engineering, and functional specialists.",
+  },
+  {
+    href: "/services/hr-advisory",
+    title: "Workforce & HR Operations Advisory",
+    desc: "Org architecture, pay mapping, and 2026 Labour Code readiness.",
+  },
+];
+
+const INDUSTRIES_MENU = [
+  {
+    href: "/industries/global-capability-centers",
+    title: "Global Capability Centers (GCCs)",
+    desc: "R&D, engineering, and center ramp-up across India.",
+  },
+  {
+    href: "/industries/technology-saas",
+    title: "Technology & SaaS",
+    desc: "Product, cloud, data, and AI engineering leaders.",
+  },
+  {
+    href: "/industries/bfsi-fintech",
+    title: "BFSI & FinTech",
+    desc: "Compliance-ready risk, ops, and technology hiring.",
+  },
+  {
+    href: "/industries/engineering-manufacturing",
+    title: "Engineering & Manufacturing",
+    desc: "Industrial, EV, automation, and plant leadership.",
+  },
+];
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [openDropdown, setOpenDropdown] = useState<"services" | "industries" | null>(null);
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  useEffect(() => {
+    setOpenDropdown(null);
+    setMobileOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        setOpenDropdown(null);
+        setMobileOpen(false);
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  return (
+    <header className="sticky top-0 z-40 w-full bg-canvas/95 backdrop-blur-md border-b border-hairline">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-[72px] flex items-center justify-between gap-4">
+        <Link href="/" className="shrink-0" aria-label="Aptivision Consultancy Home">
+          <BrandLogo />
+        </Link>
+
+        {/* Desktop 5-Item Navigation */}
+        <nav className="hidden lg:flex items-center gap-7" aria-label="Primary">
+          <div
+            className="relative"
+            onMouseEnter={() => setOpenDropdown("services")}
+            onMouseLeave={() => setOpenDropdown(null)}
+          >
+            <button
+              type="button"
+              onClick={() =>
+                setOpenDropdown((prev) => (prev === "services" ? null : "services"))
+              }
+              aria-expanded={openDropdown === "services"}
+              className="inline-flex items-center gap-1 text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+            >
+              <span>Services</span>
+              <ChevronDown className="w-4 h-4" />
+            </button>
+
+            {openDropdown === "services" && (
+              <div className="absolute left-0 top-full pt-2 w-[440px]">
+                <div className="bg-surface border border-hairline rounded-lg shadow-lg p-3 space-y-1">
+                  {SERVICES_MENU.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="block rounded-md px-3 py-2.5 hover:bg-surface-tint transition-colors"
+                    >
+                      <div className="text-sm font-semibold text-ink">{item.title}</div>
+                      <div className="text-xs text-ink-secondary mt-0.5">{item.desc}</div>
+                    </Link>
+                  ))}
+                  <div className="pt-2 mt-1 border-t border-hairline">
+                    <Link
+                      href="/services"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-brand hover:underline"
+                    >
+                      <span>View All Services &amp; Engagement Matrix</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div
+            className="relative"
+            onMouseEnter={() => setOpenDropdown("industries")}
+            onMouseLeave={() => setOpenDropdown(null)}
+          >
+            <button
+              type="button"
+              onClick={() =>
+                setOpenDropdown((prev) => (prev === "industries" ? null : "industries"))
+              }
+              aria-expanded={openDropdown === "industries"}
+              className="inline-flex items-center gap-1 text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+            >
+              <span>Industries</span>
+              <ChevronDown className="w-4 h-4" />
+            </button>
+
+            {openDropdown === "industries" && (
+              <div className="absolute left-0 top-full pt-2 w-[400px]">
+                <div className="bg-surface border border-hairline rounded-lg shadow-lg p-3 space-y-1">
+                  {INDUSTRIES_MENU.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="block rounded-md px-3 py-2.5 hover:bg-surface-tint transition-colors"
+                    >
+                      <div className="text-sm font-semibold text-ink">{item.title}</div>
+                      <div className="text-xs text-ink-secondary mt-0.5">{item.desc}</div>
+                    </Link>
+                  ))}
+                  <div className="pt-2 mt-1 border-t border-hairline">
+                    <Link
+                      href="/industries"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-brand hover:underline"
+                    >
+                      <span>All Industries Overview</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <Link
+            href="/approach"
+            className="text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+          >
+            Approach
+          </Link>
+          <Link
+            href="/insights"
+            className="text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+          >
+            Insights
+          </Link>
+          <Link
+            href="/about"
+            className="text-sm font-medium text-ink-secondary hover:text-ink py-2 transition-colors"
+          >
+            About
+          </Link>
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <Link
+            href="/contact"
+            className="hidden sm:inline-flex items-center justify-center rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 transition-colors"
+          >
+            Request Consultation
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => setMobileOpen((v) => !v)}
+            aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={mobileOpen}
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-hairline bg-surface text-ink"
+          >
+            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Navigation Drawer */}
+      {mobileOpen && (
+        <div className="lg:hidden bg-surface border-t border-hairline px-5 py-5 space-y-4 max-h-[82vh] overflow-y-auto">
+          <div className="space-y-1">
+            <Link
+              href="/services"
+              className="block py-2.5 text-base font-semibold text-ink border-b border-hairline"
+            >
+              Services Overview
+            </Link>
+            <div className="pl-3 space-y-1 py-1">
+              {SERVICES_MENU.map((s) => (
+                <Link
+                  key={s.href}
+                  href={s.href}
+                  className="block py-2 text-sm text-ink-secondary hover:text-brand"
+                >
+                  {s.title}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-1">
+            <Link
+              href="/industries"
+              className="block py-2.5 text-base font-semibold text-ink border-b border-hairline"
+            >
+              Industries
+            </Link>
+            <div className="pl-3 space-y-1 py-1">
+              {INDUSTRIES_MENU.map((ind) => (
+                <Link
+                  key={ind.href}
+                  href={ind.href}
+                  className="block py-2 text-sm text-ink-secondary hover:text-brand"
+                >
+                  {ind.title}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <Link href="/approach" className="block py-2.5 text-base font-semibold text-ink">
+            Our Approach
+          </Link>
+          <Link href="/insights" className="block py-2.5 text-base font-semibold text-ink">
+            Insights
+          </Link>
+          <Link href="/about" className="block py-2.5 text-base font-semibold text-ink">
+            About Aptivision
+          </Link>
+          <Link href="/careers" className="block py-2.5 text-sm font-medium text-ink-secondary">
+            Internal Careers at Aptivision
+          </Link>
+
+          <Link
+            href="/contact"
+            className="w-full inline-flex items-center justify-center rounded-lg bg-brand hover:bg-brand-hover text-white text-base font-semibold px-4 py-3 mt-2 transition-colors"
+          >
+            Request Consultation
+          </Link>
+        </div>
+      )}
+    </header>
+  );
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aptivision-consultancy-web",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-05-05",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aptivision-consultancy-db",
+      "database_id": "544405d2-fde9-4edf-ad38-74c4480da65c",
+      "migrations_dir": "drizzle/migrations"
+    }
+  ],
+  "send_email": [
+    {
+      "name": "EMAIL"
+    }
+  ],
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://www.aptivisionconsultancy.com",
+    "EMAIL_FROM": "consult@aptivisionconsultancy.com",
+    "EMAIL_NOTIFY_TO": "Rakshith@aptivisiontechnologies.com",
+    "SUPABASE_STORAGE_BUCKET": "aptivision-uploads"
+  }
+}
