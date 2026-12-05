@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
 import { BrandLogo } from "./BrandLogo";
+import { ScrollProgressBar } from "@/components/motion/ScrollProgressBar";
 
 const SERVICES_MENU = [
   {
@@ -332,6 +333,7 @@ export function SiteHeader() {
           </Link>
         </div>
       )}
+      <ScrollProgressBar />
     </header>
   );
 }

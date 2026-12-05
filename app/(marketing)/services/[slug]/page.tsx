@@ -14,16 +14,16 @@ export function generateStaticParams() {
 
 const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
   "talent-acquisition": {
-    src: "/images/executive-advisory.webp",
-    alt: "Executive search advisors evaluating leadership shortlists",
+    src: "/images/why-aptivision-blueprint.webp",
+    alt: "Executive search advisors evaluating structured competency blueprints",
   },
   "rpo-gcc-hiring": {
     src: "/images/gcc-engineering-studio.webp",
     alt: "Global Capability Center software engineering studio collaboration",
   },
   "specialized-staffing": {
-    src: "/images/gcc-engineering-studio.webp",
-    alt: "Specialist engineering and technology project team in studio",
+    src: "/images/niche-tech-engineering.webp",
+    alt: "Specialized cloud, ERP, and AI engineering project team in studio",
   },
   "hr-advisory": {
     src: "/images/consulting-library.webp",

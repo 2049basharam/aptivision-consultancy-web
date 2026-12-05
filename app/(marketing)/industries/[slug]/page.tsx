@@ -15,35 +15,35 @@ export function generateStaticParams() {
 const INDUSTRY_IMAGES: Record<string, { src: string; alt: string }> = {
   "global-capability-centers": {
     src: "/images/gcc-engineering-studio.webp",
-    alt: "Global Capability Center engineering collaboration in India",
+    alt: "Global Capability Center engineering collaboration",
   },
   "technology-saas": {
-    src: "/images/gcc-engineering-studio.webp",
-    alt: "Technology and SaaS engineering team collaborating",
+    src: "/images/niche-tech-engineering.webp",
+    alt: "Enterprise cloud, ERP, and AI engineering specialists collaborating",
   },
   "bfsi-fintech": {
     src: "/images/executive-advisory.webp",
     alt: "Financial services and FinTech advisory boardroom",
   },
   "ecommerce-digital-retail": {
-    src: "/images/gcc-engineering-studio.webp",
-    alt: "Digital commerce platform architecture team collaborating",
+    src: "/images/niche-tech-engineering.webp",
+    alt: "Digital commerce software and data architects collaborating",
   },
   "telecom-connectivity": {
-    src: "/images/campus-hyderabad.webp",
-    alt: "Modern telecom and enterprise network operations campus",
+    src: "/images/infrastructure-telecom.webp",
+    alt: "Modern glass telecom and enterprise network operations campus",
   },
   "scm-logistics": {
-    src: "/images/consulting-library.webp",
-    alt: "Supply chain strategy and executive planning lounge",
+    src: "/images/infrastructure-telecom.webp",
+    alt: "Enterprise supply chain hub and connected architectural skybridge",
   },
   "infrastructure-projects": {
-    src: "/images/campus-hyderabad.webp",
-    alt: "Modern glass architectural enterprise infrastructure campus",
+    src: "/images/infrastructure-telecom.webp",
+    alt: "Architectural steel and glass infrastructure operations campus",
   },
   "healthcare-life-sciences": {
-    src: "/images/executive-advisory.webp",
-    alt: "Healthcare and life sciences advisory leadership review",
+    src: "/images/healthcare-enterprise.webp",
+    alt: "Healthcare and life sciences leadership strategy corridor",
   },
   "engineering-manufacturing": {
     src: "/images/campus-hyderabad.webp",

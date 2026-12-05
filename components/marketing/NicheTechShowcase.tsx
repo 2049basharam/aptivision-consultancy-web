@@ -37,43 +37,64 @@ export function NicheTechShowcase({
   }, [activeGroup]);
 
   return (
-    <div className="rounded-2xl border border-hairline bg-surface-tint/50 p-5 sm:p-7 space-y-5">
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
-        <div className="max-w-xl space-y-1">
-          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-            <Cpu className="w-4 h-4" />
-            <span>Specialized &amp; Niche IT Technologies</span>
+    <div className="rounded-2xl border border-hairline bg-surface-tint/50 p-5 sm:p-7 space-y-6">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div className="lg:col-span-7 space-y-4">
+          <div className="space-y-1.5">
+            <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
+              <Cpu className="w-4 h-4" />
+              <span>Specialized &amp; Niche IT Technologies</span>
+            </div>
+            <h3 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
+              {heading}
+            </h3>
+            <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed max-w-2xl">
+              {subcopy}
+            </p>
           </div>
-          <h3 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
-            {heading}
-          </h3>
-          <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">{subcopy}</p>
+
+          <div
+            className="inline-flex flex-wrap items-center gap-1.5 rounded-xl border border-hairline bg-surface p-1"
+            role="tablist"
+            aria-label="Filter IT practices"
+          >
+            {TECH_GROUPS.map((grp) => {
+              const active = activeGroup === grp.id;
+              return (
+                <button
+                  key={grp.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setActiveGroup(grp.id)}
+                  className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                    active
+                      ? "bg-brand text-white shadow-xs"
+                      : "text-ink-secondary hover:text-ink hover:bg-canvas"
+                  }`}
+                >
+                  {grp.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        <div
-          className="inline-flex flex-wrap items-center gap-1.5 rounded-xl border border-hairline bg-surface p-1 shrink-0"
-          role="tablist"
-          aria-label="Filter IT practices"
-        >
-          {TECH_GROUPS.map((grp) => {
-            const active = activeGroup === grp.id;
-            return (
-              <button
-                key={grp.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setActiveGroup(grp.id)}
-                className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-                  active
-                    ? "bg-brand text-white shadow-xs"
-                    : "text-ink-secondary hover:text-ink hover:bg-canvas"
-                }`}
-              >
-                {grp.label}
-              </button>
-            );
-          })}
+        <div className="lg:col-span-5">
+          <div className="group rounded-xl border border-hairline bg-surface overflow-hidden">
+            <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
+              <img
+                src="/images/niche-tech-engineering.webp"
+                alt="Enterprise software, ERP, cloud, and AI architects collaborating"
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+              />
+            </div>
+            <div className="px-3.5 py-2 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-ink-secondary">
+              <span>Dedicated Niche IT Delivery Desks</span>
+              <span className="text-brand font-semibold">Permanent &amp; Contract</span>
+            </div>
+          </div>
         </div>
       </div>
 

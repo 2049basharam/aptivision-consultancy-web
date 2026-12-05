@@ -25,6 +25,7 @@ import {
 import { SkillMethodologySection } from "@/components/marketing/SkillMethodologySection";
 import { NicheTechShowcase } from "@/components/marketing/NicheTechShowcase";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
+import { ScrollReveal } from "@/components/motion/ScrollReveal";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -127,55 +128,59 @@ export default function HomePage() {
       {/* 2. Who We Are */}
       <section id="who-we-are" className="scroll-mt-20 border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-3.5">
-              <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                01 / Who We Are
-              </p>
-              <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
-                A Focused, Agile, and Accountable Recruitment Partner
-              </h2>
-              <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
-                Headquartered in Hyderabad with cross-border overlap across the US, UK, Europe,
-                UAE, and Singapore, Aptivision Consultancy is an independent search, RPO, and HR
-                advisory firm led directly by domain practitioners—never outsourced call desks.
-              </p>
-            </div>
+          <ScrollReveal>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-7 space-y-3.5">
+                <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
+                  01 / Who We Are
+                </p>
+                <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
+                  A Focused, Agile, and Accountable Recruitment Partner
+                </h2>
+                <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
+                  Headquartered in Hyderabad with cross-border overlap across the US, UK, Europe,
+                  UAE, and Singapore, Aptivision Consultancy is an independent search, RPO, and HR
+                  advisory firm led directly by domain practitioners—never outsourced call desks.
+                </p>
+              </div>
 
-            <div className="lg:col-span-5">
-              <div className="rounded-xl border border-hairline bg-canvas overflow-hidden">
-                <div className="aspect-[16/9] w-full bg-surface-tint">
-                  <img
-                    src="/images/executive-advisory.webp"
-                    alt="Senior executive advisors reviewing talent strategy in boardroom"
-                    loading="lazy"
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-                <div className="px-4 py-2.5 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-ink-secondary">
-                  <span>Principal-Led Delivery</span>
-                  <span className="text-brand font-semibold">Independent HR Practice</span>
+              <div className="lg:col-span-5">
+                <div className="group rounded-xl border border-hairline bg-canvas overflow-hidden">
+                  <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
+                    <img
+                      src="/images/executive-advisory.webp"
+                      alt="Senior executive advisors reviewing talent strategy in boardroom"
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                    />
+                  </div>
+                  <div className="px-4 py-2.5 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-ink-secondary">
+                    <span>Principal-Led Delivery</span>
+                    <span className="text-brand font-semibold">Independent HR Practice</span>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          </ScrollReveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 pt-2">
-            {COMPETE_ON_PILLARS.map((item) => (
-              <div
-                key={item.label}
-                className="border-t-2 border-brand/35 pt-4 space-y-1.5"
-              >
-                <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
-                  {item.label}
+          <ScrollReveal delayMs={80}>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 pt-2">
+              {COMPETE_ON_PILLARS.map((item) => (
+                <div
+                  key={item.label}
+                  className="border-t-2 border-brand/35 pt-4 space-y-1.5"
+                >
+                  <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
+                    {item.label}
+                  </div>
+                  <h3 className="text-sm font-semibold text-ink leading-snug">
+                    {item.headline}
+                  </h3>
+                  <p className="text-xs text-ink-secondary leading-relaxed">{item.detail}</p>
                 </div>
-                <h3 className="text-sm font-semibold text-ink leading-snug">
-                  {item.headline}
-                </h3>
-                <p className="text-xs text-ink-secondary leading-relaxed">{item.detail}</p>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
@@ -185,288 +190,352 @@ export default function HomePage() {
       {/* 4. Our Services + Specialized & Niche IT Technologies */}
       <section id="services" className="scroll-mt-20 border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-10">
-          <div className="space-y-6">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-              <div className="max-w-2xl space-y-1">
-                <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                  03 / Our Services
-                </p>
-                <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
-                  Talent Acquisition, RPO &amp; GCC, Contract Staffing &amp; Advisory
-                </h2>
-              </div>
-              <Link
-                href="/services"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
-              >
-                <span>View Full Deliverables &amp; Matrix</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {SERVICE_PILLARS.map((service) => (
-                <div
-                  key={service.slug}
-                  className="bg-canvas border border-hairline rounded-xl p-5 flex flex-col justify-between space-y-4 hover:border-brand/40 transition-colors"
-                >
-                  <div className="space-y-2.5">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-xs font-semibold text-brand bg-surface px-2 py-0.5 rounded border border-hairline">
-                        {service.index}
-                      </span>
-                      <span className="font-mono text-[11px] text-ink-muted whitespace-nowrap">
-                        {service.timelineShort}
-                      </span>
-                    </div>
-                    <h3 className="text-base font-semibold text-ink leading-snug">
-                      {service.title}
-                    </h3>
-                    <p className="text-xs text-ink-secondary leading-relaxed">
-                      {service.cardBlurb}
-                    </p>
-                  </div>
-
-                  <div className="pt-3 border-t border-hairline flex items-center justify-between text-xs">
-                    <Link
-                      href={`/services/${service.slug}`}
-                      className="inline-flex items-center gap-1 font-semibold text-brand hover:underline"
-                    >
-                      <span>Explore</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
-                    <Link
-                      href={`/contact?intent=${service.intentParam}`}
-                      className="text-ink-muted hover:text-ink font-medium"
-                    >
-                      Scope &rarr;
-                    </Link>
-                  </div>
+          <ScrollReveal>
+            <div className="space-y-6">
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div className="max-w-2xl space-y-1">
+                  <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
+                    03 / Our Services
+                  </p>
+                  <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
+                    Talent Acquisition, RPO &amp; GCC, Contract Staffing &amp; Advisory
+                  </h2>
                 </div>
-              ))}
-            </div>
-          </div>
+                <Link
+                  href="/services"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
+                >
+                  <span>View Full Deliverables &amp; Matrix</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
 
-          <NicheTechShowcase showRoles={false} />
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {SERVICE_PILLARS.map((service) => (
+                  <div
+                    key={service.slug}
+                    className="bg-canvas border border-hairline rounded-xl p-5 flex flex-col justify-between space-y-4 hover:border-brand/40 transition-colors"
+                  >
+                    <div className="space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-xs font-semibold text-brand bg-surface px-2 py-0.5 rounded border border-hairline">
+                          {service.index}
+                        </span>
+                        <span className="font-mono text-[11px] text-ink-muted whitespace-nowrap">
+                          {service.timelineShort}
+                        </span>
+                      </div>
+                      <h3 className="text-base font-semibold text-ink leading-snug">
+                        {service.title}
+                      </h3>
+                      <p className="text-xs text-ink-secondary leading-relaxed">
+                        {service.cardBlurb}
+                      </p>
+                    </div>
+
+                    <div className="pt-3 border-t border-hairline flex items-center justify-between text-xs">
+                      <Link
+                        href={`/services/${service.slug}`}
+                        className="inline-flex items-center gap-1 font-semibold text-brand hover:underline"
+                      >
+                        <span>Explore</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                      <Link
+                        href={`/contact?intent=${service.intentParam}`}
+                        className="text-ink-muted hover:text-ink font-medium"
+                      >
+                        Scope &rarr;
+                      </Link>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal delayMs={80}>
+            <NicheTechShowcase showRoles={false} />
+          </ScrollReveal>
         </div>
       </section>
 
-      {/* 5. Industries We Serve (Clean Hairline Matrix — Uncut Descriptions) */}
+      {/* 5. Industries We Serve (Dual Editorial Preview + Clean Hairline Matrix) */}
       <section id="industries" className="scroll-mt-20 border-b border-hairline bg-canvas">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-7">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <div className="max-w-2xl space-y-1">
-              <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                04 / Industries We Serve
-              </p>
-              <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
-                Eight Core Sectors &amp; Capability Hubs
-              </h2>
-            </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <Link
-                href="/industries/global-capability-centers"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-hairline bg-surface px-3 py-1.5 text-xs font-semibold text-ink hover:border-brand/50 transition-colors"
-              >
-                <Building2 className="w-3.5 h-3.5 text-brand" />
-                <span>GCC Hub Practice</span>
-              </Link>
-              <Link
-                href="/industries"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
-              >
-                <span>All Industries</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-          </div>
-
-          <div className="rounded-xl border border-hairline bg-surface overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-            {industries.map((ind, idx) => (
-              <Link
-                key={ind.slug}
-                href={`/industries/${ind.slug}`}
-                className={`p-5 flex flex-col justify-between space-y-3 hover:bg-surface-tint/45 transition-colors group border-hairline ${
-                  idx % 4 !== 3 ? "lg:border-r" : ""
-                } ${idx < 4 ? "lg:border-b" : ""} ${
-                  idx % 2 === 0 ? "sm:border-r lg:border-r" : "sm:border-r-0"
-                } ${idx < 6 ? "sm:border-b" : ""} ${idx < 7 ? "border-b sm:border-b" : ""}`}
-              >
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
+          <ScrollReveal>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-7 space-y-4">
                 <div className="space-y-1.5">
-                  <h3 className="text-sm sm:text-base font-semibold text-ink group-hover:text-brand transition-colors">
-                    {ind.name}
-                  </h3>
-                  <p className="text-xs text-ink-secondary leading-relaxed">
-                    {ind.cardBlurb}
+                  <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
+                    04 / Industries We Serve
+                  </p>
+                  <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
+                    Eight Core Sectors &amp; Capability Hubs
+                  </h2>
+                  <p className="text-sm text-ink-secondary leading-relaxed max-w-xl">
+                    Cross-industry talent pipelines connecting engineering hubs, regulated
+                    institutions, supply networks, and infrastructure programs.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand">
-                  <span>View Practice</span>
-                  <ArrowRight className="w-3 h-3" />
-                </span>
-              </Link>
-            ))}
-          </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <Link
+                    href="/industries/global-capability-centers"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-hairline bg-surface px-3 py-1.5 text-xs font-semibold text-ink hover:border-brand/50 transition-colors"
+                  >
+                    <Building2 className="w-3.5 h-3.5 text-brand" />
+                    <span>GCC Hub Practice</span>
+                  </Link>
+                  <Link
+                    href="/industries"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
+                  >
+                    <span>All Industries</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 grid grid-cols-2 gap-3">
+                <div className="group rounded-xl border border-hairline bg-surface overflow-hidden">
+                  <div className="aspect-[16/10] w-full bg-surface-tint overflow-hidden">
+                    <img
+                      src="/images/infrastructure-telecom.webp"
+                      alt="Telecom, supply chain, and enterprise infrastructure operations campus"
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="px-3 py-1.5 font-mono text-[10px] text-ink-secondary border-t border-hairline truncate">
+                    Infra, Telecom &amp; SCM
+                  </div>
+                </div>
+                <div className="group rounded-xl border border-hairline bg-surface overflow-hidden">
+                  <div className="aspect-[16/10] w-full bg-surface-tint overflow-hidden">
+                    <img
+                      src="/images/healthcare-enterprise.webp"
+                      alt="Healthcare, life sciences, and BFSI leadership corridor"
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="px-3 py-1.5 font-mono text-[10px] text-ink-secondary border-t border-hairline truncate">
+                    Healthcare &amp; Enterprise
+                  </div>
+                </div>
+              </div>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal delayMs={80}>
+            <div className="rounded-xl border border-hairline bg-surface overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+              {industries.map((ind, idx) => (
+                <Link
+                  key={ind.slug}
+                  href={`/industries/${ind.slug}`}
+                  className={`p-5 flex flex-col justify-between space-y-3 hover:bg-surface-tint/45 transition-colors group border-hairline ${
+                    idx % 4 !== 3 ? "lg:border-r" : ""
+                  } ${idx < 4 ? "lg:border-b" : ""} ${
+                    idx % 2 === 0 ? "sm:border-r lg:border-r" : "sm:border-r-0"
+                  } ${idx < 6 ? "sm:border-b" : ""} ${idx < 7 ? "border-b sm:border-b" : ""}`}
+                >
+                  <div className="space-y-1.5">
+                    <h3 className="text-sm sm:text-base font-semibold text-ink group-hover:text-brand transition-colors">
+                      {ind.name}
+                    </h3>
+                    <p className="text-xs text-ink-secondary leading-relaxed">
+                      {ind.cardBlurb}
+                    </p>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand">
+                    <span>View Practice</span>
+                    <ArrowRight className="w-3 h-3 transition-transform duration-300 group-hover:translate-x-0.5" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* 6. Our Values (Editorial Dark Hairline Manifesto) */}
       <section id="values" className="scroll-mt-20 bg-plum-ink text-white border-b border-white/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
-          <div className="max-w-2xl space-y-1.5">
-            <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
-              05 / Our Values
-            </p>
-            <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-white tracking-tight">
-              Principles That Govern Every Search &amp; Partnership
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/15">
-            {OUR_VALUES.map((val) => (
-              <div
-                key={val.code}
-                className="p-6 border-r border-b border-white/15 space-y-2 bg-white/[0.02]"
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-[11px] font-bold text-brand-accent">
-                    {val.code} &bull; {val.tagline}
-                  </span>
-                  <ShieldCheck className="w-4 h-4 text-brand-accent shrink-0" />
-                </div>
-                <h3 className="font-editorial text-lg font-semibold text-white">{val.title}</h3>
-                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{val.detail}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 7. Why Aptivision Consultancy (Editorial Two-Column Capability List) */}
-      <section id="why-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <div className="max-w-2xl space-y-1">
-              <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                06 / Why Aptivision Consultancy
+          <ScrollReveal>
+            <div className="max-w-2xl space-y-1.5">
+              <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
+                05 / Our Values
               </p>
-              <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
-                Six Structural Advantages for High-Stakes Hiring
+              <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-white tracking-tight">
+                Principles That Govern Every Search &amp; Partnership
               </h2>
             </div>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
-            >
-              <span>Schedule Briefing</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
+          </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 border-t border-hairline">
-            {WHY_APTIVISION_PILLARS.map((item, idx) => {
-              const Icons = [Cpu, Target, Award, Layers, Compass, Zap];
-              const Icon = Icons[idx % Icons.length];
-              return (
+          <ScrollReveal delayMs={80}>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/15">
+              {OUR_VALUES.map((val) => (
                 <div
-                  key={item.title}
-                  className="py-5 border-b border-hairline flex items-start gap-4"
+                  key={val.code}
+                  className="p-6 border-r border-b border-white/15 space-y-2 bg-white/[0.02] hover:bg-white/[0.045] transition-colors"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-surface-tint text-brand flex items-center justify-center shrink-0 mt-0.5">
-                    <Icon className="w-4 h-4" />
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-[11px] font-bold text-brand-accent">
+                      {val.code} &bull; {val.tagline}
+                    </span>
+                    <ShieldCheck className="w-4 h-4 text-brand-accent shrink-0" />
                   </div>
-                  <div className="flex-1 space-y-1">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h3 className="text-base font-semibold text-ink">
-                        <span className="font-mono text-xs text-brand mr-2">{item.index}</span>
-                        {item.title}
-                      </h3>
-                      <span className="font-mono text-[10px] uppercase tracking-wider font-semibold text-brand bg-surface-tint px-2 py-0.5 rounded">
-                        {item.metric}
-                      </span>
-                    </div>
-                    <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
-                      {item.detail}
-                    </p>
-                  </div>
+                  <h3 className="font-editorial text-lg font-semibold text-white">{val.title}</h3>
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{val.detail}</p>
                 </div>
-              );
-            })}
-          </div>
+              ))}
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
-      {/* 8. Life at Aptivision Consultancy (Open Checkmark Highlights + Studio Image) */}
-      <section id="life-at-aptivision" className="scroll-mt-20 bg-canvas">
+      {/* 7. Why Aptivision Consultancy (Sticky Strategy Visual + Numbered Capability Ledger) */}
+      <section id="why-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            <div className="lg:col-span-6 space-y-5">
-              <div className="space-y-2">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <ScrollReveal className="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
+              <div className="space-y-1.5">
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                  07 / Life at Aptivision Consultancy
+                  06 / Why Aptivision Consultancy
                 </p>
                 <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
-                  Built for Mastery Over Boiler-Room Quotas
+                  Six Structural Advantages for High-Stakes Hiring
                 </h2>
-                <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
-                  Collaborative Hyderabad practice desk with hybrid flexibility across India—where
-                  advisors deepen domain fluency and own outcomes directly.
+                <p className="text-sm text-ink-secondary leading-relaxed">
+                  Built to replace high-volume resume forwarding with domain depth, speed, and
+                  transparent competency mapping.
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1 border-t border-hairline">
-                {LIFE_AT_APTIVISION_HIGHLIGHTS.map((item) => (
-                  <div key={item.title} className="pt-3 space-y-1">
-                    <div className="flex items-center gap-2 text-sm font-semibold text-ink">
-                      <CheckCircle2 className="w-4 h-4 text-brand shrink-0" />
-                      <span>{item.title}</span>
-                    </div>
-                    <p className="text-xs text-ink-secondary leading-relaxed pl-6">
-                      {item.detail}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1">
-                <Link
-                  href="/careers"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-5 py-2.5 transition-colors"
-                >
-                  <Users className="w-4 h-4" />
-                  <span>Explore Internal Careers</span>
-                </Link>
-                <Link
-                  href="/insights"
-                  className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline"
-                >
-                  <span>Read Market Insights</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <div className="rounded-xl border border-hairline bg-surface overflow-hidden">
-                <div className="aspect-[16/9] w-full bg-surface-tint">
+              <div className="group rounded-xl border border-hairline bg-canvas overflow-hidden">
+                <div className="aspect-[16/10] w-full bg-surface-tint overflow-hidden">
                   <img
-                    src="/images/consulting-library.webp"
-                    alt="Aptivision Consultancy executive study lounge and collaborative advisory space"
+                    src="/images/why-aptivision-blueprint.webp"
+                    alt="Executive advisors evaluating structured competency blueprints and organizational talent charts"
                     loading="lazy"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                   />
                 </div>
                 <div className="px-4 py-2.5 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-ink-secondary">
-                  <span>Hyderabad Desk &bull; Hybrid Pods</span>
-                  <span className="text-brand font-semibold">DPDP Zero-Fee Candidate Ethos</span>
+                  <span>Competency Blueprints</span>
+                  <Link href="/contact" className="text-brand font-semibold hover:underline">
+                    Schedule Briefing &rarr;
+                  </Link>
                 </div>
               </div>
+            </ScrollReveal>
+
+            <div className="lg:col-span-7 border-t border-hairline">
+              {WHY_APTIVISION_PILLARS.map((item, idx) => {
+                const Icons = [Cpu, Target, Award, Layers, Compass, Zap];
+                const Icon = Icons[idx % Icons.length];
+                return (
+                  <ScrollReveal key={item.title} delayMs={idx * 45}>
+                    <div className="py-5 border-b border-hairline flex items-start gap-4 hover:bg-canvas/70 px-2 -mx-2 rounded-lg transition-colors">
+                      <div className="w-9 h-9 rounded-lg bg-surface-tint text-brand flex items-center justify-center shrink-0 mt-0.5">
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <div className="flex-1 space-y-1">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <h3 className="text-base font-semibold text-ink">
+                            <span className="font-mono text-xs text-brand mr-2">{item.index}</span>
+                            {item.title}
+                          </h3>
+                          <span className="font-mono text-[10px] uppercase tracking-wider font-semibold text-brand bg-surface-tint px-2 py-0.5 rounded">
+                            {item.metric}
+                          </span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+                          {item.detail}
+                        </p>
+                      </div>
+                    </div>
+                  </ScrollReveal>
+                );
+              })}
             </div>
           </div>
         </div>
       </section>
 
-      {/* 9. Contact Us Banner (Contrasting Warm Tint Above Dark Footer) */}
+      {/* 8. Life at Aptivision Consultancy */}
+      <section id="life-at-aptivision" className="scroll-mt-20 bg-canvas">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16">
+          <ScrollReveal>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              <div className="lg:col-span-6 space-y-5">
+                <div className="space-y-2">
+                  <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
+                    07 / Life at Aptivision Consultancy
+                  </p>
+                  <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
+                    Built for Mastery Over Boiler-Room Quotas
+                  </h2>
+                  <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
+                    Collaborative Hyderabad practice desk with hybrid flexibility across India—where
+                    advisors deepen domain fluency and own outcomes directly.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1 border-t border-hairline">
+                  {LIFE_AT_APTIVISION_HIGHLIGHTS.map((item) => (
+                    <div key={item.title} className="pt-3 space-y-1">
+                      <div className="flex items-center gap-2 text-sm font-semibold text-ink">
+                        <CheckCircle2 className="w-4 h-4 text-brand shrink-0" />
+                        <span>{item.title}</span>
+                      </div>
+                      <p className="text-xs text-ink-secondary leading-relaxed pl-6">
+                        {item.detail}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="flex flex-wrap items-center gap-4 pt-1">
+                  <Link
+                    href="/careers"
+                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-5 py-2.5 transition-colors"
+                  >
+                    <Users className="w-4 h-4" />
+                    <span>Explore Internal Careers</span>
+                  </Link>
+                  <Link
+                    href="/insights"
+                    className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline"
+                  >
+                    <span>Read Market Insights</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              </div>
+
+              <div className="lg:col-span-6">
+                <div className="group rounded-xl border border-hairline bg-surface overflow-hidden">
+                  <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
+                    <img
+                      src="/images/consulting-library.webp"
+                      alt="Aptivision Consultancy executive study lounge and collaborative advisory space"
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                    />
+                  </div>
+                  <div className="px-4 py-2.5 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-ink-secondary">
+                    <span>Hyderabad Desk &bull; Hybrid Pods</span>
+                    <span className="text-brand font-semibold">DPDP Zero-Fee Candidate Ethos</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
+
+      {/* 9. Contact Us Banner */}
       <CtaBanner />
     </>
   );

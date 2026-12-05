@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight, Mail, MessageSquare, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { ScrollReveal } from "@/components/motion/ScrollReveal";
 
 interface CtaBannerProps {
   headline?: string;
@@ -21,7 +22,8 @@ export function CtaBanner({
       id="contact-us"
       className="scroll-mt-20 bg-surface-tint border-t border-hairline text-ink"
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16">
+        <ScrollReveal className="space-y-8">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="max-w-2xl space-y-2.5">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
@@ -72,6 +74,7 @@ export function CtaBanner({
             {siteConfig.registeredAddress} &bull; Enterprise B2B Desk
           </div>
         </div>
+        </ScrollReveal>
       </div>
     </section>
   );
