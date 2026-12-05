@@ -83,70 +83,35 @@ export function SkillMethodologySection({
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {HOW_WE_DO_MODULES.map((mod, idx) => {
               const Icon = MODULE_ICONS[idx % MODULE_ICONS.length] ?? Compass;
-              const isHighlighted = mod.step === "03";
               return (
                 <div
                   key={mod.step}
-                  className={`group rounded-xl p-5 flex flex-col justify-between space-y-3 transition-all duration-300 hover:-translate-y-1 ${
-                    isHighlighted
-                      ? "bg-plum-ink text-white border border-brand-accent/40 shadow-md hover:shadow-xl"
-                      : "bg-surface border border-hairline-strong/70 shadow-xs hover:shadow-lg hover:border-brand/60"
-                  }`}
+                  className="group bg-surface border border-hairline-strong/70 border-t-[3px] border-t-brand/75 rounded-xl p-5 flex flex-col justify-between space-y-3 shadow-xs hover:shadow-lg hover:border-brand/60 hover:border-t-brand hover:-translate-y-1 transition-all duration-300"
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between gap-2">
-                      <span
-                        className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider ${
-                          isHighlighted
-                            ? "bg-brand-accent text-plum-ink"
-                            : "bg-surface-tint text-brand"
-                        }`}
-                      >
+                      <span className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider bg-surface-tint text-brand group-hover:bg-plum-ink group-hover:text-white transition-colors">
                         <span>{mod.step}</span>
                         <span>/</span>
                         <span>{mod.tag}</span>
                       </span>
-                      <div
-                        className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-colors ${
-                          isHighlighted
-                            ? "bg-white/10 text-brand-accent"
-                            : "bg-surface-tint text-brand group-hover:bg-brand group-hover:text-white"
-                        }`}
-                      >
+                      <div className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 bg-surface-tint text-brand group-hover:bg-brand group-hover:text-white transition-colors">
                         <Icon className="w-4 h-4" />
                       </div>
                     </div>
 
-                    <h3
-                      className={`text-base font-semibold leading-snug ${
-                        isHighlighted ? "text-white" : "text-ink"
-                      }`}
-                    >
+                    <h3 className="text-base font-semibold leading-snug text-ink group-hover:text-brand transition-colors">
                       {mod.title}
                     </h3>
 
-                    <p
-                      className={`text-[13.5px] leading-relaxed ${
-                        isHighlighted ? "text-slate-200" : "text-ink-secondary"
-                      }`}
-                    >
+                    <p className="text-[13.5px] leading-relaxed text-ink-secondary">
                       {mod.summary}
                     </p>
                   </div>
 
                   {variant === "full" ? (
-                    <div
-                      className={`pt-3 border-t text-xs font-medium ${
-                        isHighlighted
-                          ? "border-white/15 text-slate-200"
-                          : "border-hairline text-ink"
-                      }`}
-                    >
-                      <span
-                        className={`font-semibold ${
-                          isHighlighted ? "text-brand-accent" : "text-brand"
-                        }`}
-                      >
+                    <div className="pt-3 border-t border-hairline text-xs font-medium text-ink">
+                      <span className="font-semibold text-brand">
                         Outcome:
                       </span>{" "}
                       {mod.outcome}
