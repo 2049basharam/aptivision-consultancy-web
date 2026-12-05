@@ -4,6 +4,9 @@ const PUBLIC_ROUTES = [
   "/",
   "/services",
   "/industries",
+  "/industries/ecommerce-digital-retail",
+  "/industries/telecom-connectivity",
+  "/industries/healthcare-life-sciences",
   "/approach",
   "/about",
   "/insights",
@@ -46,6 +49,45 @@ test.describe("Aptivision Consultancy E2E", () => {
         mobileMetrics.scrollWidth,
         `Mobile overflow on ${route}`
       ).toBeLessThanOrEqual(mobileMetrics.innerWidth);
+    }
+  });
+
+  test("Homepage renders complete showcase sections and loads editorial images", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/", { waitUntil: "networkidle" });
+
+    for (const phrase of [
+      "Focused, Agile, and Accountable Recruitment Partner",
+      "Skill-Based Intelligence, Capability Mapping & Continuous Learning",
+      "Specialized & Niche IT Technologies",
+      "Contact Centre & IVR",
+      "Eight Core Growth Sectors & Global Capability Hubs",
+      "05 / Our Values",
+      "06 / Why Aptivision Consultancy",
+      "07 / Life at Aptivision Consultancy",
+    ]) {
+      await expect(page.getByText(phrase).first()).toBeVisible();
+    }
+
+    const images = page.locator("img");
+    const imgCount = await images.count();
+    expect(imgCount).toBeGreaterThanOrEqual(4);
+    for (let i = 0; i < imgCount; i++) {
+      const img = images.nth(i);
+      await img.scrollIntoViewIfNeeded();
+      await expect
+        .poll(
+          async () =>
+            img.evaluate(
+              (el) =>
+                (el as HTMLImageElement).complete &&
+                (el as HTMLImageElement).naturalWidth > 0
+            ),
+          { timeout: 5_000 }
+        )
+        .toBe(true);
     }
   });
 

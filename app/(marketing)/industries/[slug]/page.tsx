@@ -25,6 +25,26 @@ const INDUSTRY_IMAGES: Record<string, { src: string; alt: string }> = {
     src: "/images/executive-advisory.webp",
     alt: "Financial services and FinTech advisory boardroom",
   },
+  "ecommerce-digital-retail": {
+    src: "/images/gcc-engineering-studio.webp",
+    alt: "Digital commerce platform architecture team collaborating",
+  },
+  "telecom-connectivity": {
+    src: "/images/campus-hyderabad.webp",
+    alt: "Modern telecom and enterprise network operations campus",
+  },
+  "scm-logistics": {
+    src: "/images/consulting-library.webp",
+    alt: "Supply chain strategy and executive planning lounge",
+  },
+  "infrastructure-projects": {
+    src: "/images/campus-hyderabad.webp",
+    alt: "Modern glass architectural enterprise infrastructure campus",
+  },
+  "healthcare-life-sciences": {
+    src: "/images/executive-advisory.webp",
+    alt: "Healthcare and life sciences advisory leadership review",
+  },
   "engineering-manufacturing": {
     src: "/images/campus-hyderabad.webp",
     alt: "Modern industrial and engineering enterprise campus",

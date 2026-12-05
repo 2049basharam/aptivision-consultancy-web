@@ -205,7 +205,264 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
       },
     ],
   },
+  {
+    slug: "ecommerce-digital-retail",
+    name: "E-Commerce & Digital Retail",
+    shortName: "E-Commerce",
+    seoTitle: "E-Commerce & D2C Talent Acquisition India",
+    seoDescription:
+      "Specialist technology, product, growth, and supply chain hiring for high-scale marketplaces, quick-commerce, and omnichannel retail platforms.",
+    h1: "High-Velocity Talent Acquisition for E-Commerce and Digital Retail",
+    summary:
+      "Peak-season traffic surges, marketplace personalization, and quick-commerce fulfillment demand engineers, catalog data teams, and category leaders who ship reliably under scale.",
+    challenges: [
+      {
+        title: "Peak Traffic & Checkout Latency",
+        detail: "Flash-sale resilience requires distributed backend, search relevance, and reliability engineers tested at millions of concurrent sessions.",
+      },
+      {
+        title: "Full-Stack Conversion & Martech Convergence",
+        detail: "Modern retail platforms blend headless storefronts, CRM/Salesforce Marketing Cloud workflows, and real-time pricing engines.",
+      },
+      {
+        title: "Category & Marketplace Operations Scale",
+        detail: "Expansion across Tier-1 and Tier-2 Indian pin codes requires seasoned category managers, vendor ops leads, and performance marketers.",
+      },
+    ],
+    rolesWeSupport: [
+      "Principal Distributed Systems & Checkout Engineers",
+      "Search Relevance, Pricing & RecSys ML Engineers",
+      "Salesforce Commerce / Order Management Specialists",
+      "Growth Product Managers & Conversion Leads",
+      "Marketplace Category & D2C Operations Heads",
+      "Cloud Infrastructure, SRE & SecOps Specialists",
+    ],
+    applicableServices: [
+      { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
+      { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
+      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+    ],
+    faqs: [
+      {
+        q: "Do you deploy specialist contractors ahead of festive or seasonal e-commerce peaks?",
+        a: "Yes. Through Specialized Contract Staffing, we deploy vetted frontend, backend, QA automation, and SRE contractors on rapid 1–3 week turnaround timelines.",
+      },
+      {
+        q: "Do you support both engineering and commercial marketplace leadership roles?",
+        a: "Yes. Our practice spans platform engineering, AI/ML personalization, ERP/order management specialists, and senior D2C category leadership.",
+      },
+    ],
+  },
+  {
+    slug: "telecom-connectivity",
+    name: "Telecom & Network Infrastructure",
+    shortName: "Telecom",
+    seoTitle: "Telecom, 5G & IVR Contact Centre Hiring India",
+    seoDescription:
+      "Specialized OSS/BSS, 5G core, cloud networking, and Contact Centre / IVR engineering recruitment for telecom operators and network equipment OEMs.",
+    h1: "Specialized Engineering & Contact Centre Hiring for Telecom Leaders",
+    summary:
+      "Carrier-grade 5G rollouts, cloud-native BSS modernization, and AI-enabled customer contact centres require deep domain specialists who rarely surface through generic job boards.",
+    challenges: [
+      {
+        title: "Scarcity of Cloud-Native OSS/BSS & 5G Engineers",
+        detail: "Network virtualization (NFV/SDN) blends telecom protocols with Kubernetes, microservices, and real-time billing platforms.",
+      },
+      {
+        title: "Contact Centre & IVR Modernization",
+        detail: "Moving legacy PBX voice stacks toward Genesys Cloud, Amazon Connect, Cisco UCCE, and conversational AI demands niche voice architects.",
+      },
+      {
+        title: "24/7 Network Operations & Reliability",
+        detail: "Carrier NOC/SOC continuity requires vetted shift-ready SRE, automation, and ServiceNow ITOM specialists.",
+      },
+    ],
+    rolesWeSupport: [
+      "Contact Centre, Genesys, Amazon Connect & IVR Architects",
+      "5G Core, RAN & NFV/SDN Cloud Engineers",
+      "OSS/BSS, BRM & Telecom Billing Specialists",
+      "ServiceNow ITOM / AIOps & NOC Automation Leads",
+      "Network Security & Zero-Trust Infrastructure Architects",
+      "Enterprise B2B Telecom Solution Directors",
+    ],
+    applicableServices: [
+      { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
+      { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
+      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+    ],
+    faqs: [
+      {
+        q: "Does Aptivision recruit specialized Contact Centre and IVR engineers?",
+        a: "Yes. We maintain a dedicated niche IT bench covering Genesys Cloud CX, Amazon Connect, Cisco UCCE/UCCX, Avaya, SIP routing, and conversational voice AI.",
+      },
+      {
+        q: "Can you support multinational telecom R&D GCCs scaling in India?",
+        a: "Yes. Our Project RPO pods source OSS/BSS, cloud-native network, and SRE specialists across Hyderabad, Bengaluru, Pune, and Delhi NCR.",
+      },
+    ],
+  },
+  {
+    slug: "scm-logistics",
+    name: "SCM & Logistics",
+    shortName: "SCM & Logistics",
+    seoTitle: "Supply Chain & Logistics Hiring India",
+    seoDescription:
+      "Executive search and enterprise technology hiring (SAP EWM/TM, Oracle SCM, forecasting AI, control tower ops) for logistics and supply chain leaders.",
+    h1: "Talent Acquisition for Modern Supply Chain and Logistics Networks",
+    summary:
+      "Omnichannel fulfillment, cold-chain visibility, and ERP-connected control towers require both seasoned supply chain leaders and specialized SAP, Oracle, and routing-AI technologists.",
+    challenges: [
+      {
+        title: "Digital Control Tower & ERP Fragmentation",
+        detail: "Integrating WMS/TMS systems with SAP S/4HANA EWM/TM and Oracle Fusion SCM requires hybrid functional-technical talent.",
+      },
+      {
+        title: "Multi-Region Hub Leadership",
+        detail: "Pan-India warehousing, port logistics, and middle-mile networks depend on operational leaders who balance cost per shipment with SLA reliability.",
+      },
+      {
+        title: "Real-Time Demand & Route Optimization",
+        detail: "Scaling logistics-tech firms need OR/ML engineers who convert telemetry into reliable ETA predictions and fleet utilization gains.",
+      },
+    ],
+    rolesWeSupport: [
+      "SAP S/4HANA EWM, TM & IBP Consultants",
+      "Oracle Fusion SCM & WMS Cloud Leads",
+      "VPs of Supply Chain, S&OP & Control Tower Ops",
+      "Network Design, Fleet Analytics & OR/AI Scientists",
+      "IoT Telematics & Cloud Platform Engineers",
+      "3PL Key Account & Trade Compliance Directors",
+    ],
+    applicableServices: [
+      { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
+      { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
+      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+    ],
+    faqs: [
+      {
+        q: "Do you hire SAP and Oracle SCM specialists alongside operations heads?",
+        a: "Yes. We recruit across both ERP technology stacks (SAP EWM/TM/IBP, Oracle Fusion SCM) and senior physical logistics, S&OP, and procurement leadership.",
+      },
+      {
+        q: "Do you handle blue-collar delivery rider or warehouse floor recruitment?",
+        a: "No. We focus strictly on technology, ERP, analytics, corporate operations, and management leadership mandates.",
+      },
+    ],
+  },
+  {
+    slug: "infrastructure-projects",
+    name: "Infrastructure & Capital Projects",
+    shortName: "Infrastructure",
+    seoTitle: "Infrastructure & EPC Leadership Hiring India",
+    seoDescription:
+      "Leadership search, enterprise ERP/project-controls talent, and compliant workforce advisory for energy, transport, data-center, and EPC infrastructure firms.",
+    h1: "Leadership and Technical Talent for Infrastructure and Capital Projects",
+    summary:
+      "Hyperscale data centers, renewable energy grids, urban mobility, and EPC enterprises depend on disciplined project controls, specialized BIM/digital-twin talent, and compliant contractor frameworks.",
+    challenges: [
+      {
+        title: "Hyperscale Data Center & Energy Transition Scarcity",
+        detail: "Rapid expansion of data-center campuses and clean-energy plants has created intense demand for MEP, grid, and project-delivery directors.",
+      },
+      {
+        title: "Project Controls & ERP Governance",
+        detail: "Large multi-year EPC portfolios require Primavera, SAP PS/FICO, and Oracle Primavera Cloud specialists for margin protection.",
+      },
+      {
+        title: "Multi-Site Statutory & OSH Compliance",
+        detail: "Managing specialist engineering consultants across state jurisdictions demands strict alignment with India's OSH Code and wage rules.",
+      },
+    ],
+    rolesWeSupport: [
+      "Project Directors, PMC Heads & Data Center MEP Leads",
+      "SAP PS / S/4HANA Finance & Project Controls Architects",
+      "BIM, GIS & Digital Twin Engineering Managers",
+      "Commercial Contracts, Claims & Procurement Heads",
+      "HSE / ESG Governance & Statutory Compliance Leads",
+      "Renewable Energy Grid & Substation Engineering Leads",
+    ],
+    applicableServices: [
+      { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
+      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+      { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
+    ],
+    faqs: [
+      {
+        q: "Can you hire digital-infrastructure and hyperscale data-center engineering leaders?",
+        a: "Yes. We support data-center MEP, civil/structural PMC leadership, renewable grid specialists, and enterprise project-controls IT roles.",
+      },
+      {
+        q: "Do you support multi-state Labour Code and OSH compliance advisory?",
+        a: "Yes. Our Workforce & HR Operations Advisory helps infrastructure teams align specialist contractor onboarding and wage frameworks with Indian statutory requirements.",
+      },
+    ],
+  },
+  {
+    slug: "healthcare-life-sciences",
+    name: "Healthcare & Life Sciences",
+    shortName: "Healthcare",
+    seoTitle: "Healthcare & Life Sciences Hiring India",
+    seoDescription:
+      "Calibrated talent acquisition for digital health, pharma GCCs, clinical data engineering, medical AI, and HIPAA/DPDP-aware healthcare operations.",
+    h1: "Talent Acquisition for Healthcare, MedTech, and Life Sciences",
+    summary:
+      "Global pharma GCCs, hospital networks, and health-tech innovators need engineering, clinical data, ERP, and leadership talent fluent in strict patient-privacy and quality standards.",
+    challenges: [
+      {
+        title: "Healthcare Data Privacy & Regulatory Rigor",
+        detail: "Engineering teams building EHR, claims, or clinical analytics platforms must operate with HIPAA, GxP, and India DPDP awareness.",
+      },
+      {
+        title: "Pharma GCC & Bio-Informatics Scale",
+        detail: "Hyderabad and Bengaluru life-sciences GCCs compete fiercely for clinical data engineers, Veeva/Salesforce Health Cloud, and AI modeling specialists.",
+      },
+      {
+        title: "Clinical Operations & Enterprise Systems Alignment",
+        detail: "Scaling healthcare enterprises need ServiceNow HRSD/ITSM, SAP/Oracle Cloud ERP, and revenue-cycle analytics leaders.",
+      },
+    ],
+    rolesWeSupport: [
+      "Healthcare Data Engineering & Bio-Informatics Leads",
+      "Applied AI / Medical Imaging & Clinical NLP Scientists",
+      "Salesforce Health Cloud, ServiceNow & Cloud Architects",
+      "SAP Life Sciences & Validated Systems Specialists",
+      "Regulatory Affairs, Quality & Pharmacovigilance Leads",
+      "Hospital Ops, Revenue Cycle & Health-Tech Product Heads",
+    ],
+    applicableServices: [
+      { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
+      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+      { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
+    ],
+    faqs: [
+      {
+        q: "Do you recruit for pharma and life-sciences Global Capability Centers in Hyderabad and Bengaluru?",
+        a: "Yes. Hyderabad is a major hub for global pharma and med-tech GCCs, and we support data engineering, validated enterprise IT, and leadership mandates across the corridor.",
+      },
+      {
+        q: "How do you maintain data privacy in healthcare and life-sciences mandates?",
+        a: "Every candidate workflow strictly enforces unbundled DPDP Act consent, clear retention windows, and partner-backed verification readiness.",
+      },
+    ],
+  },
 ];
+
+export const HOMEPAGE_INDUSTRY_SLUGS = [
+  "technology-saas",
+  "bfsi-fintech",
+  "ecommerce-digital-retail",
+  "telecom-connectivity",
+  "scm-logistics",
+  "infrastructure-projects",
+  "healthcare-life-sciences",
+  "engineering-manufacturing",
+] as const;
+
+export function getHomepageIndustries(): IndustryVertical[] {
+  return HOMEPAGE_INDUSTRY_SLUGS.map((slug) =>
+    INDUSTRY_VERTICALS.find((i) => i.slug === slug)
+  ).filter((item): item is IndustryVertical => Boolean(item));
+}
 
 export function getIndustryBySlug(slug: string): IndustryVertical | undefined {
   return INDUSTRY_VERTICALS.find((i) => i.slug === slug);

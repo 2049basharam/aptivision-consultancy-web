@@ -31,24 +31,44 @@ const SERVICES_MENU = [
 
 const INDUSTRIES_MENU = [
   {
-    href: "/industries/global-capability-centers",
-    title: "Global Capability Centers (GCCs)",
-    desc: "R&D, engineering, and center ramp-up across India.",
-  },
-  {
     href: "/industries/technology-saas",
     title: "Technology & SaaS",
-    desc: "Product, cloud, data, and AI engineering leaders.",
+    desc: "Product, cloud, ERP, data, and AI leaders.",
   },
   {
     href: "/industries/bfsi-fintech",
     title: "BFSI & FinTech",
-    desc: "Compliance-ready risk, ops, and technology hiring.",
+    desc: "Compliance-ready risk, core tech & ops hiring.",
+  },
+  {
+    href: "/industries/ecommerce-digital-retail",
+    title: "E-Commerce & Retail",
+    desc: "Scale checkout, RecSys AI & omnichannel ops.",
+  },
+  {
+    href: "/industries/telecom-connectivity",
+    title: "Telecom & Connectivity",
+    desc: "5G core, OSS/BSS & Contact Centre IVR.",
+  },
+  {
+    href: "/industries/scm-logistics",
+    title: "SCM & Logistics",
+    desc: "SAP/Oracle SCM, fleet AI & network heads.",
+  },
+  {
+    href: "/industries/infrastructure-projects",
+    title: "Infrastructure & EPC",
+    desc: "Data-center MEP, project controls & energy.",
+  },
+  {
+    href: "/industries/healthcare-life-sciences",
+    title: "Healthcare & Life Sciences",
+    desc: "Pharma GCCs, clinical data & med-tech AI.",
   },
   {
     href: "/industries/engineering-manufacturing",
-    title: "Engineering & Manufacturing",
-    desc: "Industrial, EV, automation, and plant leadership.",
+    title: "Industrial & Manufacturing",
+    desc: "Plant ops, EV, automation & Industry 4.0.",
   },
 ];
 
@@ -152,25 +172,33 @@ export function SiteHeader() {
             </button>
 
             {openDropdown === "industries" && (
-              <div className="absolute left-0 top-full pt-2 w-[400px]">
-                <div className="bg-surface border border-hairline rounded-lg shadow-lg p-3 space-y-1">
-                  {INDUSTRIES_MENU.map((item) => (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      className="block rounded-md px-3 py-2.5 hover:bg-surface-tint transition-colors"
-                    >
-                      <div className="text-sm font-semibold text-ink">{item.title}</div>
-                      <div className="text-xs text-ink-secondary mt-0.5">{item.desc}</div>
-                    </Link>
-                  ))}
-                  <div className="pt-2 mt-1 border-t border-hairline">
+              <div className="absolute left-0 top-full pt-2 w-[600px]">
+                <div className="bg-surface border border-hairline rounded-lg shadow-lg p-3">
+                  <div className="grid grid-cols-2 gap-1">
+                    {INDUSTRIES_MENU.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="block rounded-md px-3 py-2 hover:bg-surface-tint transition-colors"
+                      >
+                        <div className="text-sm font-semibold text-ink">{item.title}</div>
+                        <div className="text-xs text-ink-secondary mt-0.5">{item.desc}</div>
+                      </Link>
+                    ))}
+                  </div>
+                  <div className="pt-2 mt-2 border-t border-hairline flex items-center justify-between">
                     <Link
                       href="/industries"
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-brand hover:underline"
                     >
                       <span>All Industries Overview</span>
                       <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                    <Link
+                      href="/industries/global-capability-centers"
+                      className="px-3 py-1.5 text-xs font-medium text-ink-secondary hover:text-brand"
+                    >
+                      India GCC Hub Practice &rarr;
                     </Link>
                   </div>
                 </div>
