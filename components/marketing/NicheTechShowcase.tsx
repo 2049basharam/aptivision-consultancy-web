@@ -55,10 +55,14 @@ export function NicheTechShowcase({
   heading = "Specialized & Niche IT Technologies",
   subcopy = "Certified implementation talent, permanent architects, and delivery pods across eight high-demand enterprise stacks.",
   showRoles = true,
+  imageSrc = "/images/niche-tech-engineering.webp",
+  imageAlt = "Enterprise software, ERP, cloud, and AI architects collaborating",
 }: {
   heading?: string;
   subcopy?: string;
   showRoles?: boolean;
+  imageSrc?: string;
+  imageAlt?: string;
 }) {
   const [activeGroup, setActiveGroup] = useState<TechGroupId>("ALL");
 
@@ -115,8 +119,8 @@ export function NicheTechShowcase({
           <div className="group rounded-xl border border-hairline-strong/70 bg-surface overflow-hidden shadow-sm">
             <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
               <img
-                src="/images/niche-tech-engineering.webp"
-                alt="Enterprise software, ERP, cloud, and AI architects collaborating"
+                src={imageSrc}
+                alt={imageAlt}
                 decoding="async"
                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
               />

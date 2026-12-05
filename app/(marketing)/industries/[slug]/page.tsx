@@ -2,7 +2,18 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import {
+  ArrowRight,
+  Building2,
+  CheckCircle2,
+  Cpu,
+  Factory,
+  HeartPulse,
+  Landmark,
+  Radio,
+  ShoppingBag,
+  Truck,
+} from "lucide-react";
 import { INDUSTRY_VERTICALS, getIndustryBySlug } from "@/content/industries";
 import { siteConfig } from "@/config/site";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
@@ -14,42 +25,26 @@ export function generateStaticParams() {
 
 const INDUSTRY_IMAGES: Record<string, { src: string; alt: string }> = {
   "global-capability-centers": {
-    src: "/images/gcc-engineering-studio.webp",
-    alt: "Global Capability Center engineering collaboration",
+    src: "/images/industry-gcc.webp",
+    alt: "Global Capability Center engineering collaboration floor in modern India campus",
   },
   "technology-saas": {
-    src: "/images/niche-tech-engineering.webp",
-    alt: "Enterprise cloud, ERP, and AI engineering specialists collaborating",
-  },
-  "bfsi-fintech": {
-    src: "/images/executive-advisory.webp",
-    alt: "Financial services and FinTech advisory boardroom",
-  },
-  "ecommerce-digital-retail": {
-    src: "/images/niche-tech-engineering.webp",
-    alt: "Digital commerce software and data architects collaborating",
-  },
-  "telecom-connectivity": {
-    src: "/images/infrastructure-telecom.webp",
-    alt: "Modern glass telecom and enterprise network operations campus",
-  },
-  "scm-logistics": {
-    src: "/images/infrastructure-telecom.webp",
-    alt: "Enterprise supply chain hub and connected architectural skybridge",
-  },
-  "infrastructure-projects": {
-    src: "/images/infrastructure-telecom.webp",
-    alt: "Architectural steel and glass infrastructure operations campus",
-  },
-  "healthcare-life-sciences": {
-    src: "/images/healthcare-enterprise.webp",
-    alt: "Healthcare and life sciences leadership strategy corridor",
-  },
-  "engineering-manufacturing": {
-    src: "/images/campus-hyderabad.webp",
-    alt: "Modern industrial and engineering enterprise campus",
+    src: "/images/industry-saas.webp",
+    alt: "Product engineering architects walking inside sunlit SaaS campus atrium",
   },
 };
+
+const INDUSTRY_ICONS = {
+  "global-capability-centers": Cpu,
+  "technology-saas": Cpu,
+  "bfsi-fintech": Landmark,
+  "ecommerce-digital-retail": ShoppingBag,
+  "telecom-connectivity": Radio,
+  "scm-logistics": Truck,
+  "infrastructure-projects": Building2,
+  "healthcare-life-sciences": HeartPulse,
+  "engineering-manufacturing": Factory,
+} as const;
 
 export async function generateMetadata({
   params,
@@ -149,7 +144,47 @@ export default async function IndustryDetailPage({
                 />
               </div>
             </div>
-          ) : null}
+          ) : (
+            (() => {
+              const SectorIcon =
+                INDUSTRY_ICONS[industry.slug as keyof typeof INDUSTRY_ICONS] ?? Cpu;
+              return (
+                <div className="lg:col-span-5">
+                  <div className="relative overflow-hidden rounded-xl border border-brand-accent/35 bg-plum-ink text-white p-6 sm:p-7 space-y-5 shadow-md">
+                    <div
+                      className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(173,117,255,0.2),_transparent_65%)]"
+                      aria-hidden="true"
+                    />
+                    <div className="relative flex items-center justify-between gap-3">
+                      <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-accent">
+                        {industry.shortName} Practice
+                      </span>
+                      <span className="w-10 h-10 rounded-lg bg-brand-accent/15 border border-brand-accent/35 text-brand-accent flex items-center justify-center shrink-0">
+                        <SectorIcon className="w-5 h-5" aria-hidden="true" />
+                      </span>
+                    </div>
+                    <div className="relative space-y-2.5">
+                      <p className="text-xs font-mono uppercase tracking-wider text-slate-300">
+                        Priority Mandate Coverage
+                      </p>
+                      <ul className="space-y-2 text-sm text-slate-100">
+                        {industry.rolesWeSupport.slice(0, 4).map((role) => (
+                          <li key={role} className="flex items-start gap-2">
+                            <CheckCircle2 className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
+                            <span>{role}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div className="relative pt-4 border-t border-white/15 flex items-center justify-between text-xs font-mono text-slate-300">
+                      <span>3–5 Dossier Shortlists</span>
+                      <span className="text-brand-accent font-semibold">DPDP Verified</span>
+                    </div>
+                  </div>
+                </div>
+              );
+            })()
+          )}
         </div>
       </section>
 

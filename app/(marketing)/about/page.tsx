@@ -49,7 +49,7 @@ export default function AboutPage() {
               About Aptivision Consultancy
             </p>
             <h1 className="font-editorial text-4xl sm:text-5xl font-semibold text-ink leading-[1.14]">
-              Built on Engineering Precision. Focused on Human Capital Excellence.
+              Built on Engineering Precision. Focused on Talent Acquisition Excellence.
             </h1>
             <p className="text-lg text-ink-secondary leading-relaxed">
               Headquartered in Hyderabad, Telangana, Aptivision Consultancy is an independent
@@ -135,8 +135,8 @@ export default function AboutPage() {
           <div className="lg:col-span-7 space-y-8">
             <div className="aspect-[16/9] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
               <img
-                src="/images/consulting-library.webp"
-                alt="Aptivision Consultancy practice lounge and advisory space"
+                src="/images/about-practice-suite.webp"
+                alt="Quiet executive reception and architectural library lounge at Aptivision Consultancy"
                 decoding="async"
                 className="w-full h-full object-cover"
               />
@@ -148,16 +148,11 @@ export default function AboutPage() {
                 </h2>
                 <p className="text-sm text-ink-secondary leading-relaxed">
                   <strong className="text-ink">{siteConfig.name}</strong> operates as an
-                  independent B2B executive search, Project RPO, and specialized staffing practice
+                  independent executive search, Project RPO, and specialized staffing practice
                   founded by{" "}
                   <strong className="text-ink">{siteConfig.contact.founderName}</strong>, separate
                   from software and SaaS technology ventures.
                 </p>
-              <p className="text-sm text-ink-secondary leading-relaxed">
-                From Hyderabad, we serve enterprise product firms and Global Capability Centers across
-                Bengaluru, Pune, Chennai, and NCR, while supporting international stakeholders
-                across US, UK, European, UAE, and Singapore time zones.
-              </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

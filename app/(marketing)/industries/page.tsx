@@ -33,8 +33,8 @@ export default function IndustriesOverviewPage() {
           <div className="lg:col-span-5">
             <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
               <img
-                src="/images/gcc-engineering-studio.webp"
-                alt="Software engineering and product leadership collaboration in modern studio"
+                src="/images/industries-overview-hero.webp"
+                alt="Panoramic glass corporate atrium connecting multi-sector enterprise towers"
                 className="w-full h-full object-cover"
                 fetchPriority="high"
               />

@@ -72,8 +72,8 @@ export default async function CareersPage() {
           <div className="lg:col-span-5">
             <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
               <img
-                src="/images/consulting-library.webp"
-                alt="Calm modern consulting workspace interior at Aptivision Consultancy"
+                src="/images/careers-studio-team.webp"
+                alt="Recruitment and RPO team collaborating in sunlit modern studio"
                 className="w-full h-full object-cover"
                 fetchPriority="high"
               />

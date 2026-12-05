@@ -12,12 +12,16 @@ export function SkillMethodologySection({
   showApproachLink = true,
   sectionId = "what-we-do",
   variant = "full",
+  imageSrc = "/images/gcc-engineering-studio.webp",
+  imageAlt = "Engineering and advisory specialists mapping technical capabilities on whiteboard",
 }: {
   eyebrow?: string;
   heading?: string;
   showApproachLink?: boolean;
   sectionId?: string;
   variant?: "compact" | "full";
+  imageSrc?: string;
+  imageAlt?: string;
 }) {
   return (
     <section
@@ -31,8 +35,8 @@ export function SkillMethodologySection({
               <div className="group rounded-xl border border-hairline-strong/70 bg-surface overflow-hidden shadow-sm">
                 <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
                   <img
-                    src="/images/gcc-engineering-studio.webp"
-                    alt="Engineering and advisory specialists mapping technical capabilities on whiteboard"
+                    src={imageSrc}
+                    alt={imageAlt}
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                   />

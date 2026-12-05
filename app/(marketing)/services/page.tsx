@@ -45,8 +45,8 @@ export default function ServicesOverviewPage() {
           <div className="lg:col-span-5">
             <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
               <img
-                src="/images/executive-advisory.webp"
-                alt="Executive talent strategy consultation session"
+                src="/images/services-overview-hero.webp"
+                alt="Senior recruitment principals reviewing calibrated talent dossiers"
                 className="w-full h-full object-cover"
                 fetchPriority="high"
               />
@@ -139,7 +139,10 @@ export default function ServicesOverviewPage() {
           </div>
 
           {/* Niche & Specialized IT Practices */}
-          <NicheTechShowcase />
+          <NicheTechShowcase
+            imageSrc="/images/services-it-stacks.webp"
+            imageAlt="Enterprise cloud, ERP, and AI practice specialists collaborating in sunlit office"
+          />
 
           {/* Embedded Quality & Verification Layer */}
           <div className="bg-surface-tint border border-hairline rounded-xl p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">

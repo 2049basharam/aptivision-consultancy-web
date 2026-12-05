@@ -66,8 +66,8 @@ export default function ApproachPage() {
           <div className="lg:col-span-5">
             <div className="aspect-[16/10] rounded-xl overflow-hidden border border-hairline bg-surface-tint">
               <img
-                src="/images/campus-hyderabad.webp"
-                alt="Architectural corporate courtyard reflecting structured advisory standards"
+                src="/images/approach-calibration-hero.webp"
+                alt="Principal hiring leaders discussing technical role calibration beside glass partitions"
                 className="w-full h-full object-cover"
                 fetchPriority="high"
               />
@@ -121,6 +121,8 @@ export default function ApproachPage() {
         heading="How Skill Mapping, Evidence Assessment & Bridge Learning Work Together"
         showApproachLink={false}
         sectionId="skill-methodology"
+        imageSrc="/images/approach-skill-audit.webp"
+        imageAlt="Senior technical leads evaluating architecture trade-offs across studio table"
       />
 
       <CtaBanner />
