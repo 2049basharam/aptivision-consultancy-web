@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "HR & Workforce Insights",
   description:
-    "Read Aptivision Consultancy briefings on India GCC recruitment, Labour Code compliance, compensation trends, and structured hiring methodologies.",
+    "Read Aptivision Consultancy briefings on GCC recruitment, Labour Code compliance, compensation trends, and structured hiring methodologies.",
   path: "/insights",
 });
 

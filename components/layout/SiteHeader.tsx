@@ -14,7 +14,7 @@ const SERVICES_MENU = [
   },
   {
     href: "/services/rpo-gcc-hiring",
-    title: "RPO & India GCC Hiring Solutions",
+    title: "RPO & GCC Hiring Solutions",
     desc: "Dedicated recruitment pods and GCC ramp-up governance.",
   },
   {
@@ -198,7 +198,7 @@ export function SiteHeader() {
                       href="/industries/global-capability-centers"
                       className="px-3 py-1.5 text-xs font-medium text-ink-secondary hover:text-brand"
                     >
-                      India GCC Hub Practice &rarr;
+                      GCC Hub Practice &rarr;
                     </Link>
                   </div>
                 </div>

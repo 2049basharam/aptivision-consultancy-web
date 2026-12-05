@@ -68,7 +68,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/services/rpo-gcc-hiring" className="hover:text-white transition-colors">
-                  RPO &amp; India GCC Hiring Solutions
+                  RPO &amp; GCC Hiring Solutions
                 </Link>
               </li>
               <li>

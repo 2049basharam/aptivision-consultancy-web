@@ -19,7 +19,7 @@ const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
   },
   "rpo-gcc-hiring": {
     src: "/images/gcc-engineering-studio.webp",
-    alt: "India Global Capability Center software engineering studio collaboration",
+    alt: "Global Capability Center software engineering studio collaboration",
   },
   "specialized-staffing": {
     src: "/images/gcc-engineering-studio.webp",

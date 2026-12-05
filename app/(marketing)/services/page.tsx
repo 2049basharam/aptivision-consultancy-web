@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "HR & Recruitment Services",
   description:
-    "Explore Aptivision Consultancy services: specialist talent acquisition, project RPO, India GCC hiring, IT contract staffing, and HR advisory.",
+    "Explore Aptivision Consultancy services: specialist talent acquisition, project RPO, GCC hiring, IT contract staffing, and HR advisory.",
   path: "/services",
 });
 

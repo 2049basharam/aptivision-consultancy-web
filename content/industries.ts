@@ -17,12 +17,12 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     slug: "global-capability-centers",
     name: "Global Capability Centers (GCCs)",
     shortName: "Global Capability Centers",
-    seoTitle: "India GCC Hiring & Workforce Partner",
+    seoTitle: "GCC Hiring & Workforce Partner",
     seoDescription:
       "Dedicated RPO, leadership search, and compensation advisory for multinational Global Capability Centers scaling across Hyderabad, Bengaluru, and Pune.",
     h1: "Workforce Strategy and Talent Scale for Global Capability Centers",
     summary:
-      "India's GCC ecosystem is shifting from support operations to core product, cloud, and AI ownership—demanding faster specialist hiring, realistic hub benchmarking, and structured governance.",
+      "The GCC ecosystem is shifting from support operations to core product, cloud, and AI ownership—demanding faster specialist hiring, realistic hub benchmarking, and structured governance.",
     challenges: [
       {
         title: "45+ Day Critical Tech Hiring Bottlenecks",
@@ -46,13 +46,13 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
       "India HR Business Partners & Talent Ops Leads",
     ],
     applicableServices: [
-      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
       { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
     ],
     faqs: [
       {
-        q: "How does Aptivision support new or expanding India Global Capability Centers?",
+        q: "How does Aptivision support new or expanding Global Capability Centers?",
         a: "We deploy dedicated GCC hiring pods alongside site leadership search and Tier-1 vs. Tier-2 compensation benchmarking across Hyderabad, Bengaluru, Pune, and NCR.",
       },
       {
@@ -96,7 +96,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
-      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
     ],
     faqs: [
       {
@@ -240,7 +240,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
-      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
     ],
     faqs: [
       {
@@ -288,7 +288,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
-      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
     ],
     faqs: [
       {
@@ -431,7 +431,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     ],
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
-      { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
     ],
     faqs: [

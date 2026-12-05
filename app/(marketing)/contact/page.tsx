@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Contact & Consultation Request",
   description:
-    "Get in touch with Aptivision Consultancy to discuss permanent hiring, India GCC recruitment, contract staffing, or HR advisory mandates.",
+    "Get in touch with Aptivision Consultancy to discuss permanent hiring, GCC recruitment, contract staffing, or HR advisory mandates.",
   path: "/contact",
 });
 

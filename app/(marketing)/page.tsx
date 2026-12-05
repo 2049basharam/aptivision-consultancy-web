@@ -35,14 +35,14 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Aptivision Consultancy",
   absoluteTitle: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
   description:
-    "Focused talent acquisition, executive search, Project RPO, India GCC hiring, specialized contract staffing, and niche IT recruitment across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR, and Cloud.",
+    "Focused talent acquisition, executive search, Project RPO, GCC hiring, specialized contract staffing, and niche IT recruitment across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR, and Cloud.",
   path: "/",
 });
 
 const HOME_FAQS = [
   {
     q: "What HR consulting and recruitment services does Aptivision Consultancy provide?",
-    a: "Aptivision Consultancy delivers four core practices—Talent Acquisition & Executive Search, RPO Solutions & India GCC Hiring, Specialized Contract Staffing, and Workforce & HR Operations Advisory—alongside dedicated niche IT practices across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, Contact Centre & IVR, and Cloud Technologies.",
+    a: "Aptivision Consultancy delivers four core practices—Talent Acquisition & Executive Search, RPO Solutions & GCC Hiring, Specialized Contract Staffing, and Workforce & HR Operations Advisory—alongside dedicated niche IT practices across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, Contact Centre & IVR, and Cloud Technologies.",
   },
   {
     q: "How does your skill-based evaluation and learning model differ from standard agencies?",
@@ -148,7 +148,7 @@ export default function HomePage() {
                 Delivery Model
               </div>
               <div className="mt-1 text-sm font-medium text-white">
-                Executive Search, RPO Pods, India GCCs &amp; Specialist Contract
+                Executive Search, RPO Pods, GCCs &amp; Specialist Contract
               </div>
             </div>
             <div className="rounded-lg bg-white/[0.06] backdrop-blur-sm border border-white/10 px-4 py-3.5">
@@ -266,7 +266,7 @@ export default function HomePage() {
                 <strong className="font-semibold text-ink">
                   targeted skill-based training and learning bridges
                 </strong>{" "}
-                that accelerate Day-1 productivity for enterprise teams and new India GCCs.
+                that accelerate Day-1 productivity for enterprise teams and new GCCs.
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
                 <Link
@@ -496,7 +496,7 @@ export default function HomePage() {
                 className="inline-flex items-center gap-1.5 rounded-lg border border-hairline bg-surface px-3.5 py-2 text-xs font-semibold text-ink hover:border-brand/50 transition-colors"
               >
                 <Building2 className="w-3.5 h-3.5 text-brand" />
-                <span>India GCC Hub Practice</span>
+                <span>GCC Hub Practice</span>
               </Link>
               <Link
                 href="/industries"

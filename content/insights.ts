@@ -21,20 +21,20 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
   {
     slug: "india-gcc-hiring-playbook-2026",
     category: "GCC & Global Hiring",
-    title: "2026 India GCC Talent & Location Playbook for Global Engineering Leaders",
+    title: "2026 GCC Talent & Location Playbook for Global Engineering Leaders",
     excerpt:
       "How multinational VPs of Engineering can close 45+ day specialist hiring bottlenecks across Hyderabad, Bengaluru, Pune, and emerging Tier-2 hubs.",
     publishedAt: "2026-12-02",
     readTime: "6 min read",
     authorName: "Rakshith Patalay",
     authorRole: "Founder & CEO, Aptivision Consultancy",
-    relatedService: { slug: "rpo-gcc-hiring", label: "RPO & India GCC Hiring Solutions" },
+    relatedService: { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
     relatedIndustry: {
       slug: "global-capability-centers",
       label: "Global Capability Centers (GCCs)",
     },
     keyTakeaways: [
-      "Nasscom–Zinnov benchmarks show 96% of newly established Indian GCCs now carry core product or R&D mandates rather than back-office support.",
+      "Nasscom–Zinnov benchmarks show 96% of newly established GCCs now carry core product or R&D mandates rather than back-office support.",
       "ISF data indicates over 58% of GCCs face 45+ day delays on critical technical roles when relying on uncalibrated agency resume pipelines.",
       "Combining structured role calibration with embedded Project RPO pods cuts interview-to-offer waste while maintaining HQ engineering bar parity.",
     ],

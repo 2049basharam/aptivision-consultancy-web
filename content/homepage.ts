@@ -258,7 +258,7 @@ export const WHY_APTIVISION_PILLARS: WhyAptivisionItem[] = [
     index: "02",
     title: "Niche Talent Sourcing",
     detail:
-      "Targeted competitor-ecosystem mapping and curated passive networks reach senior specialists and India GCC leaders who ignore mass job-portal blasts.",
+      "Targeted competitor-ecosystem mapping and curated passive networks reach senior specialists and GCC leaders who ignore mass job-portal blasts.",
     metric: "Passive Network First",
   },
   {
@@ -305,7 +305,7 @@ export const LIFE_AT_APTIVISION_HIGHLIGHTS = [
   {
     title: "Direct Access to Leaders & Builders",
     detail:
-      "Collaborate directly with engineering VPs, HR heads, and India GCC founders across growth-stage ventures and Fortune-500 hubs.",
+      "Collaborate directly with engineering VPs, HR heads, and GCC founders across growth-stage ventures and Fortune-500 hubs.",
   },
   {
     title: "Hybrid Autonomy & High Ethics",

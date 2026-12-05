@@ -24,7 +24,7 @@ const INTENT_OPTIONS: { value: ServiceIntent; label: string; desc: string }[] = 
   },
   {
     value: "RPO_GCC",
-    label: "RPO & India GCC Hiring Solutions",
+    label: "RPO & GCC Hiring Solutions",
     desc: "Project RPO sprints, embedded pods, or GCC build-out.",
   },
   {
@@ -320,7 +320,7 @@ export function ConsultationWizard({
               rows={4}
               value={projectScope}
               onChange={(e) => setProjectScope(e.target.value)}
-              placeholder="Example: Looking to hire 6 senior backend & cloud engineers in Hyderabad over Q1, or seeking advisory support on India GCC compensation bands."
+              placeholder="Example: Looking to hire 6 senior backend & cloud engineers in Hyderabad over Q1, or seeking advisory support on GCC compensation bands."
               className="w-full rounded-lg border border-hairline-strong bg-canvas px-3.5 py-2.5 text-sm text-ink"
             />
           </div>

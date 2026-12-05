@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Industries Served",
   description:
-    "Sector-specific HR consulting, talent acquisition, and contract staffing across India GCCs, Technology, BFSI, and Engineering.",
+    "Sector-specific HR consulting, talent acquisition, and contract staffing across GCCs, Technology, BFSI, and Engineering.",
   path: "/industries",
 });
 
