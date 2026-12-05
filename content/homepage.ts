@@ -38,68 +38,63 @@ export interface WhyAptivisionItem {
 export const COMPETE_ON_PILLARS: CompetePillar[] = [
   {
     label: "01 / NICHE EXPERTISE",
-    headline: "Deep Domain Practice Over Generalist Breadth",
-    detail:
-      "We operate vertical desks across complex enterprise stacks—SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, Contact Centre/IVR, and Cloud—rather than scraping generic job-board resumes.",
+    headline: "Specialist Tech & Functional Depth",
+    detail: "Dedicated practices across ERP, Cloud, AI, and Voice—never generalist sourcing.",
   },
   {
     label: "02 / CANDIDATE QUALITY",
-    headline: "Verified 3–5 Profile Dossiers, Not Resume Floods",
-    detail:
-      "Every submission undergoes structured technical skill mapping and project-depth verification, protecting engineering managers from low-signal interviews.",
+    headline: "3–5 Verified Shortlist Dossiers",
+    detail: "Competency-mapped talent evidence replaces high-volume resume flooding.",
   },
   {
     label: "03 / DELIVERY SPEED",
-    headline: "Pre-Mapped Corridors Built for Urgent Hiring Windows",
-    detail:
-      "Curated shortlists reach hiring panels in 2–5 weeks (permanent) or 1–3 weeks (specialist contract), keeping product releases and GCC ramp-ups on schedule.",
+    headline: "Pre-Mapped Corridor Execution",
+    detail: "Curated permanent slates in 2–5 weeks and specialist contractors in 1–3 weeks.",
   },
   {
     label: "04 / TRANSPARENCY",
-    headline: "Unfiltered Market Feedback & Real Compensation Data",
-    detail:
-      "Expect open funnel telemetry every week: real talent availability, compensation pushback, off-limits constraints, and honest offer-drop risk flags.",
+    headline: "Unfiltered Market Telemetry",
+    detail: "Open weekly pipeline visibility, pay benchmarks, and honest offer-risk signals.",
   },
   {
     label: "05 / CLIENT RELATIONSHIP",
-    headline: "Principal-Led Ownership From Brief to Day-90 Retention",
-    detail:
-      "The practice advisor who calibrates your hiring bar stays directly accountable through offer acceptance, notice-period engagement, and Day-1 joining.",
+    headline: "Principal-Owned Outcomes",
+    detail: "Senior advisors lead calibration through Day-90 onboarding and retention.",
   },
 ];
 
 export const HOW_WE_DO_MODULES: HowWeDoModule[] = [
   {
     step: "01",
-    tag: "SKILL TAXONOMY",
-    title: "Technical Skill Mapping Before Sourcing",
+    tag: "SKILL MAPPING",
+    title: "Technical Skill Mapping",
     summary:
-      "Instead of forwarding candidates off brittle job titles, we decompose each mandate into production skills, architectural scope, system scale, and adjacent transferable capabilities.",
-    outcome: "Eliminates vague role briefs and miscalibrated interview panels.",
+      "We break roles into production skills and system architecture rather than brittle job titles.",
+    outcome: "Eliminates vague hiring briefs before sourcing begins.",
   },
   {
     step: "02",
-    tag: "EVIDENCE ASSESSMENT",
-    title: "Scenario-Driven Competency Evaluation",
+    tag: "WORK VERIFICATION",
+    title: "Scenario-Based Screening",
     summary:
-      "Candidates are assessed on real implementation decisions—such as SAP S/4HANA ledger migrations, Amazon Connect IVR routing, or ServiceNow CMDB modeling—never keyword frequency.",
-    outcome: "Higher shortlist-to-offer conversion and fewer wasted engineering hours.",
+      "Engineers are vetted on live architecture trade-offs and implementation ownership, not resume keywords.",
+    outcome: "Higher interview-to-offer signal for hiring panels.",
   },
   {
     step: "03",
-    tag: "SKILL-BASED TRAINING & LEARNING",
-    title: "Targeted Bridge Learning & Capability Uplift",
+    tag: "TRAINING & LEARNING",
+    title: "Skill-Based Bridge Learning",
     summary:
-      "When high-aptitude engineers or existing GCC teams face last-mile gaps (e.g., migrating legacy ERP to Cloud, adopting AI/ML workflows, or scaling SRE practices), we architect skill-based upskilling sprints and structured learning playbooks.",
-    outcome: "Faster ramp-up readiness and stronger internal talent retention.",
+      "We align targeted upskilling sprints and readiness playbooks when strong talent needs last-mile stack uplift.",
+    outcome: "Faster Day-1 productivity and stronger GCC ramp readiness.",
   },
   {
     step: "04",
     tag: "PRACTITIONER FLUENCY",
-    title: "Continuous Recruiter Stack Calibration",
+    title: "Continuous Team Upskilling",
     summary:
-      "Our search specialists run weekly learning clinics with technical advisors so the person interviewing your candidate understands module boundaries, cloud trade-offs, and regulatory context.",
-    outcome: "Credible candidate conversations that win passive A-players.",
+      "Search specialists run weekly technical stack briefings across Cloud, ERP, AI, and Voice to vet candidates credibly.",
+    outcome: "Informed conversations that win top passive specialists.",
   },
 ];
 
@@ -131,73 +126,65 @@ export const NICHE_IT_PRACTICES: NicheTechPractice[] = [
     id: "sap",
     category: "ENTERPRISE ERP",
     name: "SAP",
-    summary:
-      "End-to-end functional, technical, and solution architecture hiring for greenfield S/4HANA programs and multi-country rollouts.",
-    stacks: ["SAP S/4HANA", "FICO / MM / SD", "EWM & TM", "SAP BTP & ABAP", "SuccessFactors"],
-    roles: "Functional Leads, Basis & BTP Architects, Program Managers",
+    summary: "Greenfield S/4HANA programs, FICO/EWM, BTP, and multi-country rollouts.",
+    stacks: ["S/4HANA", "FICO / EWM", "SAP BTP", "SuccessFactors"],
+    roles: "Functional Leads, BTP Architects, S/4HANA PMs",
   },
   {
     id: "oracle",
     category: "ENTERPRISE SUITE",
     name: "Oracle",
-    summary:
-      "Specialized talent across Oracle Fusion Cloud ERP/HCM/SCM implementations, EBS migrations, and OCI integration backbones.",
-    stacks: ["Oracle Fusion Cloud", "ERP / HCM / SCM", "OCI Architecture", "OIC & OTBI", "EBS & PL/SQL"],
-    roles: "Fusion Functional Consultants, OIC Developers, OCI Cloud Leads",
+    summary: "Fusion Cloud ERP/HCM/SCM migrations, OIC integrations, and OCI builds.",
+    stacks: ["Fusion Cloud", "OCI", "OIC / OTBI", "EBS & PL/SQL"],
+    roles: "Fusion Functional Leads, OIC Devs, OCI Architects",
   },
   {
     id: "salesforce",
     category: "CRM & REVENUE CLOUD",
     name: "Salesforce",
-    summary:
-      "Certified multi-cloud engineers, solution architects, and RevOps builders for enterprise CRM transformations.",
-    stacks: ["Sales & Service Cloud", "Data Cloud", "Apex & LWC", "CPQ / Revenue", "MuleSoft"],
-    roles: "Technical Architects, Senior Apex/LWC Devs, Release Leads",
+    summary: "Certified multi-cloud CRM builders, RevOps workflows, and CTA architects.",
+    stacks: ["Sales / Service Cloud", "Data Cloud", "Apex & LWC", "MuleSoft"],
+    roles: "Technical Architects, Senior LWC Devs, CPQ Leads",
   },
   {
     id: "servicenow",
     category: "ENTERPRISE WORKFLOWS",
     name: "ServiceNow",
-    summary:
-      "Platform architects and workflow specialists transforming IT service governance, security ops, and employee experiences.",
-    stacks: ["ITSM & ITOM", "CMDB Architecture", "SecOps & GRC", "HRSD", "Flow Designer"],
-    roles: "CSA/CTA Architects, Implementation Leads, Scoped App Devs",
+    summary: "Enterprise workflow automation across IT governance, security ops, and HRSD.",
+    stacks: ["ITSM & ITOM", "CMDB", "SecOps / GRC", "HRSD"],
+    roles: "CSA/CTA Architects, Flow & Scoped App Engineers",
   },
   {
     id: "adp",
     category: "GLOBAL PAYROLL & HCM",
     name: "ADP",
-    summary:
-      "Hard-to-find payroll transformation, interface integration, and regional statutory compliance specialists on ADP ecosystems.",
-    stacks: ["ADP Workforce Now", "GlobalView Payroll", "Vantage HCM", "Time & Attendance", "Payroll APIs"],
-    roles: "ADP Functional Analysts, Payroll Integration Leads, HCM Admins",
+    summary: "Multi-country ADP payroll transformations, statutory compliance, and integrations.",
+    stacks: ["Workforce Now", "GlobalView", "Vantage HCM", "Payroll APIs"],
+    roles: "ADP Analysts, Integration Leads, Payroll Architects",
   },
   {
     id: "ai-ml",
     category: "INTELLIGENT SYSTEMS",
     name: "AI / ML",
-    summary:
-      "Applied AI builders moving enterprise workloads from experimental prototypes into observable, governed production systems.",
-    stacks: ["GenAI & LLMs", "RAG & Agentic AI", "MLOps & PyTorch", "Computer Vision", "Vector Data"],
-    roles: "Applied AI Engineers, Staff ML Scientists, MLOps Architects",
+    summary: "Production LLM, RAG, agentic workflows, MLOps, and applied ML systems.",
+    stacks: ["GenAI / LLMs", "RAG & Agents", "MLOps", "PyTorch"],
+    roles: "Applied AI Engineers, ML Scientists, MLOps Leads",
   },
   {
     id: "contact-centre-ivr",
     category: "CUSTOMER EXPERIENCE INFRA",
     name: "Contact Centre & IVR",
-    summary:
-      "Specialized omnichannel telephony, voice routing, CTI integration, and conversational IVR engineers for high-volume service hubs.",
-    stacks: ["Genesys Cloud CX", "Amazon Connect", "Cisco UCCE / UCCX", "Avaya & SIP", "Voice AI / NLU"],
-    roles: "CCaaS Architects, IVR Call-Flow Devs, Telephony SRE Leads",
+    summary: "Omnichannel voice routing, CTI integration, and conversational IVR engineering.",
+    stacks: ["Genesys Cloud", "Amazon Connect", "Cisco UCCE", "Voice AI"],
+    roles: "CCaaS Architects, IVR Call-Flow Devs, Voice SREs",
   },
   {
     id: "cloud",
     category: "INFRASTRUCTURE & SRE",
     name: "Cloud Technologies",
-    summary:
-      "Multi-cloud infrastructure, security, and platform reliability specialists scaling modern distributed enterprise workloads.",
-    stacks: ["AWS / Azure / GCP", "Kubernetes & Docker", "Terraform / IaC", "DevSecOps", "FinOps & SRE"],
-    roles: "Cloud Architects, Principal DevSecOps, Platform & SRE Leads",
+    summary: "Multi-cloud platform engineering, Kubernetes, IaC, DevSecOps, and FinOps.",
+    stacks: ["AWS / Azure / GCP", "Kubernetes", "Terraform", "DevSecOps"],
+    roles: "Cloud Architects, Platform Engineers, SRE Leads",
   },
 ];
 
@@ -205,44 +192,38 @@ export const OUR_VALUES: CoreValueItem[] = [
   {
     code: "01",
     title: "Principal Ownership",
-    tagline: "We take direct accountability for every outcome.",
-    detail:
-      "Mandates are never tossed over the fence to uncalibrated junior callers. Our senior advisors share responsibility for hiring bar precision, stakeholder alignment, and retention.",
+    tagline: "Direct accountability from scoping to retention.",
+    detail: "Senior advisors own mandate outcomes without delegating calibration to call centers.",
   },
   {
     code: "02",
     title: "Radical Transparency",
-    tagline: "Truthful market telemetry beats comfortable optimism.",
-    detail:
-      "We share unfiltered compensation insights, candidate perceptions of your brand, and real pipeline hurdles upfront so leadership teams make sharp, fast decisions.",
+    tagline: "Honest market feedback over guesswork.",
+    detail: "Clear weekly pipeline data, realistic pay bands, and candid offer-risk insights.",
   },
   {
     code: "03",
-    title: "Depth Over Volume",
-    tagline: "Precision respects everyone's calendar.",
-    detail:
-      "We never compete on how many resumes hit your inbox in 24 hours. We compete on interview-to-offer signal, competency rigor, and architectural fit.",
+    title: "Precision Over Volume",
+    tagline: "Signal respects leadership time.",
+    detail: "Concise, competency-evidenced shortlists instead of dozens of unvetted PDFs.",
   },
   {
     code: "04",
     title: "Agile Speed With Rigor",
-    tagline: "Decisive execution without cutting corners.",
-    detail:
-      "Pre-mapped talent networks and streamlined workflows help us present high-caliber shortlists rapidly while safeguarding statutory and DPDP compliance.",
+    tagline: "Fast execution, clean compliance.",
+    detail: "Rapid shortlist delivery aligned with 2026 Indian Labour Codes and DPDP consent.",
   },
   {
     code: "05",
     title: "Continuous Skill Learning",
-    tagline: "Fluency in evolving tech and human capital.",
-    detail:
-      "Whether evaluating agentic AI architectures or India's 2026 Labour Codes, our practice teams continuously invest in learning alongside the markets we serve.",
+    tagline: "Built around evolving technology.",
+    detail: "We continuously calibrate across AI, Enterprise ERP, Cloud, and modern HR ops.",
   },
   {
     code: "06",
-    title: "Candidate Dignity & Zero-Fee Ethics",
-    tagline: "Respectful journeys build your employer brand.",
-    detail:
-      "Every candidate receives honest role context, timely interview updates, strict DPDP consent controls, and our unwavering commitment to zero candidate fees.",
+    title: "Zero-Fee Integrity",
+    tagline: "Candidate dignity protects your brand.",
+    detail: "Respectful communication, strict data boundaries, and zero fees ever charged to talent.",
   },
 ];
 
@@ -250,66 +231,56 @@ export const WHY_APTIVISION_PILLARS: WhyAptivisionItem[] = [
   {
     index: "01",
     title: "Specialized Technology Recruitment",
-    detail:
-      "Dedicated domain practices across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, Contact Centre & IVR, and Cloud—vetted by practitioners who understand real production stacks.",
+    detail: "Dedicated search across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR, and Cloud.",
     metric: "8 Core IT Stacks",
   },
   {
     index: "02",
     title: "Niche Talent Sourcing",
-    detail:
-      "Targeted competitor-ecosystem mapping and curated passive networks reach senior specialists and GCC leaders who ignore mass job-portal blasts.",
+    detail: "Competitor ecosystem mapping into passive specialist and GCC leadership pools.",
     metric: "Passive Network First",
   },
   {
     index: "03",
     title: "Quality-Focused Submissions",
-    detail:
-      "Structured evaluation caps shortlists at 3–5 dossier-backed candidates per mandate, drastically cutting senior engineering interview hours.",
+    detail: "Capped 3–5 dossier submissions backed by real project and architectural verification.",
     metric: "3–5 Dossiers / Role",
   },
   {
     index: "04",
     title: "Multi-Industry Capabilities",
-    detail:
-      "Cross-sector execution across Technology, BFSI, E-Commerce, Telecom, SCM & Logistics, Infrastructure, Healthcare, and Industrial Manufacturing.",
+    detail: "Proven delivery across Technology, BFSI, E-Commerce, Telecom, SCM, Infra, Health & Mfg.",
     metric: "8 Industry Verticals",
   },
   {
     index: "05",
     title: "Customized Hiring Strategies",
-    detail:
-      "Flexible commercial and delivery architecture—combining executive search, Project RPO pods, compliant contract staffing, and advisory sprints around your roadmap.",
-    metric: "Bespoke Delivery Pods",
+    detail: "Blended executive search, Project RPO pods, contract staffing, and advisory sprints.",
+    metric: "Tailored Pods",
   },
   {
     index: "06",
     title: "Technical Skill Mapping",
-    detail:
-      "Competency blueprints and skill-based learning alignment match adjacent strengths and verify execution capability before offers are extended.",
-    metric: "Competency Blueprints",
+    detail: "Competency blueprints and bridge-learning readiness aligning execution skill to impact.",
+    metric: "Skill Blueprints",
   },
 ];
 
 export const LIFE_AT_APTIVISION_HIGHLIGHTS = [
   {
-    title: "Learning-First Consulting Pods",
-    detail:
-      "Weekly deep-dives into Cloud, SAP, AI/ML, and modern HR law ensure recruiters grow into credible industry advisors rather than script readers.",
+    title: "Learning-First Pods",
+    detail: "Weekly tech and HR-law briefings grow recruiters into true practice advisors.",
   },
   {
-    title: "Measured on Precision, Never Call Quotas",
-    detail:
-      "No boiler-room dial metrics. Consultants are rewarded for thorough market mapping, honest candidate advisory, and enduring placements.",
+    title: "Quality Over Dial Quotas",
+    detail: "Measured on shortlist precision and hiring impact—never call counts.",
   },
   {
-    title: "Direct Access to Leaders & Builders",
-    detail:
-      "Collaborate directly with engineering VPs, HR heads, and GCC founders across growth-stage ventures and Fortune-500 hubs.",
+    title: "Direct Leadership Access",
+    detail: "Partner directly with CTOs, CHROs, and GCC founders on high-stakes hires.",
   },
   {
-    title: "Hybrid Autonomy & High Ethics",
-    detail:
-      "Collaborative Hyderabad practice desk paired with hybrid flexibility, transparent career progression, and strict candidate-protection standards.",
+    title: "Hybrid Autonomy & Ethics",
+    detail: "Hyderabad hub collaboration with hybrid flexibility and zero-fee integrity.",
   },
 ];

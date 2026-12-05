@@ -60,10 +60,10 @@ test.describe("Aptivision Consultancy E2E", () => {
 
     for (const phrase of [
       "Focused, Agile, and Accountable Recruitment Partner",
-      "Skill-Based Intelligence, Capability Mapping & Continuous Learning",
+      "Skill-Based Intelligence, Training & Continuous Learning",
       "Specialized & Niche IT Technologies",
       "Contact Centre & IVR",
-      "Eight Core Growth Sectors & Global Capability Hubs",
+      "Eight Core Sectors & Capability Hubs",
       "05 / Our Values",
       "06 / Why Aptivision Consultancy",
       "07 / Life at Aptivision Consultancy",

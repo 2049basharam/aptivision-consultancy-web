@@ -21,11 +21,13 @@ function getTechGroup(id: string): TechGroupId {
 }
 
 export function NicheTechShowcase({
-  heading = "Deep Recruiting Practices Across Eight Mission-Critical IT Ecosystems",
-  subcopy = "Permanent search, certified implementation contractors, and dedicated GCC pods across enterprise platforms, AI, voice infrastructure, and cloud.",
+  heading = "Specialized & Niche IT Technologies",
+  subcopy = "Certified implementation talent, permanent architects, and GCC delivery pods across eight high-demand stacks.",
+  showRoles = true,
 }: {
   heading?: string;
   subcopy?: string;
+  showRoles?: boolean;
 }) {
   const [activeGroup, setActiveGroup] = useState<TechGroupId>("ALL");
 
@@ -35,9 +37,9 @@ export function NicheTechShowcase({
   }, [activeGroup]);
 
   return (
-    <div className="rounded-2xl border border-hairline bg-surface-tint/60 p-6 sm:p-8 space-y-6">
+    <div className="rounded-2xl border border-hairline bg-surface-tint/60 p-5 sm:p-7 space-y-5">
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
-        <div className="max-w-3xl space-y-1.5">
+        <div className="max-w-2xl space-y-1">
           <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
             <Cpu className="w-4 h-4" />
             <span>Specialized &amp; Niche IT Technologies</span>
@@ -45,7 +47,7 @@ export function NicheTechShowcase({
           <h3 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
             {heading}
           </h3>
-          <p className="text-sm text-ink-secondary leading-relaxed">{subcopy}</p>
+          <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">{subcopy}</p>
         </div>
 
         <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Filter IT practices">
@@ -71,13 +73,13 @@ export function NicheTechShowcase({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
         {visiblePractices.map((tech) => (
           <div
             key={tech.id}
-            className="bg-surface border border-hairline rounded-xl p-5 flex flex-col justify-between space-y-3.5 hover:border-brand/50 transition-colors"
+            className="bg-surface border border-hairline rounded-xl p-4 flex flex-col justify-between space-y-3 hover:border-brand/50 transition-colors"
           >
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
                 {tech.category}
               </div>
@@ -87,8 +89,8 @@ export function NicheTechShowcase({
               <p className="text-xs text-ink-secondary leading-relaxed">
                 {tech.summary}
               </p>
-              <div className="flex flex-wrap gap-1 pt-0.5">
-                {tech.stacks.slice(0, 4).map((stack) => (
+              <div className="flex flex-wrap gap-1">
+                {tech.stacks.slice(0, 3).map((stack) => (
                   <span
                     key={stack}
                     className="rounded border border-hairline bg-canvas px-1.5 py-0.5 font-mono text-[10px] text-ink-secondary"
@@ -99,10 +101,12 @@ export function NicheTechShowcase({
               </div>
             </div>
 
-            <div className="pt-3 border-t border-hairline space-y-2">
-              <div className="text-[11px] text-ink-muted leading-snug">
-                <strong className="text-ink font-medium">Roles:</strong> {tech.roles}
-              </div>
+            <div className="pt-2.5 border-t border-hairline space-y-1.5">
+              {showRoles ? (
+                <div className="text-[11px] text-ink-muted leading-snug">
+                  <strong className="text-ink font-medium">Roles:</strong> {tech.roles}
+                </div>
+              ) : null}
               <Link
                 href={`/contact?intent=TALENT_ACQUISITION&tech=${encodeURIComponent(tech.name)}`}
                 className="inline-flex items-center gap-1 text-xs font-semibold text-brand hover:underline"
