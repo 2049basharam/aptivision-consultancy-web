@@ -4,6 +4,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   Award,
+  BookOpen,
   Building2,
   CheckCircle2,
   Compass,
@@ -36,6 +37,8 @@ import { ScrollReveal } from "@/components/motion/ScrollReveal";
 import { buildPageMetadata } from "@/lib/seo";
 
 const PILLAR_ICONS = [Target, Award, Zap, Eye, Users];
+
+const VALUE_ICONS = [Compass, Eye, Target, Zap, BookOpen, ShieldCheck];
 
 const INDUSTRY_ICONS = {
   "technology-saas": Cpu,
@@ -392,11 +395,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Our Values (Editorial Dark Hairline Manifesto) */}
-      <section id="values" className="scroll-mt-20 bg-plum-ink text-white border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
+      {/* 6. Our Values (Editorial Dark Operating Principles) */}
+      <section
+        id="values"
+        className="scroll-mt-20 relative overflow-hidden bg-plum-ink text-white border-b border-white/10"
+      >
+        <div
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(173,117,255,0.16),_transparent_65%)]"
+          aria-hidden="true"
+        />
+        <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
           <ScrollReveal>
-            <div className="max-w-2xl space-y-1.5">
+            <div className="max-w-2xl space-y-2">
               <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
                 05 / Our Values
               </p>
@@ -407,22 +417,38 @@ export default function HomePage() {
           </ScrollReveal>
 
           <ScrollReveal delayMs={80}>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/15">
-              {OUR_VALUES.map((val) => (
-                <div
-                  key={val.code}
-                  className="p-6 border-r border-b border-white/15 space-y-2 bg-white/[0.02] hover:bg-white/[0.045] transition-colors"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-[11px] font-bold text-brand-accent">
-                      {val.code} &bull; {val.tagline}
-                    </span>
-                    <ShieldCheck className="w-4 h-4 text-brand-accent shrink-0" />
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+              {OUR_VALUES.map((val, idx) => {
+                const Icon = VALUE_ICONS[idx % VALUE_ICONS.length];
+                return (
+                  <div
+                    key={val.code}
+                    className="bg-white/[0.045] border border-white/12 border-t-2 border-t-brand-accent/65 rounded-xl p-6 flex flex-col justify-between space-y-4 hover:bg-white/[0.08] hover:border-brand-accent/60 hover:-translate-y-1 transition-all duration-300 group"
+                  >
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-xs font-bold text-brand-accent bg-brand/35 border border-brand-accent/35 px-2.5 py-0.5 rounded-md">
+                          {val.code}
+                        </span>
+                        <span className="w-9 h-9 rounded-lg bg-brand-accent/15 border border-brand-accent/30 text-brand-accent flex items-center justify-center shrink-0 group-hover:bg-brand-accent group-hover:text-plum-ink transition-colors">
+                          <Icon className="w-4 h-4" aria-hidden="true" />
+                        </span>
+                      </div>
+                      <div className="space-y-1">
+                        <h3 className="font-editorial text-xl font-semibold text-white group-hover:text-brand-accent transition-colors">
+                          {val.title}
+                        </h3>
+                        <p className="text-xs font-medium text-brand-accent/95">
+                          {val.tagline}
+                        </p>
+                      </div>
+                      <p className="text-sm text-slate-200 leading-relaxed">
+                        {val.detail}
+                      </p>
+                    </div>
                   </div>
-                  <h3 className="font-editorial text-lg font-semibold text-white">{val.title}</h3>
-                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{val.detail}</p>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </ScrollReveal>
         </div>
