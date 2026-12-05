@@ -56,12 +56,6 @@ export default function HomePage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-14 pb-10 lg:pt-20 lg:pb-12 space-y-10">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-3.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-accent">
-              <span>Aptivision Consultancy</span>
-              <span aria-hidden="true">&bull;</span>
-              <span>Hyderabad &bull; Pan-India &bull; Global</span>
-            </div>
-
             <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight text-white leading-[1.09]">
               Focused Talent Acquisition, Niche Tech Staffing &amp; HR Advisory
             </h1>
