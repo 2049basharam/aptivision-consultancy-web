@@ -5,6 +5,7 @@ export interface IndustryVertical {
   seoTitle: string;
   seoDescription: string;
   h1: string;
+  cardBlurb: string;
   summary: string;
   challenges: { title: string; detail: string }[];
   rolesWeSupport: string[];
@@ -21,6 +22,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Dedicated RPO, leadership search, and compensation advisory for multinational Global Capability Centers scaling across Hyderabad, Bengaluru, and Pune.",
     h1: "Workforce Strategy and Talent Scale for Global Capability Centers",
+    cardBlurb: "Dedicated RPO pods, site leaders, and pay benchmarks for scaling hubs.",
     summary:
       "The GCC ecosystem is shifting from support operations to core product, cloud, and AI ownership—demanding faster specialist hiring, realistic hub benchmarking, and structured governance.",
     challenges: [
@@ -69,6 +71,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Hire vetted software, cloud, AI/ML, and product leaders across India through calibrated permanent search and contract staffing.",
     h1: "Technical Hiring and Engineering Staffing for Software & Product Teams",
+    cardBlurb: "Vetted software, cloud, AI/ML, and product leadership without interview fatigue.",
     summary:
       "Growth-stage SaaS companies and enterprise technology teams cannot afford mis-hires or endless interview loops. We pair domain calibration with fast permanent and contract delivery.",
     challenges: [
@@ -117,6 +120,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Compliance-conscious talent acquisition and specialist staffing for banks, NBFCs, insurers, and regulated FinTech firms.",
     h1: "Compliance-Ready Talent Solutions for BFSI and FinTech Enterprises",
+    cardBlurb: "Regulated core-tech, risk, payments security, and DPDP-compliant search.",
     summary:
       "Financial institutions and FinTech platforms balance rapid digital modernization with strict regulatory scrutiny, requiring verified credentials and clean DPDP governance.",
     challenges: [
@@ -165,6 +169,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Technical and leadership hiring solutions for industrial, EV, automation, and engineering enterprises across India.",
     h1: "Leadership and Technical Hiring for Engineering and Manufacturing",
+    cardBlurb: "Plant heads, EV/embedded engineers, automation leads, and Labour Code readiness.",
     summary:
       "India's industrial, EV, semiconductor-adjacent, and precision manufacturing corridors require seasoned technical leaders, R&D engineers, and Labour Code compliant workforce structures.",
     challenges: [
@@ -213,6 +218,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Specialist technology, product, growth, and supply chain hiring for high-scale marketplaces, quick-commerce, and omnichannel retail platforms.",
     h1: "High-Velocity Talent Acquisition for E-Commerce and Digital Retail",
+    cardBlurb: "Distributed commerce engineers, RecSys AI, martech, and marketplace leaders.",
     summary:
       "Peak-season traffic surges, marketplace personalization, and quick-commerce fulfillment demand engineers, catalog data teams, and category leaders who ship reliably under scale.",
     challenges: [
@@ -261,6 +267,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Specialized OSS/BSS, 5G core, cloud networking, and Contact Centre / IVR engineering recruitment for telecom operators and network equipment OEMs.",
     h1: "Specialized Engineering & Contact Centre Hiring for Telecom Leaders",
+    cardBlurb: "5G core, OSS/BSS, network reliability, and Contact Centre IVR engineers.",
     summary:
       "Carrier-grade 5G rollouts, cloud-native BSS modernization, and AI-enabled customer contact centres require deep domain specialists who rarely surface through generic job boards.",
     challenges: [
@@ -309,6 +316,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Executive search and enterprise technology hiring (SAP EWM/TM, Oracle SCM, forecasting AI, control tower ops) for logistics and supply chain leaders.",
     h1: "Talent Acquisition for Modern Supply Chain and Logistics Networks",
+    cardBlurb: "SAP EWM/TM, Oracle SCM, control tower ops, and routing analytics talent.",
     summary:
       "Omnichannel fulfillment, cold-chain visibility, and ERP-connected control towers require both seasoned supply chain leaders and specialized SAP, Oracle, and routing-AI technologists.",
     challenges: [
@@ -357,6 +365,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Leadership search, enterprise ERP/project-controls talent, and compliant workforce advisory for energy, transport, data-center, and EPC infrastructure firms.",
     h1: "Leadership and Technical Talent for Infrastructure and Capital Projects",
+    cardBlurb: "Data-center MEP, EPC project controls, clean energy grids, and OSH advisory.",
     summary:
       "Hyperscale data centers, renewable energy grids, urban mobility, and EPC enterprises depend on disciplined project controls, specialized BIM/digital-twin talent, and compliant contractor frameworks.",
     challenges: [
@@ -405,6 +414,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     seoDescription:
       "Calibrated talent acquisition for digital health, pharma GCCs, clinical data engineering, medical AI, and HIPAA/DPDP-aware healthcare operations.",
     h1: "Talent Acquisition for Healthcare, MedTech, and Life Sciences",
+    cardBlurb: "Pharma GCC clinical data engineers, medical AI, and validated IT systems.",
     summary:
       "Global pharma GCCs, hospital networks, and health-tech innovators need engineering, clinical data, ERP, and leadership talent fluent in strict patient-privacy and quality standards.",
     challenges: [

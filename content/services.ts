@@ -7,9 +7,11 @@ export interface ServicePillar {
   seoTitle: string;
   seoDescription: string;
   h1: string;
+  cardBlurb: string;
   lead: string;
   ctaLabel: string;
   bestFor: string;
+  timelineShort: string;
   typicalTimeline: string;
   commercialModel: string;
   complianceScope: string;
@@ -30,9 +32,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     seoDescription:
       "Precision permanent recruitment and leadership search in India and global corridors. Calibrated shortlists built for engineering, product, and corporate leaders.",
     h1: "Specialist Talent Acquisition and Leadership Search",
+    cardBlurb: "Permanent leadership and specialist search built on calibrated skill mapping and 3–5 dossier shortlists.",
     lead: "Conventional agencies optimize for resume volume. We focus on calibrated market mapping and structured candidate evaluation—delivering focused shortlists that respect your hiring team's time.",
     ctaLabel: "Submit a Hiring Mandate",
     bestFor: "Critical IC, Engineering/Product Leadership & CXO Roles",
+    timelineShort: "2–5 Weeks",
     typicalTimeline: "2–5 Weeks to Curated Shortlist",
     commercialModel: "Contingency or Milestone-Retained Search",
     complianceScope: "DPDP Section 5/6 Candidate Notice & Consent Audit",
@@ -98,9 +102,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     seoDescription:
       "Scale your Global Capability Center or enterprise hiring function with project RPO, embedded recruiters, and structured talent intelligence.",
     h1: "Recruitment Process Outsourcing and GCC Hiring Solutions",
+    cardBlurb: "Dedicated Project RPO pods, pay benchmarking, and scale governance for growing capability hubs.",
     lead: "Scaling an engineering or operations hub demands more than job board postings. We embed dedicated recruitment pods, local market compensation intelligence, and disciplined hiring governance to scale your team predictably.",
     ctaLabel: "Scope a GCC or RPO Engagement",
     bestFor: "10–100+ Role Hiring Sprints & GCC Build-Outs",
+    timelineShort: "4–16 Weeks",
     typicalTimeline: "4–16 Week Dedicated Hiring Sprints",
     commercialModel: "Monthly Pod Retainer + Milestone Success Fee",
     complianceScope: "DPDP Governance + Cross-Border Reporting Cadence",
@@ -157,9 +163,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     seoDescription:
       "Deploy vetted software, cloud, data, and professional contract specialists in India under compliant fixed-term and contract-to-hire frameworks.",
     h1: "Specialized Technology and Professional Contract Staffing",
+    cardBlurb: "Deploy vetted IT, cloud, ERP, and functional contractors aligned with 2026 Indian Labour Codes.",
     lead: "Access vetted engineering, product, data, and functional specialists for project peaks, capability transitions, and interim mandates—backed by transparent commercial terms and Indian Labour Code compliance.",
     ctaLabel: "Request Specialist Contractors",
     bestFor: "Project Peaks, GCC Interim Pods & Contract-to-Hire",
+    timelineShort: "1–3 Weeks",
     typicalTimeline: "1–3 Weeks Deployment Readiness",
     commercialModel: "Transparent Monthly Billing Markup",
     complianceScope: "2026 Labour Codes (50% Wage Rule, OSH Code, FTE Parity)",
@@ -216,9 +224,11 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     seoDescription:
       "Practical HR consulting sprints for India and global teams: org architecture, GCC compensation benchmarking, hiring playbooks, and Labour Code readiness.",
     h1: "Workforce Architecture and HR Operations Advisory",
+    cardBlurb: "Fixed-fee org design, pay bands, skill taxonomies, and DPDP / Labour Code readiness sprints.",
     lead: "We help scaling organizations design clear role frameworks, market-aligned compensation bands, structured hiring workflows, and compliant HR operations built for India's modern regulatory environment.",
     ctaLabel: "Book an Advisory Briefing",
     bestFor: "GCC Setup Readiness, Org Design & Compliance Audits",
+    timelineShort: "4–8 Weeks",
     typicalTimeline: "4–8 Week Fixed-Fee Advisory Sprints",
     commercialModel: "Fixed-Fee Diagnostic & Playbook Sprints",
     complianceScope: "DPDP Candidate Flows & Labour Code Operational Readiness",

@@ -19,24 +19,24 @@ export function CtaBanner({
   return (
     <section
       id="contact-us"
-      className="scroll-mt-20 bg-plum-ink text-white border-t border-white/10"
+      className="scroll-mt-20 bg-surface-tint border-t border-hairline text-ink"
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-10">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
-          <div className="max-w-2xl space-y-3">
-            <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
+          <div className="max-w-2xl space-y-2.5">
+            <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
               Contact Us &bull; {siteConfig.responseSla}
             </p>
-            <h2 className="font-editorial text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-white">
+            <h2 className="font-editorial text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-ink">
               {headline}
             </h2>
-            <p className="text-slate-300 text-base leading-relaxed">{subcopy}</p>
+            <p className="text-ink-secondary text-sm sm:text-base leading-relaxed">{subcopy}</p>
           </div>
 
-          <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row items-stretch sm:items-center gap-3.5 shrink-0">
+          <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row items-stretch sm:items-center gap-3 shrink-0">
             <Link
               href={primaryHref}
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-brand-accent hover:bg-purple-300 text-plum-ink font-semibold text-sm px-6 py-3.5 transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-brand hover:bg-brand-hover text-white font-semibold text-sm px-6 py-3.5 transition-colors"
             >
               <span>{primaryLabel}</span>
               <ArrowRight className="w-4 h-4" />
@@ -45,30 +45,30 @@ export function CtaBanner({
               href={siteConfig.contact.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/25 hover:border-white/50 text-white text-sm font-medium px-5 py-3.5 transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-hairline-strong bg-surface hover:border-brand text-ink text-sm font-semibold px-5 py-3.5 transition-colors"
             >
-              <MessageSquare className="w-4 h-4 text-brand-accent" />
+              <MessageSquare className="w-4 h-4 text-brand" />
               <span>WhatsApp Advisory</span>
             </a>
           </div>
         </div>
 
-        <div className="pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm text-slate-300">
+        <div className="pt-5 border-t border-hairline grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs sm:text-sm text-ink-secondary">
           <a
             href={`mailto:${siteConfig.contact.email}`}
-            className="flex items-center gap-2.5 hover:text-white transition-colors break-all"
+            className="flex items-center gap-2 hover:text-brand transition-colors break-all font-medium"
           >
-            <Mail className="w-4 h-4 text-brand-accent shrink-0" />
+            <Mail className="w-4 h-4 text-brand shrink-0" />
             <span>{siteConfig.contact.email}</span>
           </a>
           <a
             href={siteConfig.contact.phoneHref}
-            className="flex items-center gap-2.5 hover:text-white transition-colors"
+            className="flex items-center gap-2 hover:text-brand transition-colors font-medium"
           >
-            <Phone className="w-4 h-4 text-brand-accent shrink-0" />
+            <Phone className="w-4 h-4 text-brand shrink-0" />
             <span>{siteConfig.contact.phoneDisplay}</span>
           </a>
-          <div className="font-mono text-xs text-slate-400 flex items-center sm:justify-end">
+          <div className="font-mono text-xs text-ink-muted flex items-center sm:justify-end">
             {siteConfig.registeredAddress} &bull; Enterprise B2B Desk
           </div>
         </div>

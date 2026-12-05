@@ -6,10 +6,10 @@ import { ArrowRight, Cpu } from "lucide-react";
 import { NICHE_IT_PRACTICES } from "@/content/homepage";
 
 const TECH_GROUPS = [
-  { id: "ALL", label: "All 8 Practices" },
-  { id: "ENTERPRISE", label: "Enterprise ERP & CRM" },
+  { id: "ALL", label: "All (8)" },
+  { id: "ENTERPRISE", label: "ERP & CRM" },
   { id: "WORKFLOW", label: "Workflow & Payroll" },
-  { id: "AI_CLOUD_VOICE", label: "AI, Cloud & Contact Centre" },
+  { id: "AI_CLOUD_VOICE", label: "AI, Cloud & Voice" },
 ] as const;
 
 type TechGroupId = (typeof TECH_GROUPS)[number]["id"];
@@ -22,7 +22,7 @@ function getTechGroup(id: string): TechGroupId {
 
 export function NicheTechShowcase({
   heading = "Specialized & Niche IT Technologies",
-  subcopy = "Certified implementation talent, permanent architects, and GCC delivery pods across eight high-demand stacks.",
+  subcopy = "Certified implementation talent, permanent architects, and delivery pods across eight high-demand enterprise stacks.",
   showRoles = true,
 }: {
   heading?: string;
@@ -37,9 +37,9 @@ export function NicheTechShowcase({
   }, [activeGroup]);
 
   return (
-    <div className="rounded-2xl border border-hairline bg-surface-tint/60 p-5 sm:p-7 space-y-5">
+    <div className="rounded-2xl border border-hairline bg-surface-tint/50 p-5 sm:p-7 space-y-5">
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
-        <div className="max-w-2xl space-y-1">
+        <div className="max-w-xl space-y-1">
           <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
             <Cpu className="w-4 h-4" />
             <span>Specialized &amp; Niche IT Technologies</span>
@@ -50,7 +50,11 @@ export function NicheTechShowcase({
           <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">{subcopy}</p>
         </div>
 
-        <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Filter IT practices">
+        <div
+          className="inline-flex flex-wrap items-center gap-1.5 rounded-xl border border-hairline bg-surface p-1 shrink-0"
+          role="tablist"
+          aria-label="Filter IT practices"
+        >
           {TECH_GROUPS.map((grp) => {
             const active = activeGroup === grp.id;
             return (
@@ -60,10 +64,10 @@ export function NicheTechShowcase({
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveGroup(grp.id)}
-                className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
                   active
-                    ? "bg-brand text-white"
-                    : "border border-hairline bg-surface text-ink-secondary hover:text-ink"
+                    ? "bg-brand text-white shadow-xs"
+                    : "text-ink-secondary hover:text-ink hover:bg-canvas"
                 }`}
               >
                 {grp.label}
@@ -73,11 +77,17 @@ export function NicheTechShowcase({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-        {visiblePractices.map((tech) => (
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-hairline rounded-xl overflow-hidden bg-surface divide-y sm:divide-y-0 sm:grid-flow-row">
+        {visiblePractices.map((tech, idx) => (
           <div
             key={tech.id}
-            className="bg-surface border border-hairline rounded-xl p-4 flex flex-col justify-between space-y-3 hover:border-brand/50 transition-colors"
+            className={`p-5 flex flex-col justify-between space-y-3.5 transition-colors hover:bg-surface-tint/35 border-hairline ${
+              idx % 4 !== 3 ? "lg:border-r" : ""
+            } ${idx % 2 === 0 ? "sm:border-r lg:border-r-0" : ""} ${
+              idx < visiblePractices.length - (visiblePractices.length % 4 || 4)
+                ? "lg:border-b"
+                : ""
+            } ${idx < visiblePractices.length - 2 ? "sm:border-b lg:border-b-0" : ""}`}
           >
             <div className="space-y-2">
               <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
@@ -89,7 +99,7 @@ export function NicheTechShowcase({
               <p className="text-xs text-ink-secondary leading-relaxed">
                 {tech.summary}
               </p>
-              <div className="flex flex-wrap gap-1">
+              <div className="flex flex-wrap gap-1 pt-0.5">
                 {tech.stacks.slice(0, 3).map((stack) => (
                   <span
                     key={stack}
@@ -101,7 +111,7 @@ export function NicheTechShowcase({
               </div>
             </div>
 
-            <div className="pt-2.5 border-t border-hairline space-y-1.5">
+            <div className="pt-2.5 border-t border-hairline/70 space-y-1.5">
               {showRoles ? (
                 <div className="text-[11px] text-ink-muted leading-snug">
                   <strong className="text-ink font-medium">Roles:</strong> {tech.roles}

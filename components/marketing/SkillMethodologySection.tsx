@@ -52,11 +52,11 @@ export function SkillMethodologySection({
               {heading}
             </h2>
             <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
-              Legacy agencies match outdated job titles and discard adaptable builders. We organize
-              hiring around{" "}
+              Legacy agencies match outdated job titles and discard adaptable builders. We anchor
+              delivery in{" "}
               <strong className="font-semibold text-ink">
-                technical skill mapping, live scenario vetting, and targeted skill-based training
-                and learning sprints
+                technical skill mapping, scenario vetting, and targeted skill-based training and
+                learning sprints
               </strong>{" "}
               so teams ramp faster and retain longer.
             </p>
@@ -74,11 +74,11 @@ export function SkillMethodologySection({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="rounded-xl border border-hairline bg-surface overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-hairline">
           {HOW_WE_DO_MODULES.map((mod) => (
             <div
               key={mod.step}
-              className="rounded-xl border border-hairline bg-surface p-5 flex flex-col justify-between space-y-3"
+              className="p-5 flex flex-col justify-between space-y-2.5"
             >
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between">
@@ -90,7 +90,7 @@ export function SkillMethodologySection({
                 <h3 className="text-base font-semibold text-ink leading-snug">
                   {mod.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+                <p className="text-xs text-ink-secondary leading-relaxed">
                   {mod.summary}
                 </p>
               </div>

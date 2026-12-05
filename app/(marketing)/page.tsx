@@ -5,11 +5,11 @@ import {
   ArrowRight,
   Award,
   Building2,
+  CheckCircle2,
   Compass,
   Cpu,
   Layers,
   ShieldCheck,
-  Sparkles,
   Target,
   Users,
   Zap,
@@ -50,10 +50,10 @@ export default function HomePage() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#160A2E]/95 via-[#160A2E]/80 to-[#160A2E]/30"
+          className="absolute inset-0 bg-gradient-to-r from-[#160A2E]/95 via-[#160A2E]/78 to-[#160A2E]/25"
         />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-14 pb-10 lg:pt-18 lg:pb-12 space-y-8">
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-14 pb-10 lg:pt-20 lg:pb-12 space-y-10">
           <div className="max-w-3xl space-y-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-3.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-accent">
               <span>Aptivision Consultancy</span>
@@ -61,7 +61,7 @@ export default function HomePage() {
               <span>Hyderabad &bull; Pan-India &bull; Global</span>
             </div>
 
-            <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight text-white leading-[1.1]">
+            <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight text-white leading-[1.09]">
               Focused Talent Acquisition, Niche Tech Staffing &amp; HR Advisory
             </h1>
 
@@ -87,30 +87,38 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-5 border-t border-white/15 text-xs">
-            <div className="rounded-lg bg-white/[0.06] backdrop-blur-sm border border-white/10 px-3.5 py-2.5">
+          <div className="pt-6 border-t border-white/20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 text-xs">
+            <div>
               <div className="font-mono text-[10px] uppercase tracking-wider text-brand-accent font-semibold">
                 Niche IT Desks
               </div>
-              <div className="mt-0.5 text-white font-medium">SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR &amp; Cloud</div>
+              <div className="mt-1 text-slate-100 font-medium leading-snug">
+                SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR &amp; Cloud
+              </div>
             </div>
-            <div className="rounded-lg bg-white/[0.06] backdrop-blur-sm border border-white/10 px-3.5 py-2.5">
+            <div className="lg:border-l lg:border-white/15 lg:pl-6">
               <div className="font-mono text-[10px] uppercase tracking-wider text-brand-accent font-semibold">
                 Core Practices
               </div>
-              <div className="mt-0.5 text-white font-medium">Executive Search, RPO &amp; GCC, Contract Staffing &amp; HR Advisory</div>
+              <div className="mt-1 text-slate-100 font-medium leading-snug">
+                Executive Search, RPO &amp; GCC, Contract Staffing &amp; HR Advisory
+              </div>
             </div>
-            <div className="rounded-lg bg-white/[0.06] backdrop-blur-sm border border-white/10 px-3.5 py-2.5">
+            <div className="lg:border-l lg:border-white/15 lg:pl-6">
               <div className="font-mono text-[10px] uppercase tracking-wider text-brand-accent font-semibold">
                 Methodology
               </div>
-              <div className="mt-0.5 text-white font-medium">Technical Skill Mapping &amp; Bridge-Learning Readiness</div>
+              <div className="mt-1 text-slate-100 font-medium leading-snug">
+                Technical Skill Mapping &amp; Bridge-Learning Readiness
+              </div>
             </div>
-            <div className="rounded-lg bg-white/[0.06] backdrop-blur-sm border border-white/10 px-3.5 py-2.5">
+            <div className="lg:border-l lg:border-white/15 lg:pl-6">
               <div className="font-mono text-[10px] uppercase tracking-wider text-brand-accent font-semibold">
                 Governance
               </div>
-              <div className="mt-0.5 text-white font-medium">DPDP Consent, 2026 Labour Codes &amp; 1-Day Response</div>
+              <div className="mt-1 text-slate-100 font-medium leading-snug">
+                DPDP Consent, 2026 Labour Codes &amp; 1-Day Response
+              </div>
             </div>
           </div>
         </div>
@@ -118,7 +126,7 @@ export default function HomePage() {
 
       {/* 2. Who We Are */}
       <section id="who-we-are" className="scroll-mt-20 border-b border-hairline bg-surface">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-3.5">
               <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
@@ -130,7 +138,7 @@ export default function HomePage() {
               <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
                 Headquartered in Hyderabad with cross-border overlap across the US, UK, Europe,
                 UAE, and Singapore, Aptivision Consultancy is an independent search, RPO, and HR
-                advisory partner led directly by domain practitioners—never outsourced call desks.
+                advisory firm led directly by domain practitioners—never outsourced call desks.
               </p>
             </div>
 
@@ -152,11 +160,11 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 pt-2">
             {COMPETE_ON_PILLARS.map((item) => (
               <div
                 key={item.label}
-                className="rounded-xl border border-hairline bg-canvas p-4 space-y-1.5 hover:border-brand/40 transition-colors"
+                className="border-t-2 border-brand/35 pt-4 space-y-1.5"
               >
                 <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
                   {item.label}
@@ -200,22 +208,22 @@ export default function HomePage() {
               {SERVICE_PILLARS.map((service) => (
                 <div
                   key={service.slug}
-                  className="bg-canvas border border-hairline rounded-xl p-5 flex flex-col justify-between space-y-4 hover:border-hairline-strong transition-colors"
+                  className="bg-canvas border border-hairline rounded-xl p-5 flex flex-col justify-between space-y-4 hover:border-brand/40 transition-colors"
                 >
                   <div className="space-y-2.5">
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-mono text-xs font-semibold text-brand bg-surface px-2 py-0.5 rounded border border-hairline">
                         {service.index}
                       </span>
-                      <span className="font-mono text-[10px] text-ink-muted">
-                        {service.typicalTimeline}
+                      <span className="font-mono text-[11px] text-ink-muted whitespace-nowrap">
+                        {service.timelineShort}
                       </span>
                     </div>
                     <h3 className="text-base font-semibold text-ink leading-snug">
                       {service.title}
                     </h3>
-                    <p className="text-xs text-ink-secondary leading-relaxed line-clamp-3">
-                      {service.lead}
+                    <p className="text-xs text-ink-secondary leading-relaxed">
+                      {service.cardBlurb}
                     </p>
                   </div>
 
@@ -243,7 +251,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Industries We Serve (8 Verticals + GCC Hub Link) */}
+      {/* 5. Industries We Serve (Clean Hairline Matrix — Uncut Descriptions) */}
       <section id="industries" className="scroll-mt-20 border-b border-hairline bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-7">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -273,19 +281,23 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-            {industries.map((ind) => (
+          <div className="rounded-xl border border-hairline bg-surface overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+            {industries.map((ind, idx) => (
               <Link
                 key={ind.slug}
                 href={`/industries/${ind.slug}`}
-                className="bg-surface border border-hairline rounded-xl p-4 flex flex-col justify-between space-y-2.5 hover:border-brand/50 transition-colors group"
+                className={`p-5 flex flex-col justify-between space-y-3 hover:bg-surface-tint/45 transition-colors group border-hairline ${
+                  idx % 4 !== 3 ? "lg:border-r" : ""
+                } ${idx < 4 ? "lg:border-b" : ""} ${
+                  idx % 2 === 0 ? "sm:border-r lg:border-r" : "sm:border-r-0"
+                } ${idx < 6 ? "sm:border-b" : ""} ${idx < 7 ? "border-b sm:border-b" : ""}`}
               >
                 <div className="space-y-1.5">
                   <h3 className="text-sm sm:text-base font-semibold text-ink group-hover:text-brand transition-colors">
                     {ind.name}
                   </h3>
-                  <p className="text-xs text-ink-secondary leading-relaxed line-clamp-2">
-                    {ind.summary}
+                  <p className="text-xs text-ink-secondary leading-relaxed">
+                    {ind.cardBlurb}
                   </p>
                 </div>
                 <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand">
@@ -298,9 +310,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Our Values (Compact Dark Band) */}
+      {/* 6. Our Values (Editorial Dark Hairline Manifesto) */}
       <section id="values" className="scroll-mt-20 bg-plum-ink text-white border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-7">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
           <div className="max-w-2xl space-y-1.5">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
               05 / Our Values
@@ -310,29 +322,29 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/15">
             {OUR_VALUES.map((val) => (
               <div
                 key={val.code}
-                className="rounded-xl border border-white/15 bg-white/[0.04] p-4 sm:p-5 space-y-1.5"
+                className="p-6 border-r border-b border-white/15 space-y-2 bg-white/[0.02]"
               >
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2">
                   <span className="font-mono text-[11px] font-bold text-brand-accent">
                     {val.code} &bull; {val.tagline}
                   </span>
                   <ShieldCheck className="w-4 h-4 text-brand-accent shrink-0" />
                 </div>
                 <h3 className="font-editorial text-lg font-semibold text-white">{val.title}</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">{val.detail}</p>
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{val.detail}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 7. Why Aptivision Consultancy (6 Differentiators) */}
-      <section id="why-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface-tint/60">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-7">
+      {/* 7. Why Aptivision Consultancy (Editorial Two-Column Capability List) */}
+      <section id="why-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16 space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-2xl space-y-1">
               <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
@@ -351,25 +363,32 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 border-t border-hairline">
             {WHY_APTIVISION_PILLARS.map((item, idx) => {
               const Icons = [Cpu, Target, Award, Layers, Compass, Zap];
               const Icon = Icons[idx % Icons.length];
               return (
                 <div
                   key={item.title}
-                  className="bg-surface border border-hairline rounded-xl p-5 space-y-2.5 hover:border-brand/40 transition-colors"
+                  className="py-5 border-b border-hairline flex items-start gap-4"
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <div className="w-8 h-8 rounded-lg bg-surface-tint text-brand flex items-center justify-center">
-                      <Icon className="w-4 h-4" />
-                    </div>
-                    <span className="rounded-full border border-hairline bg-canvas px-2.5 py-0.5 font-mono text-[10px] font-semibold text-brand">
-                      {item.metric}
-                    </span>
+                  <div className="w-9 h-9 rounded-lg bg-surface-tint text-brand flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon className="w-4 h-4" />
                   </div>
-                  <h3 className="text-sm sm:text-base font-semibold text-ink">{item.title}</h3>
-                  <p className="text-xs text-ink-secondary leading-relaxed">{item.detail}</p>
+                  <div className="flex-1 space-y-1">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h3 className="text-base font-semibold text-ink">
+                        <span className="font-mono text-xs text-brand mr-2">{item.index}</span>
+                        {item.title}
+                      </h3>
+                      <span className="font-mono text-[10px] uppercase tracking-wider font-semibold text-brand bg-surface-tint px-2 py-0.5 rounded">
+                        {item.metric}
+                      </span>
+                    </div>
+                    <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+                      {item.detail}
+                    </p>
+                  </div>
                 </div>
               );
             })}
@@ -377,11 +396,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. Life at Aptivision Consultancy */}
-      <section id="life-at-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface">
+      {/* 8. Life at Aptivision Consultancy (Open Checkmark Highlights + Studio Image) */}
+      <section id="life-at-aptivision" className="scroll-mt-20 bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-6 space-y-4">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div className="lg:col-span-6 space-y-5">
               <div className="space-y-2">
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
                   07 / Life at Aptivision Consultancy
@@ -391,21 +410,20 @@ export default function HomePage() {
                 </h2>
                 <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
                   Collaborative Hyderabad practice desk with hybrid flexibility across India—where
-                  advisors deepen technical domain fluency and own outcomes directly.
+                  advisors deepen domain fluency and own outcomes directly.
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1 border-t border-hairline">
                 {LIFE_AT_APTIVISION_HIGHLIGHTS.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-xl border border-hairline bg-canvas p-3.5 space-y-1"
-                  >
-                    <div className="flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-ink">
-                      <Sparkles className="w-3.5 h-3.5 text-brand shrink-0" />
+                  <div key={item.title} className="pt-3 space-y-1">
+                    <div className="flex items-center gap-2 text-sm font-semibold text-ink">
+                      <CheckCircle2 className="w-4 h-4 text-brand shrink-0" />
                       <span>{item.title}</span>
                     </div>
-                    <p className="text-xs text-ink-secondary leading-relaxed">{item.detail}</p>
+                    <p className="text-xs text-ink-secondary leading-relaxed pl-6">
+                      {item.detail}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -429,7 +447,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="rounded-xl border border-hairline bg-canvas overflow-hidden">
+              <div className="rounded-xl border border-hairline bg-surface overflow-hidden">
                 <div className="aspect-[16/9] w-full bg-surface-tint">
                   <img
                     src="/images/consulting-library.webp"
@@ -448,7 +466,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. Contact Us Banner */}
+      {/* 9. Contact Us Banner (Contrasting Warm Tint Above Dark Footer) */}
       <CtaBanner />
     </>
   );
