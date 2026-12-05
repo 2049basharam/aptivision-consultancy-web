@@ -1,13 +1,14 @@
 import React from "react";
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Terms of Use",
   description:
     "Terms of Use governing access to www.aptivisionconsultancy.com, intellectual property, and non-binding informational disclaimers.",
-  alternates: { canonical: "/legal/terms-of-use" },
-};
+  path: "/legal/terms-of-use",
+});
 
 export default function TermsOfUsePage() {
   return (

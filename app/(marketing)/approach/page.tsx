@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ShieldCheck, CheckCircle2 } from "lucide-react";
+import { SkillMethodologySection } from "@/components/marketing/SkillMethodologySection";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
 import { buildPageMetadata } from "@/lib/seo";
 
@@ -114,6 +115,13 @@ export default function ApproachPage() {
           </div>
         </div>
       </section>
+
+      <SkillMethodologySection
+        eyebrow="Delivery Architecture"
+        heading="How Skill Mapping, Evidence Assessment & Bridge Learning Work Together"
+        showApproachLink={false}
+        sectionId="skill-methodology"
+      />
 
       <CtaBanner />
     </>

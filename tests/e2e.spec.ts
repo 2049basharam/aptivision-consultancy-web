@@ -89,6 +89,20 @@ test.describe("Aptivision Consultancy E2E", () => {
         )
         .toBe(true);
     }
+
+    await expect(
+      page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Careers" })
+    ).toBeVisible();
+
+    await page.getByRole("tab", { name: "Enterprise ERP & CRM" }).click();
+    await expect(page.getByRole("link", { name: /Source SAP Talent/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Contact Centre & IVR" })).toHaveCount(0);
+    await page.getByRole("tab", { name: "All 8 Practices" }).click();
+    await expect(page.getByRole("heading", { name: "Contact Centre & IVR" })).toBeVisible();
+
+    await page.getByRole("link", { name: /Source SAP Talent/i }).click();
+    await expect(page).toHaveURL(/\/contact\?intent=TALENT_ACQUISITION&tech=SAP/);
+    await expect(page.locator("#projectScope")).toHaveValue(/Target technology stack: SAP\./);
   });
 
   test("Admin routes enforce authentication", async ({ page, request }) => {

@@ -100,8 +100,8 @@ export function SiteHeader() {
           <BrandLogo />
         </Link>
 
-        {/* Desktop 5-Item Navigation */}
-        <nav className="hidden lg:flex items-center gap-7" aria-label="Primary">
+        {/* Desktop 6-Item Navigation */}
+        <nav className="hidden lg:flex items-center gap-5 xl:gap-7" aria-label="Primary">
           <div
             className="relative"
             onMouseEnter={() => setOpenDropdown("services")}
@@ -235,6 +235,16 @@ export function SiteHeader() {
             }`}
           >
             About
+          </Link>
+          <Link
+            href="/careers"
+            className={`text-sm font-medium py-2 transition-colors ${
+              pathname.startsWith("/careers")
+                ? "text-brand font-semibold"
+                : "text-ink-secondary hover:text-ink"
+            }`}
+          >
+            Careers
           </Link>
         </nav>
 

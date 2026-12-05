@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
 import { SERVICE_PILLARS } from "@/content/services";
+import { NicheTechShowcase } from "@/components/marketing/NicheTechShowcase";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
 import { buildPageMetadata } from "@/lib/seo";
 
@@ -135,6 +136,9 @@ export default function ServicesOverviewPage() {
               </div>
             ))}
           </div>
+
+          {/* Niche & Specialized IT Practices */}
+          <NicheTechShowcase />
 
           {/* Embedded Quality & Verification Layer */}
           <div className="bg-surface-tint border border-hairline rounded-xl p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">

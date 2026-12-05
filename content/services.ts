@@ -71,6 +71,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     relatedIndustries: [
       { slug: "technology-saas", label: "Technology & SaaS" },
       { slug: "bfsi-fintech", label: "BFSI & FinTech" },
+      { slug: "ecommerce-digital-retail", label: "E-Commerce & Digital Retail" },
     ],
     faqs: [
       {
@@ -133,6 +134,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     relatedIndustries: [
       { slug: "global-capability-centers", label: "Global Capability Centers (GCCs)" },
       { slug: "technology-saas", label: "Technology & SaaS" },
+      { slug: "healthcare-life-sciences", label: "Healthcare & Life Sciences" },
     ],
     faqs: [
       {
@@ -189,7 +191,8 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       },
     ],
     relatedIndustries: [
-      { slug: "technology-saas", label: "Technology & SaaS" },
+      { slug: "telecom-connectivity", label: "Telecom & Network Infrastructure" },
+      { slug: "scm-logistics", label: "SCM & Logistics" },
       { slug: "engineering-manufacturing", label: "Engineering & Manufacturing" },
     ],
     faqs: [
@@ -247,6 +250,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       },
     ],
     relatedIndustries: [
+      { slug: "infrastructure-projects", label: "Infrastructure & Capital Projects" },
       { slug: "global-capability-centers", label: "Global Capability Centers (GCCs)" },
       { slug: "bfsi-fintech", label: "BFSI & FinTech" },
     ],

@@ -2,13 +2,14 @@ import React from "react";
 import type { Metadata } from "next";
 import { ShieldAlert } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Recruitment Fraud Advisory",
   description:
     "Official anti-recruitment-scam notice: Aptivision Consultancy never charges candidates placement, interview, or onboarding fees.",
-  alternates: { canonical: "/legal/recruitment-fraud-alert" },
-};
+  path: "/legal/recruitment-fraud-alert",
+});
 
 export default function RecruitmentFraudAlertPage() {
   return (

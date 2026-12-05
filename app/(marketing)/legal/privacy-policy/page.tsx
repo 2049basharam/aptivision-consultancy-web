@@ -2,13 +2,14 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy",
   description:
     "Privacy Policy for Aptivision Consultancy covering B2B corporate enquiries, internal job applications, retention limits, and DPDP compliance.",
-  alternates: { canonical: "/legal/privacy-policy" },
-};
+  path: "/legal/privacy-policy",
+});
 
 export default function PrivacyPolicyPage() {
   return (

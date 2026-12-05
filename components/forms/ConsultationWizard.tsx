@@ -57,20 +57,25 @@ function mapInitialIntent(raw?: string): ServiceIntent {
 export function ConsultationWizard({
   initialIntent,
   initialIndustry,
+  initialTech,
 }: {
   initialIntent?: string;
   initialIndustry?: string;
+  initialTech?: string;
 }) {
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [serviceIntent, setServiceIntent] = useState<ServiceIntent>(() =>
     mapInitialIntent(initialIntent)
   );
   const [geography, setGeography] = useState<Geography>("INDIA");
-  const [projectScope, setProjectScope] = useState(() =>
-    initialIndustry
-      ? `Sector context: ${initialIndustry.replaceAll("-", " ")}. `
-      : ""
-  );
+  const [projectScope, setProjectScope] = useState(() => {
+    const parts: string[] = [];
+    if (initialTech) parts.push(`Target technology stack: ${initialTech}.`);
+    if (initialIndustry) {
+      parts.push(`Sector context: ${initialIndustry.replaceAll("-", " ")}.`);
+    }
+    return parts.length > 0 ? `${parts.join(" ")} ` : "";
+  });
 
   const [fullName, setFullName] = useState("");
   const [workEmail, setWorkEmail] = useState("");

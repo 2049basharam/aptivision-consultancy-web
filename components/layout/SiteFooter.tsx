@@ -55,10 +55,10 @@ export function SiteFooter() {
             </div>
           </div>
 
-          {/* Column 2: Services */}
+          {/* Column 2: Services & Methodology */}
           <div className="space-y-3">
             <div className="text-xs font-mono font-semibold uppercase tracking-wider text-brand-accent">
-              Services
+              Practices &amp; Methodology
             </div>
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li>
@@ -82,24 +82,24 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/approach" className="hover:text-white transition-colors">
+                  Skill-Based Delivery Approach
+                </Link>
+              </li>
+              <li>
                 <Link href="/services" className="text-brand-accent hover:text-white font-medium transition-colors">
-                  View All Services &rarr;
+                  All Practices &amp; Niche IT Stacks &rarr;
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Column 3: Industries & Approach */}
+          {/* Column 3: Industries */}
           <div className="space-y-3">
             <div className="text-xs font-mono font-semibold uppercase tracking-wider text-brand-accent">
-              Industries &amp; Approach
+              Industries Served
             </div>
-            <ul className="space-y-2.5 text-sm text-slate-300">
-              <li>
-                <Link href="/industries/global-capability-centers" className="hover:text-white transition-colors">
-                  Global Capability Centers (GCCs)
-                </Link>
-              </li>
+            <ul className="grid grid-cols-1 gap-2 text-sm text-slate-300">
               <li>
                 <Link href="/industries/technology-saas" className="hover:text-white transition-colors">
                   Technology &amp; SaaS
@@ -111,18 +111,38 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/industries/ecommerce-digital-retail" className="hover:text-white transition-colors">
+                  E-Commerce &amp; Digital Retail
+                </Link>
+              </li>
+              <li>
+                <Link href="/industries/telecom-connectivity" className="hover:text-white transition-colors">
+                  Telecom &amp; Network Infra
+                </Link>
+              </li>
+              <li>
+                <Link href="/industries/scm-logistics" className="hover:text-white transition-colors">
+                  SCM &amp; Logistics
+                </Link>
+              </li>
+              <li>
+                <Link href="/industries/infrastructure-projects" className="hover:text-white transition-colors">
+                  Infrastructure &amp; Capital Projects
+                </Link>
+              </li>
+              <li>
+                <Link href="/industries/healthcare-life-sciences" className="hover:text-white transition-colors">
+                  Healthcare &amp; Life Sciences
+                </Link>
+              </li>
+              <li>
                 <Link href="/industries/engineering-manufacturing" className="hover:text-white transition-colors">
-                  Engineering &amp; Manufacturing
+                  Industrial &amp; Manufacturing
                 </Link>
               </li>
               <li>
-                <Link href="/approach" className="hover:text-white transition-colors">
-                  Our Delivery Approach
-                </Link>
-              </li>
-              <li>
-                <Link href="/insights" className="hover:text-white transition-colors">
-                  Workforce Insights
+                <Link href="/industries/global-capability-centers" className="text-brand-accent hover:text-white font-medium transition-colors">
+                  Global Capability Centers (GCCs) &rarr;
                 </Link>
               </li>
             </ul>
@@ -137,6 +157,11 @@ export function SiteFooter() {
               <li>
                 <Link href="/about" className="hover:text-white transition-colors">
                   About Aptivision Consultancy
+                </Link>
+              </li>
+              <li>
+                <Link href="/insights" className="hover:text-white transition-colors">
+                  Workforce Insights &amp; Briefings
                 </Link>
               </li>
               <li>

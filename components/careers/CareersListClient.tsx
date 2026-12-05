@@ -48,15 +48,40 @@ export function CareersListClient({ jobs }: { jobs: PublicJobCard[] }) {
   if (jobs.length === 0) {
     return (
       <div className="space-y-8">
-        <div className="p-6 rounded-xl border border-hairline bg-canvas space-y-2">
-          <h2 className="font-editorial text-2xl font-semibold text-ink">
-            No open internal positions at the moment
-          </h2>
-          <p className="text-sm text-ink-secondary leading-relaxed max-w-2xl">
-            We continuously welcome expressions of interest from experienced technical recruiters,
-            HR advisors, and client delivery leads. Submit your profile below for internal
-            consideration.
-          </p>
+        <div className="p-6 sm:p-7 rounded-xl border border-hairline bg-canvas space-y-5">
+          <div className="space-y-2">
+            <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
+              Specialist Practice Bench &bull; Always Open
+            </p>
+            <h2 className="font-editorial text-2xl font-semibold text-ink">
+              Join Our Core Search, Niche Sourcing &amp; HR Advisory Network
+            </h2>
+            <p className="text-sm text-ink-secondary leading-relaxed max-w-2xl">
+              While we keep public requisitions selective to maintain principal-led quality, we
+              continuously evaluate practitioners across three internal growth tracks in Hyderabad
+              and hybrid locations. Submit your CV directly below for confidential consideration.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">
+            <div className="rounded-lg border border-hairline bg-surface p-3.5 space-y-1">
+              <div className="font-semibold text-ink">Executive Search &amp; Client Partners</div>
+              <p className="text-ink-secondary">
+                Account-owning advisors driving calibration, client reporting &amp; CXO/VP hiring.
+              </p>
+            </div>
+            <div className="rounded-lg border border-hairline bg-surface p-3.5 space-y-1">
+              <div className="font-semibold text-ink">Niche IT &amp; Domain Sourcers</div>
+              <p className="text-ink-secondary">
+                Specialists fluent in SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR &amp; Cloud.
+              </p>
+            </div>
+            <div className="rounded-lg border border-hairline bg-surface p-3.5 space-y-1">
+              <div className="font-semibold text-ink">RPO Delivery &amp; HR Operations</div>
+              <p className="text-ink-secondary">
+                Embedded hiring-pod leads, candidate-experience ops &amp; Labour Code specialists.
+              </p>
+            </div>
+          </div>
         </div>
         <CareerApplyForm jobId={null} />
       </div>

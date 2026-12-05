@@ -1,13 +1,14 @@
 import React from "react";
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "DPDP Data Protection & Rights",
   description:
     "Itemized DPDP Act Section 5 notice, unbundled candidate consent standards, retention limits, and Data Principal rights request details.",
-  alternates: { canonical: "/legal/data-protection-dpdp" },
-};
+  path: "/legal/data-protection-dpdp",
+});
 
 export default function DpdpPage() {
   return (

@@ -16,7 +16,7 @@ export const metadata: Metadata = buildPageMetadata({
 export default async function ContactPage({
   searchParams,
 }: {
-  searchParams: Promise<{ intent?: string; industry?: string }>;
+  searchParams: Promise<{ intent?: string; industry?: string; tech?: string }>;
 }) {
   const params = await searchParams;
   const contactJsonLd = {
@@ -61,6 +61,7 @@ export default async function ContactPage({
             <ConsultationWizard
               initialIntent={params.intent}
               initialIndustry={params.industry}
+              initialTech={params.tech}
             />
           </div>
 
