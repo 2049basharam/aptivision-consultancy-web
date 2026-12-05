@@ -2,7 +2,17 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Cpu } from "lucide-react";
+import {
+  ArrowRight,
+  Bot,
+  Cloud,
+  Cpu,
+  Database,
+  Headphones,
+  Layers,
+  Users,
+  Workflow,
+} from "lucide-react";
 import { NICHE_IT_PRACTICES } from "@/content/homepage";
 
 const TECH_GROUPS = [
@@ -18,6 +28,27 @@ function getTechGroup(id: string): TechGroupId {
   if (id === "sap" || id === "oracle" || id === "salesforce") return "ENTERPRISE";
   if (id === "servicenow" || id === "adp") return "WORKFLOW";
   return "AI_CLOUD_VOICE";
+}
+
+function getTechIcon(id: string) {
+  switch (id) {
+    case "sap":
+      return Layers;
+    case "oracle":
+      return Database;
+    case "salesforce":
+      return Cloud;
+    case "servicenow":
+      return Workflow;
+    case "adp":
+      return Users;
+    case "ai-ml":
+      return Bot;
+    case "contact-centre-ivr":
+      return Headphones;
+    default:
+      return Cpu;
+  }
 }
 
 export function NicheTechShowcase({
@@ -37,7 +68,7 @@ export function NicheTechShowcase({
   }, [activeGroup]);
 
   return (
-    <div className="rounded-2xl border border-hairline bg-surface-tint/50 p-5 sm:p-7 space-y-6">
+    <div className="rounded-2xl border border-hairline-strong/70 bg-gradient-to-b from-surface-tint/80 to-surface p-5 sm:p-8 space-y-6 shadow-xs">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div className="lg:col-span-7 space-y-4">
           <div className="space-y-1.5">
@@ -48,13 +79,13 @@ export function NicheTechShowcase({
             <h3 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
               {heading}
             </h3>
-            <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed max-w-2xl">
+            <p className="text-sm text-ink-secondary leading-relaxed max-w-2xl">
               {subcopy}
             </p>
           </div>
 
           <div
-            className="inline-flex flex-wrap items-center gap-1.5 rounded-xl border border-hairline bg-surface p-1"
+            className="inline-flex flex-wrap items-center gap-1.5 rounded-xl border border-hairline-strong/70 bg-surface p-1 shadow-xs"
             role="tablist"
             aria-label="Filter IT practices"
           >
@@ -67,9 +98,9 @@ export function NicheTechShowcase({
                   role="tab"
                   aria-selected={active}
                   onClick={() => setActiveGroup(grp.id)}
-                  className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`cursor-pointer whitespace-nowrap rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-all ${
                     active
-                      ? "bg-brand text-white shadow-xs"
+                      ? "bg-brand text-white shadow-sm"
                       : "text-ink-secondary hover:text-ink hover:bg-canvas"
                   }`}
                 >
@@ -81,7 +112,7 @@ export function NicheTechShowcase({
         </div>
 
         <div className="lg:col-span-5">
-          <div className="group rounded-xl border border-hairline bg-surface overflow-hidden">
+          <div className="group rounded-xl border border-hairline-strong/70 bg-surface overflow-hidden shadow-sm">
             <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
               <img
                 src="/images/niche-tech-engineering.webp"
@@ -98,56 +129,61 @@ export function NicheTechShowcase({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-hairline rounded-xl overflow-hidden bg-surface divide-y sm:divide-y-0 sm:grid-flow-row">
-        {visiblePractices.map((tech, idx) => (
-          <div
-            key={tech.id}
-            className={`p-5 flex flex-col justify-between space-y-3.5 transition-colors hover:bg-surface-tint/35 border-hairline ${
-              idx % 4 !== 3 ? "lg:border-r" : ""
-            } ${idx % 2 === 0 ? "sm:border-r lg:border-r-0" : ""} ${
-              idx < visiblePractices.length - (visiblePractices.length % 4 || 4)
-                ? "lg:border-b"
-                : ""
-            } ${idx < visiblePractices.length - 2 ? "sm:border-b lg:border-b-0" : ""}`}
-          >
-            <div className="space-y-2">
-              <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
-                {tech.category}
-              </div>
-              <h4 className="font-editorial text-lg font-semibold text-ink">
-                {tech.name}
-              </h4>
-              <p className="text-xs text-ink-secondary leading-relaxed">
-                {tech.summary}
-              </p>
-              <div className="flex flex-wrap gap-1 pt-0.5">
-                {tech.stacks.slice(0, 3).map((stack) => (
-                  <span
-                    key={stack}
-                    className="rounded border border-hairline bg-canvas px-1.5 py-0.5 font-mono text-[10px] text-ink-secondary"
-                  >
-                    {stack}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {visiblePractices.map((tech) => {
+          const Icon = getTechIcon(tech.id);
+          return (
+            <div
+              key={tech.id}
+              className="group bg-surface border border-hairline-strong/70 rounded-xl p-5 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-lg hover:border-brand hover:-translate-y-1 transition-all duration-300"
+            >
+              <div className="space-y-2.5">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-block rounded-md bg-surface-tint px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
+                    {tech.category}
                   </span>
-                ))}
+                  <div className="w-8 h-8 rounded-lg bg-plum-ink text-brand-accent flex items-center justify-center shrink-0 group-hover:bg-brand group-hover:text-white transition-colors">
+                    <Icon className="w-4 h-4" />
+                  </div>
+                </div>
+
+                <h4 className="font-editorial text-xl font-semibold text-ink group-hover:text-brand transition-colors">
+                  {tech.name}
+                </h4>
+
+                <p className="text-[13.5px] text-ink-secondary leading-relaxed">
+                  {tech.summary}
+                </p>
+
+                <div className="flex flex-wrap gap-1.5 pt-0.5">
+                  {tech.stacks.slice(0, 3).map((stack) => (
+                    <span
+                      key={stack}
+                      className="rounded-md border border-brand/15 bg-surface-tint/80 px-2 py-0.5 font-mono text-[10.5px] font-medium text-ink"
+                    >
+                      {stack}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="pt-3 border-t border-hairline space-y-2">
+                {showRoles ? (
+                  <div className="text-[11px] text-ink-muted leading-snug">
+                    <strong className="text-ink font-medium">Roles:</strong> {tech.roles}
+                  </div>
+                ) : null}
+                <Link
+                  href={`/contact?intent=TALENT_ACQUISITION&tech=${encodeURIComponent(tech.name)}`}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand hover:underline"
+                >
+                  <span>Source {tech.name} Talent</span>
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5" />
+                </Link>
               </div>
             </div>
-
-            <div className="pt-2.5 border-t border-hairline/70 space-y-1.5">
-              {showRoles ? (
-                <div className="text-[11px] text-ink-muted leading-snug">
-                  <strong className="text-ink font-medium">Roles:</strong> {tech.roles}
-                </div>
-              ) : null}
-              <Link
-                href={`/contact?intent=TALENT_ACQUISITION&tech=${encodeURIComponent(tech.name)}`}
-                className="inline-flex items-center gap-1 text-xs font-semibold text-brand hover:underline"
-              >
-                <span>Source {tech.name} Talent</span>
-                <ArrowRight className="w-3 h-3" />
-              </Link>
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

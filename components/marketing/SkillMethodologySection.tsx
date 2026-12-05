@@ -1,8 +1,10 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, BookOpen } from "lucide-react";
+import { ArrowRight, BookOpen, CheckCircle2, Compass, GraduationCap, Target } from "lucide-react";
 import { HOW_WE_DO_MODULES, MODEL_COMPARISON_ROWS } from "@/content/homepage";
 import { ScrollReveal } from "@/components/motion/ScrollReveal";
+
+const MODULE_ICONS = [Target, CheckCircle2, GraduationCap, BookOpen];
 
 export function SkillMethodologySection({
   eyebrow = "02 / What We Do & How We Do It",
@@ -26,7 +28,7 @@ export function SkillMethodologySection({
         <ScrollReveal>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5 order-2 lg:order-1">
-              <div className="group rounded-xl border border-hairline bg-surface overflow-hidden">
+              <div className="group rounded-xl border border-hairline-strong/70 bg-surface overflow-hidden shadow-sm">
                 <div className="aspect-[16/9] w-full bg-surface-tint overflow-hidden">
                   <img
                     src="/images/gcc-engineering-studio.webp"
@@ -36,7 +38,7 @@ export function SkillMethodologySection({
                   />
                 </div>
                 <div className="px-4 py-2.5 border-t border-hairline flex items-center justify-between text-[11px] font-mono">
-                  <span className="text-ink-secondary">
+                  <span className="text-ink-secondary font-medium">
                     Assess &rarr; Map &rarr; Upskill &rarr; Retain
                   </span>
                   <span className="text-brand font-semibold">
@@ -78,39 +80,87 @@ export function SkillMethodologySection({
         </ScrollReveal>
 
         <ScrollReveal delayMs={80}>
-          <div className="rounded-xl border border-hairline bg-surface overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-hairline">
-            {HOW_WE_DO_MODULES.map((mod) => (
-              <div
-                key={mod.step}
-                className="p-5 flex flex-col justify-between space-y-2.5 hover:bg-surface-tint/25 transition-colors"
-              >
-                <div className="space-y-1.5">
-                  <div className="flex items-center justify-between">
-                    <span className="font-mono text-[11px] font-bold text-brand">
-                      {mod.step} / {mod.tag}
-                    </span>
-                    <BookOpen className="w-4 h-4 text-brand shrink-0" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {HOW_WE_DO_MODULES.map((mod, idx) => {
+              const Icon = MODULE_ICONS[idx % MODULE_ICONS.length] ?? Compass;
+              const isHighlighted = mod.step === "03";
+              return (
+                <div
+                  key={mod.step}
+                  className={`group rounded-xl p-5 flex flex-col justify-between space-y-3 transition-all duration-300 hover:-translate-y-1 ${
+                    isHighlighted
+                      ? "bg-plum-ink text-white border border-brand-accent/40 shadow-md hover:shadow-xl"
+                      : "bg-surface border border-hairline-strong/70 shadow-xs hover:shadow-lg hover:border-brand/60"
+                  }`}
+                >
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider ${
+                          isHighlighted
+                            ? "bg-brand-accent text-plum-ink"
+                            : "bg-surface-tint text-brand"
+                        }`}
+                      >
+                        <span>{mod.step}</span>
+                        <span>/</span>
+                        <span>{mod.tag}</span>
+                      </span>
+                      <div
+                        className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-colors ${
+                          isHighlighted
+                            ? "bg-white/10 text-brand-accent"
+                            : "bg-surface-tint text-brand group-hover:bg-brand group-hover:text-white"
+                        }`}
+                      >
+                        <Icon className="w-4 h-4" />
+                      </div>
+                    </div>
+
+                    <h3
+                      className={`text-base font-semibold leading-snug ${
+                        isHighlighted ? "text-white" : "text-ink"
+                      }`}
+                    >
+                      {mod.title}
+                    </h3>
+
+                    <p
+                      className={`text-[13.5px] leading-relaxed ${
+                        isHighlighted ? "text-slate-200" : "text-ink-secondary"
+                      }`}
+                    >
+                      {mod.summary}
+                    </p>
                   </div>
-                  <h3 className="text-base font-semibold text-ink leading-snug">
-                    {mod.title}
-                  </h3>
-                  <p className="text-xs text-ink-secondary leading-relaxed">
-                    {mod.summary}
-                  </p>
+
+                  {variant === "full" ? (
+                    <div
+                      className={`pt-3 border-t text-xs font-medium ${
+                        isHighlighted
+                          ? "border-white/15 text-slate-200"
+                          : "border-hairline text-ink"
+                      }`}
+                    >
+                      <span
+                        className={`font-semibold ${
+                          isHighlighted ? "text-brand-accent" : "text-brand"
+                        }`}
+                      >
+                        Outcome:
+                      </span>{" "}
+                      {mod.outcome}
+                    </div>
+                  ) : null}
                 </div>
-                {variant === "full" ? (
-                  <div className="pt-2.5 border-t border-hairline text-xs font-medium text-ink">
-                    <span className="text-brand font-semibold">Outcome:</span> {mod.outcome}
-                  </div>
-                ) : null}
-              </div>
-            ))}
+              );
+            })}
           </div>
         </ScrollReveal>
 
         {variant === "full" ? (
           <ScrollReveal delayMs={120}>
-            <div className="rounded-xl border border-hairline bg-surface overflow-hidden">
+            <div className="rounded-xl border border-hairline-strong/70 bg-surface overflow-hidden shadow-xs">
               <div className="px-6 py-3.5 border-b border-hairline bg-surface-tint/70 flex flex-wrap items-center justify-between gap-2">
                 <h3 className="font-editorial text-lg font-semibold text-ink">
                   How Aptivision Breaks the Transactional Agency Mold

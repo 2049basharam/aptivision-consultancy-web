@@ -8,9 +8,16 @@ import {
   CheckCircle2,
   Compass,
   Cpu,
+  Eye,
+  Factory,
+  HeartPulse,
+  Landmark,
   Layers,
+  Radio,
   ShieldCheck,
+  ShoppingBag,
   Target,
+  Truck,
   Users,
   Zap,
 } from "lucide-react";
@@ -27,6 +34,19 @@ import { NicheTechShowcase } from "@/components/marketing/NicheTechShowcase";
 import { CtaBanner } from "@/components/marketing/CtaBanner";
 import { ScrollReveal } from "@/components/motion/ScrollReveal";
 import { buildPageMetadata } from "@/lib/seo";
+
+const PILLAR_ICONS = [Target, Award, Zap, Eye, Users];
+
+const INDUSTRY_ICONS = {
+  "technology-saas": Cpu,
+  "bfsi-fintech": Landmark,
+  "ecommerce-digital-retail": ShoppingBag,
+  "telecom-connectivity": Radio,
+  "scm-logistics": Truck,
+  "infrastructure-projects": Building2,
+  "healthcare-life-sciences": HeartPulse,
+  "engineering-manufacturing": Factory,
+} as const;
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Aptivision Consultancy",
@@ -158,21 +178,33 @@ export default function HomePage() {
           </ScrollReveal>
 
           <ScrollReveal delayMs={80}>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 pt-2">
-              {COMPETE_ON_PILLARS.map((item) => (
-                <div
-                  key={item.label}
-                  className="border-t-2 border-brand/35 pt-4 space-y-1.5"
-                >
-                  <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
-                    {item.label}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 pt-2">
+              {COMPETE_ON_PILLARS.map((item, idx) => {
+                const Icon = PILLAR_ICONS[idx % PILLAR_ICONS.length];
+                return (
+                  <div
+                    key={item.label}
+                    className="bg-surface-tint/65 border border-brand/20 rounded-xl p-5 flex flex-col justify-between space-y-3 hover:bg-surface hover:border-brand hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 group"
+                  >
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand">
+                          {item.label}
+                        </span>
+                        <span className="w-7 h-7 rounded-lg bg-surface border border-brand/20 text-brand flex items-center justify-center shrink-0 group-hover:bg-brand group-hover:text-white transition-colors">
+                          <Icon className="w-3.5 h-3.5" aria-hidden="true" />
+                        </span>
+                      </div>
+                      <h3 className="text-[15px] font-semibold text-ink leading-snug">
+                        {item.headline}
+                      </h3>
+                      <p className="text-[13.5px] text-ink-secondary leading-relaxed">
+                        {item.detail}
+                      </p>
+                    </div>
                   </div>
-                  <h3 className="text-sm font-semibold text-ink leading-snug">
-                    {item.headline}
-                  </h3>
-                  <p className="text-xs text-ink-secondary leading-relaxed">{item.detail}</p>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </ScrollReveal>
         </div>
@@ -208,36 +240,36 @@ export default function HomePage() {
                 {SERVICE_PILLARS.map((service) => (
                   <div
                     key={service.slug}
-                    className="bg-canvas border border-hairline rounded-xl p-5 flex flex-col justify-between space-y-4 hover:border-brand/40 transition-colors"
+                    className="bg-surface border border-hairline-strong/70 border-t-[3px] border-t-brand rounded-xl p-5 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
                   >
-                    <div className="space-y-2.5">
+                    <div className="space-y-3">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-mono text-xs font-semibold text-brand bg-surface px-2 py-0.5 rounded border border-hairline">
+                        <span className="font-mono text-xs font-bold text-white bg-plum-ink px-2.5 py-0.5 rounded-md tracking-wide">
                           {service.index}
                         </span>
-                        <span className="font-mono text-[11px] text-ink-muted whitespace-nowrap">
+                        <span className="font-mono text-[11px] font-semibold text-brand bg-surface-tint px-2.5 py-0.5 rounded-full whitespace-nowrap">
                           {service.timelineShort}
                         </span>
                       </div>
-                      <h3 className="text-base font-semibold text-ink leading-snug">
+                      <h3 className="text-[17px] font-semibold text-ink leading-snug group-hover:text-brand transition-colors">
                         {service.title}
                       </h3>
-                      <p className="text-xs text-ink-secondary leading-relaxed">
+                      <p className="text-[13.5px] text-ink-secondary leading-relaxed">
                         {service.cardBlurb}
                       </p>
                     </div>
 
-                    <div className="pt-3 border-t border-hairline flex items-center justify-between text-xs">
+                    <div className="pt-3.5 border-t border-hairline flex items-center justify-between text-[13px]">
                       <Link
                         href={`/services/${service.slug}`}
-                        className="inline-flex items-center gap-1 font-semibold text-brand hover:underline"
+                        className="inline-flex items-center gap-1.5 font-semibold text-brand hover:underline"
                       >
                         <span>Explore</span>
-                        <ArrowRight className="w-3.5 h-3.5" />
+                        <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5" />
                       </Link>
                       <Link
                         href={`/contact?intent=${service.intentParam}`}
-                        className="text-ink-muted hover:text-ink font-medium"
+                        className="text-ink font-semibold hover:text-brand transition-colors"
                       >
                         Scope &rarr;
                       </Link>
@@ -322,31 +354,39 @@ export default function HomePage() {
           </ScrollReveal>
 
           <ScrollReveal delayMs={80}>
-            <div className="rounded-xl border border-hairline bg-surface overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-              {industries.map((ind, idx) => (
-                <Link
-                  key={ind.slug}
-                  href={`/industries/${ind.slug}`}
-                  className={`p-5 flex flex-col justify-between space-y-3 hover:bg-surface-tint/45 transition-colors group border-hairline ${
-                    idx % 4 !== 3 ? "lg:border-r" : ""
-                  } ${idx < 4 ? "lg:border-b" : ""} ${
-                    idx % 2 === 0 ? "sm:border-r lg:border-r" : "sm:border-r-0"
-                  } ${idx < 6 ? "sm:border-b" : ""} ${idx < 7 ? "border-b sm:border-b" : ""}`}
-                >
-                  <div className="space-y-1.5">
-                    <h3 className="text-sm sm:text-base font-semibold text-ink group-hover:text-brand transition-colors">
-                      {ind.name}
-                    </h3>
-                    <p className="text-xs text-ink-secondary leading-relaxed">
-                      {ind.cardBlurb}
-                    </p>
-                  </div>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand">
-                    <span>View Practice</span>
-                    <ArrowRight className="w-3 h-3 transition-transform duration-300 group-hover:translate-x-0.5" />
-                  </span>
-                </Link>
-              ))}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {industries.map((ind, idx) => {
+                const Icon =
+                  INDUSTRY_ICONS[ind.slug as keyof typeof INDUSTRY_ICONS] ?? Cpu;
+                return (
+                  <Link
+                    key={ind.slug}
+                    href={`/industries/${ind.slug}`}
+                    className="bg-surface border border-hairline-strong/70 rounded-xl p-5 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-lg hover:border-brand hover:-translate-y-1 transition-all duration-300 group"
+                  >
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="w-9 h-9 rounded-lg bg-surface-tint text-brand flex items-center justify-center shrink-0 group-hover:bg-brand group-hover:text-white transition-colors">
+                          <Icon className="w-4 h-4" aria-hidden="true" />
+                        </span>
+                        <span className="font-mono text-[10px] font-semibold text-ink-muted tracking-wider">
+                          {String(idx + 1).padStart(2, "0")}
+                        </span>
+                      </div>
+                      <h3 className="text-base font-semibold text-ink group-hover:text-brand transition-colors leading-snug">
+                        {ind.name}
+                      </h3>
+                      <p className="text-[13.5px] text-ink-secondary leading-relaxed">
+                        {ind.cardBlurb}
+                      </p>
+                    </div>
+                    <span className="pt-2 border-t border-hairline inline-flex items-center gap-1.5 text-xs font-semibold text-brand">
+                      <span>View Practice</span>
+                      <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
+                );
+              })}
             </div>
           </ScrollReveal>
         </div>
