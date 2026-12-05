@@ -47,9 +47,9 @@ export const COMPETE_ON_PILLARS: CompetePillar[] = [
     detail: "Competency-mapped talent evidence replaces high-volume resume flooding.",
   },
   {
-    label: "DELIVERY SPEED",
+    label: "AGILE EXECUTION",
     headline: "Pre-Mapped Corridor Execution",
-    detail: "Curated permanent slates in 2–5 weeks and specialist contractors in 1–3 weeks.",
+    detail: "Proactive direct sourcing across mapped talent networks without waiting on job boards.",
   },
   {
     label: "TRANSPARENCY",
@@ -57,9 +57,9 @@ export const COMPETE_ON_PILLARS: CompetePillar[] = [
     detail: "Open weekly pipeline visibility, pay benchmarks, and honest offer-risk signals.",
   },
   {
-    label: "CLIENT RELATIONSHIP",
-    headline: "Dedicated Search Ownership",
-    detail: "Senior advisors lead calibration through Day-90 onboarding and retention.",
+    label: "CLIENT PARTNERSHIP",
+    headline: "End-to-End Mandate Accountability",
+    detail: "Dedicated practice leads manage scoping, interview alignment, offer closure, and onboarding smoothly.",
   },
 ];
 
@@ -191,9 +191,9 @@ export const NICHE_IT_PRACTICES: NicheTechPractice[] = [
 export const OUR_VALUES: CoreValueItem[] = [
   {
     code: "01",
-    title: "Principal Ownership",
-    tagline: "Direct accountability from scoping to retention.",
-    detail: "Senior advisors own mandate outcomes without delegating calibration to call centers.",
+    title: "Direct Ownership",
+    tagline: "Single-point accountability on every mandate.",
+    detail: "Dedicated practice leads own role calibration through offer closure without delegating to call desks.",
   },
   {
     code: "02",

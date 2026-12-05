@@ -251,7 +251,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     faqs: [
       {
         q: "Do you deploy specialist contractors ahead of festive or seasonal e-commerce peaks?",
-        a: "Yes. Through Specialized Contract Staffing, we deploy vetted frontend, backend, QA automation, and SRE contractors on rapid 1–3 week turnaround timelines.",
+        a: "Yes. Through Specialized Contract Staffing, we deploy vetted frontend, backend, QA automation, and SRE contractors through structured turnaround frameworks.",
       },
       {
         q: "Do you support both engineering and commercial marketplace leadership roles?",

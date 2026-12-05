@@ -67,7 +67,7 @@ export default function ServicesOverviewPage() {
                 <tr className="bg-plum-ink text-white">
                   <th className="py-3.5 px-4 font-semibold">Practice Pillar</th>
                   <th className="py-3.5 px-4 font-semibold">Best For</th>
-                  <th className="py-3.5 px-4 font-semibold">Typical Timeline</th>
+                  <th className="py-3.5 px-4 font-semibold">Engagement Format</th>
                   <th className="py-3.5 px-4 font-semibold">Commercial Model</th>
                   <th className="py-3.5 px-4 font-semibold">Compliance Scope</th>
                 </tr>

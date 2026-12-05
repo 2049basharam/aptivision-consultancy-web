@@ -36,8 +36,8 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     lead: "Conventional agencies optimize for resume volume. We focus on calibrated market mapping and structured candidate evaluation—delivering focused shortlists that respect your hiring team's time.",
     ctaLabel: "Submit a Hiring Mandate",
     bestFor: "Critical IC, Engineering/Product Leadership & CXO Roles",
-    timelineShort: "2–5 Weeks",
-    typicalTimeline: "2–5 Weeks to Curated Shortlist",
+    timelineShort: "Permanent & CXO",
+    typicalTimeline: "Executive & Specialist Direct Search",
     commercialModel: "Contingency or Milestone-Retained Search",
     complianceScope: "DPDP Section 5/6 Candidate Notice & Consent Audit",
     deliverables: [
@@ -106,8 +106,8 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     lead: "Scaling an engineering or operations hub demands more than job board postings. We embed dedicated recruitment pods, local market compensation intelligence, and disciplined hiring governance to scale your team predictably.",
     ctaLabel: "Scope a GCC or RPO Engagement",
     bestFor: "10–100+ Role Hiring Sprints & GCC Build-Outs",
-    timelineShort: "4–16 Weeks",
-    typicalTimeline: "4–16 Week Dedicated Hiring Sprints",
+    timelineShort: "GCC & Project RPO",
+    typicalTimeline: "Dedicated Recruiter Pods & Sprint Retainers",
     commercialModel: "Monthly Pod Retainer + Milestone Success Fee",
     complianceScope: "DPDP Governance + Cross-Border Reporting Cadence",
     deliverables: [
@@ -144,8 +144,8 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     ],
     faqs: [
       {
-        q: "Can we engage Aptivision for a short 8–12 week hiring sprint without a multi-year contract?",
-        a: "Yes. Our Project RPO model is specifically designed for 4–16 week build-outs or seasonal hiring peaks with clear milestone deliverables.",
+        q: "Can we engage Aptivision for a targeted hiring sprint without a multi-year contract?",
+        a: "Yes. Our Project RPO model is specifically built for focused capability build-outs or hiring waves with clear milestone deliverables.",
       },
       {
         q: "Do you support US, UK, and European companies setting up their first GCC?",
@@ -167,8 +167,8 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     lead: "Access vetted engineering, product, data, and functional specialists for project peaks, capability transitions, and interim mandates—backed by transparent commercial terms and Indian Labour Code compliance.",
     ctaLabel: "Request Specialist Contractors",
     bestFor: "Project Peaks, GCC Interim Pods & Contract-to-Hire",
-    timelineShort: "1–3 Weeks",
-    typicalTimeline: "1–3 Weeks Deployment Readiness",
+    timelineShort: "Contract & C2H",
+    typicalTimeline: "Fixed-Term & Contract-to-Hire Frameworks",
     commercialModel: "Transparent Monthly Billing Markup",
     complianceScope: "2026 Labour Codes (50% Wage Rule, OSH Code, FTE Parity)",
     deliverables: [

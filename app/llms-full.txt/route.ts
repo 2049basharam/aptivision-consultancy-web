@@ -55,7 +55,7 @@ export async function GET() {
       `### ${s.title} (${siteConfig.siteUrl}/services/${s.slug})`,
       s.lead,
       `- Best Suited For: ${s.bestFor}`,
-      `- Typical Timeline: ${s.typicalTimeline}`,
+      `- Engagement Format: ${s.typicalTimeline}`,
       `- Commercial Model: ${s.commercialModel}`,
       `- Compliance & Privacy: ${s.complianceScope}`,
       "- Deliverables:",

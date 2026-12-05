@@ -148,7 +148,7 @@ export default async function ServiceDetailPage({
                   <dd className="font-semibold text-ink mt-1">{service.bestFor}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs font-mono text-ink-muted uppercase">Typical Timeline</dt>
+                  <dt className="text-xs font-mono text-ink-muted uppercase">Engagement Format</dt>
                   <dd className="font-semibold text-ink mt-1">{service.typicalTimeline}</dd>
                 </div>
                 <div>

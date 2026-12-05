@@ -56,7 +56,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       {
         heading: "3. Project RPO Pods Over Ad-Hoc Vendor Sprawl",
         paragraphs: [
-          "Managing five transactional vendors creates duplicate candidate outreach and inconsistent employer branding. Deploying a dedicated 4–16 week Project RPO pod—with calibrated 1-page dossiers and weekly funnel conversion reporting—gives global VPs predictable hiring velocity from Week 1.",
+          "Managing five transactional vendors creates duplicate candidate outreach and inconsistent employer branding. Deploying a dedicated Project RPO pod—with calibrated 1-page dossiers and weekly funnel conversion reporting—gives global VPs predictable hiring velocity.",
         ],
       },
     ],

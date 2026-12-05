@@ -85,7 +85,7 @@ export default function HomePage() {
 
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
               An agile, accountable recruitment partner competing on niche expertise, candidate
-              quality, delivery speed, transparency, and enduring client relationships.
+              quality, proactive execution, transparency, and enduring client partnerships.
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 pt-1">
