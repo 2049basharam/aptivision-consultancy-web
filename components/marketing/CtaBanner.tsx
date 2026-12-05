@@ -13,7 +13,7 @@ interface CtaBannerProps {
 
 export function CtaBanner({
   headline = "Planning critical hires or a GCC capability build-out?",
-  subcopy = "Share your hiring mandate, GCC ramp-up timeline, or HR operations challenge. A practice lead will respond within one business day.",
+  subcopy = "Share your hiring mandate, GCC ramp-up timeline, or specialized contract staffing need. A practice lead will respond within one business day.",
   primaryHref = "/contact",
   primaryLabel = "Request Consultation",
 }: CtaBannerProps) {

@@ -24,7 +24,6 @@ export const enquirySchema = z.object({
     "TALENT_ACQUISITION",
     "RPO_GCC",
     "CONTRACT_STAFFING",
-    "HR_ADVISORY",
     "GENERAL",
   ]),
   geography: z.enum(["INDIA", "INTERNATIONAL", "BOTH"]),

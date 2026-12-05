@@ -1,7 +1,7 @@
 export interface ServicePillar {
   slug: string;
   index: string;
-  intentParam: "TALENT_ACQUISITION" | "RPO_GCC" | "CONTRACT_STAFFING" | "HR_ADVISORY";
+  intentParam: "TALENT_ACQUISITION" | "RPO_GCC" | "CONTRACT_STAFFING";
   shortTitle: string;
   title: string;
   seoTitle: string;
@@ -211,67 +211,6 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       {
         q: "How do you address principal-employer compliance under India's Labour Codes?",
         a: "All contractor deployments follow transparent CTC structuring aligned with the 50% Wage Rule, OSH Code accountability, and audited statutory filings.",
-      },
-    ],
-  },
-  {
-    slug: "hr-advisory",
-    index: "04",
-    intentParam: "HR_ADVISORY",
-    shortTitle: "Workforce & HR Advisory",
-    title: "Workforce & HR Operations Advisory",
-    seoTitle: "HR Consulting & Workforce Advisory India",
-    seoDescription:
-      "Practical HR consulting sprints for India and global teams: org architecture, GCC compensation benchmarking, hiring playbooks, and Labour Code readiness.",
-    h1: "Workforce Architecture and HR Operations Advisory",
-    cardBlurb: "Fixed-fee org design, pay bands, skill taxonomies, and DPDP / Labour Code readiness sprints.",
-    lead: "We help scaling organizations design clear role frameworks, market-aligned compensation bands, structured hiring workflows, and compliant HR operations built for India's modern regulatory environment.",
-    ctaLabel: "Book an Advisory Briefing",
-    bestFor: "GCC Setup Readiness, Org Design & Compliance Audits",
-    timelineShort: "4–8 Weeks",
-    typicalTimeline: "4–8 Week Fixed-Fee Advisory Sprints",
-    commercialModel: "Fixed-Fee Diagnostic & Playbook Sprints",
-    complianceScope: "DPDP Candidate Flows & Labour Code Operational Readiness",
-    deliverables: [
-      "Job architecture, role leveling & reporting span design",
-      "India compensation & Tier-1 vs. Tier-2 location benchmarking",
-      "Hiring scorecards, DPDP consent workflows & Labour Code operational checklists",
-    ],
-    stages: [
-      {
-        step: "01",
-        title: "Org & Role Architecture",
-        detail: "Establish clean engineering and functional career ladders, titles, and hiring bar definitions.",
-      },
-      {
-        step: "02",
-        title: "Compensation & Location Benchmarking",
-        detail: "Map market pay bands and location trade-offs for incoming GCCs and scaling growth-stage teams.",
-      },
-      {
-        step: "03",
-        title: "Hiring Process Standardization",
-        detail: "Implement structured interview scorecards and partner-backed pre-employment verification readiness.",
-      },
-      {
-        step: "04",
-        title: "Operational HR Compliance Readiness",
-        detail: "Audit candidate privacy notices (DPDP Act) and Labour Code policy alignment alongside licensed legal counsel.",
-      },
-    ],
-    relatedIndustries: [
-      { slug: "infrastructure-projects", label: "Infrastructure & Capital Projects" },
-      { slug: "global-capability-centers", label: "Global Capability Centers (GCCs)" },
-      { slug: "bfsi-fintech", label: "BFSI & FinTech" },
-    ],
-    faqs: [
-      {
-        q: "Do your advisory sprints include formal legal representation?",
-        a: "We deliver practical HR operational audits, CTC architecture, and DPDP workflow design, coordinating with licensed Indian labour and privacy counsel whenever formal legal sign-off is required.",
-      },
-      {
-        q: "Do you offer standalone background verification or corporate training?",
-        a: "Pre-hire verification readiness (via accredited BGV partners) and onboarding alignment are embedded directly into our hiring and advisory workflows rather than sold as standalone bureaus.",
       },
     ],
   },

@@ -49,7 +49,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     ],
     applicableServices: [
       { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
-      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+      { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
     ],
     faqs: [
@@ -147,7 +147,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     ],
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
-      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
     ],
     faqs: [
@@ -197,7 +197,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
-      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
     ],
     faqs: [
       {
@@ -205,8 +205,8 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
         a: "Yes. We conduct structured market mapping across both metro R&D hubs and Tier-2 industrial, EV, and manufacturing corridors.",
       },
       {
-        q: "How do you address 2026 Indian Labour Code compliance for contract specialists?",
-        a: "Our advisory and specialist staffing frameworks align engagement terms and statutory documentation with OSH and wage compliance requirements.",
+        q: "How do you address statutory compliance for contract specialists?",
+        a: "Our specialized contract staffing frameworks align contractor deployment terms and statutory payroll execution with Indian compliance requirements.",
       },
     ],
   },
@@ -344,7 +344,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
-      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
     ],
     faqs: [
       {
@@ -363,9 +363,9 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     shortName: "Infrastructure",
     seoTitle: "Infrastructure & EPC Leadership Hiring India",
     seoDescription:
-      "Leadership search, enterprise ERP/project-controls talent, and compliant workforce advisory for energy, transport, data-center, and EPC infrastructure firms.",
+      "Leadership search, enterprise ERP/project-controls talent, and specialized contract staffing for energy, transport, data-center, and EPC infrastructure firms.",
     h1: "Leadership and Technical Talent for Infrastructure and Capital Projects",
-    cardBlurb: "Data-center MEP, EPC project controls, clean energy grids, and OSH advisory.",
+    cardBlurb: "Data-center MEP, EPC project controls, clean energy grids, and contract engineering leads.",
     summary:
       "Hyperscale data centers, renewable energy grids, urban mobility, and EPC enterprises depend on disciplined project controls, specialized BIM/digital-twin talent, and compliant contractor frameworks.",
     challenges: [
@@ -392,7 +392,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     ],
     applicableServices: [
       { slug: "talent-acquisition", label: "Talent Acquisition & Executive Search" },
-      { slug: "hr-advisory", label: "Workforce & HR Operations Advisory" },
+      { slug: "rpo-gcc-hiring", label: "RPO & GCC Hiring Solutions" },
       { slug: "specialized-staffing", label: "Specialized Contract Staffing" },
     ],
     faqs: [
@@ -401,8 +401,8 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
         a: "Yes. We support data-center MEP, civil/structural PMC leadership, renewable grid specialists, and enterprise project-controls IT roles.",
       },
       {
-        q: "Do you support multi-state Labour Code and OSH compliance advisory?",
-        a: "Yes. Our Workforce & HR Operations Advisory helps infrastructure teams align specialist contractor onboarding and wage frameworks with Indian statutory requirements.",
+        q: "Can you deploy project-controls and engineering contractors across multi-state sites?",
+        a: "Yes. Our Specialized Contract Staffing practice onboard and deploys project-controls, QA, and MEP engineering contractors with audited statutory payroll compliance.",
       },
     ],
   },

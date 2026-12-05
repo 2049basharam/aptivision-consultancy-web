@@ -53,7 +53,7 @@ const INDUSTRY_ICONS = {
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Aptivision Consultancy",
-  absoluteTitle: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+  absoluteTitle: "Aptivision Consultancy | Talent Acquisition, RPO & Niche Tech Staffing",
   description:
     "Focused talent acquisition, executive search, Project RPO, GCC hiring, specialized contract staffing, and niche IT recruitment across SAP, Oracle, Salesforce, ServiceNow, ADP, AI/ML, IVR, and Cloud.",
   path: "/",
@@ -80,7 +80,7 @@ export default function HomePage() {
         <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-14 pb-10 lg:pt-20 lg:pb-12 space-y-10">
           <div className="max-w-3xl space-y-4">
             <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight text-white leading-[1.09]">
-              Focused Talent Acquisition, Niche Tech Staffing &amp; HR Advisory
+              Focused Talent Acquisition, RPO &amp; Niche Tech Staffing
             </h1>
 
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
@@ -119,7 +119,7 @@ export default function HomePage() {
                 Core Practices
               </div>
               <div className="mt-1 text-slate-100 font-medium leading-snug">
-                Executive Search, RPO &amp; GCC, Contract Staffing &amp; HR Advisory
+                Executive Search, RPO &amp; GCC Hiring &amp; Contract Staffing
               </div>
             </div>
             <div className="lg:border-l lg:border-white/15 lg:pl-6">
@@ -135,7 +135,7 @@ export default function HomePage() {
                 Governance
               </div>
               <div className="mt-1 text-slate-100 font-medium leading-snug">
-                DPDP Consent, 2026 Labour Codes &amp; 1-Day Response
+                DPDP Section 5/6 Consent &amp; 1-Day Practice Response
               </div>
             </div>
           </div>
@@ -227,7 +227,7 @@ export default function HomePage() {
                     03 / Our Services
                   </p>
                   <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
-                    Talent Acquisition, RPO &amp; GCC, Contract Staffing &amp; Advisory
+                    Talent Acquisition, RPO &amp; GCC Hiring &amp; Contract Staffing
                   </h2>
                 </div>
                 <Link
@@ -239,7 +239,7 @@ export default function HomePage() {
                 </Link>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                 {SERVICE_PILLARS.map((service) => (
                   <div
                     key={service.slug}

@@ -112,8 +112,8 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     authorName: "Rakshith Patalay",
     authorRole: "Founder & CEO, Aptivision Consultancy",
     relatedService: {
-      slug: "hr-advisory",
-      label: "Workforce & HR Operations Advisory",
+      slug: "talent-acquisition",
+      label: "Talent Acquisition & Executive Search",
     },
     relatedIndustry: { slug: "bfsi-fintech", label: "BFSI & FinTech" },
     keyTakeaways: [

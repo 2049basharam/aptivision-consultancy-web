@@ -8,9 +8,9 @@ import { CtaBanner } from "@/components/marketing/CtaBanner";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "HR & Recruitment Services",
+  title: "Recruitment & Staffing Services",
   description:
-    "Explore Aptivision Consultancy services: specialist talent acquisition, project RPO, GCC hiring, IT contract staffing, and HR advisory.",
+    "Explore Aptivision Consultancy services: specialist talent acquisition, project RPO, GCC hiring, and specialized IT contract staffing.",
   path: "/services",
 });
 
@@ -28,8 +28,9 @@ export default function ServicesOverviewPage() {
             </h1>
             <p className="text-lg text-ink-secondary leading-relaxed">
               Whether you are filling a single strategic leadership mandate, scaling a new Global
-              Capability Center, or aligning HR policies with evolving Indian labour regulations, our
-              engagements are structured around clear deliverables and measurable outcomes.
+              Capability Center, or deploying vetted contract specialists for urgent delivery
+              programs, our engagements are structured around clear deliverables and measurable
+              outcomes.
             </p>
             <div className="pt-2">
               <Link
@@ -94,7 +95,7 @@ export default function ServicesOverviewPage() {
       {/* Detailed Service Cards */}
       <section className="border-b border-hairline bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 space-y-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {SERVICE_PILLARS.map((service) => (
               <div
                 key={service.slug}

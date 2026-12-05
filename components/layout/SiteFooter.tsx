@@ -77,11 +77,6 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/services/hr-advisory" className="hover:text-white transition-colors">
-                  Workforce &amp; HR Operations Advisory
-                </Link>
-              </li>
-              <li>
                 <Link href="/approach" className="hover:text-white transition-colors">
                   Skill-Based Delivery Approach
                 </Link>

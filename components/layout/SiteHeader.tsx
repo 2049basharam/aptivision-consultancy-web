@@ -23,11 +23,6 @@ const SERVICES_MENU = [
     title: "Specialized Contract Staffing",
     desc: "Compliant IT, engineering, and functional specialists.",
   },
-  {
-    href: "/services/hr-advisory",
-    title: "Workforce & HR Operations Advisory",
-    desc: "Org architecture, pay mapping, and 2026 Labour Code readiness.",
-  },
 ];
 
 const INDUSTRIES_MENU = [

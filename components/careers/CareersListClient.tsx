@@ -54,7 +54,7 @@ export function CareersListClient({ jobs }: { jobs: PublicJobCard[] }) {
               Specialist Practice Bench &bull; Always Open
             </p>
             <h2 className="font-editorial text-2xl font-semibold text-ink">
-              Join Our Core Search, Niche Sourcing &amp; HR Advisory Network
+              Join Our Core Search, Niche Sourcing &amp; RPO Network
             </h2>
             <p className="text-sm text-ink-secondary leading-relaxed max-w-2xl">
               While we keep public requisitions selective to maintain principal-led quality, we
@@ -76,9 +76,9 @@ export function CareersListClient({ jobs }: { jobs: PublicJobCard[] }) {
               </p>
             </div>
             <div className="rounded-lg border border-hairline bg-surface p-3.5 space-y-1">
-              <div className="font-semibold text-ink">RPO Delivery &amp; HR Operations</div>
+              <div className="font-semibold text-ink">RPO Delivery &amp; Candidate Operations</div>
               <p className="text-ink-secondary">
-                Embedded hiring-pod leads, candidate-experience ops &amp; Labour Code specialists.
+                Embedded hiring-pod leads, coordination specialists &amp; DPDP-compliant staffing ops.
               </p>
             </div>
           </div>

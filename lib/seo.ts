@@ -13,7 +13,7 @@ export function buildPageMetadata(params: {
     params.absoluteTitle || `${params.title} | ${siteConfig.name}`;
   const ogAlt =
     params.title === siteConfig.name
-      ? `${siteConfig.name} — HR Advisory & Talent Acquisition`
+      ? `${siteConfig.name} — Talent Acquisition, RPO & Niche Tech Staffing`
       : `${siteConfig.name} — ${params.title}`;
 
   return {

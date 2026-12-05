@@ -37,11 +37,11 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(origin),
     title: {
-      default: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+      default: "Aptivision Consultancy | Talent Acquisition, RPO & Niche Tech Staffing",
       template: "%s | Aptivision Consultancy",
     },
     description:
-      "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+      "Specialist talent acquisition, executive search, Project RPO, GCC hiring, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
     icons: {
       icon: "/brand/aptivision-icon.svg",
       apple: "/brand/aptivision-consultancy-logo.png",
@@ -54,24 +54,24 @@ export async function generateMetadata(): Promise<Metadata> {
       locale: "en_IN",
       url: "/",
       siteName: siteConfig.name,
-      title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+      title: "Aptivision Consultancy | Talent Acquisition, RPO & Niche Tech Staffing",
       description:
-        "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+        "Specialist talent acquisition, executive search, Project RPO, GCC hiring, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
       images: [
         {
           url: "/brand/aptivision-og.png",
           type: "image/png",
           width: 1200,
           height: 630,
-          alt: "Aptivision Consultancy — HR Advisory & Talent Acquisition",
+          alt: "Aptivision Consultancy — Talent Acquisition, RPO & Niche Tech Staffing",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Aptivision Consultancy | HR Advisory & Talent Acquisition",
+      title: "Aptivision Consultancy | Talent Acquisition, RPO & Niche Tech Staffing",
       description:
-        "Integrated HR consulting, specialist recruitment, RPO, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
+        "Specialist talent acquisition, executive search, Project RPO, GCC hiring, and compliant contract staffing for Indian enterprises and Global Capability Centers.",
       images: ["/brand/aptivision-og.png"],
     },
   };
@@ -92,9 +92,9 @@ export default function RootLayout({
         logo: `${siteConfig.siteUrl}/brand/aptivision-consultancy-logo.png`,
         image: `${siteConfig.siteUrl}/brand/aptivision-og.png`,
         description:
-          "Independent HR consulting, executive search, Project RPO, GCC hiring, and specialized contract staffing firm headquartered in Hyderabad, India.",
+          "Independent talent acquisition, executive search, Project RPO, GCC hiring, and specialized contract staffing firm headquartered in Hyderabad, India.",
         disambiguatingDescription:
-          "Aptivision Consultancy is an independent HR advisory, talent acquisition, RPO, and staffing firm founded by Rakshith Patalay, operating separately from software, VMS, and SaaS technology companies.",
+          "Aptivision Consultancy is an independent talent acquisition, executive search, RPO, and specialized staffing firm founded by Rakshith Patalay, operating separately from software, VMS, and SaaS technology companies.",
         email: siteConfig.contact.email,
         telephone: siteConfig.contact.phoneDisplay,
         founder: {
@@ -117,8 +117,6 @@ export default function RootLayout({
           "Recruitment Process Outsourcing (RPO)",
           "Global Capability Center (GCC) Hiring",
           "Specialized Contract Staffing",
-          "Workforce & HR Operations Advisory",
-          "Indian Labour Code Compliance",
           "DPDP Act Candidate Data Protection",
         ],
         address: {

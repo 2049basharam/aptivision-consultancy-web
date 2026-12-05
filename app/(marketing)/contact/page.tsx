@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Contact & Consultation Request",
   description:
-    "Get in touch with Aptivision Consultancy to discuss permanent hiring, GCC recruitment, contract staffing, or HR advisory mandates.",
+    "Get in touch with Aptivision Consultancy to discuss permanent hiring, GCC recruitment, Project RPO, or contract staffing mandates.",
   path: "/contact",
 });
 
@@ -50,7 +50,7 @@ export default async function ContactPage({
             Start a Conversation With Our Advisory Team
           </h1>
           <p className="text-lg text-ink-secondary leading-relaxed">
-            Share your hiring goals, GCC expansion timeline, or HR operations challenge. A
+            Share your hiring goals, GCC expansion timeline, or specialized contract staffing need. A
             practice lead&mdash;never an automated bot&mdash;will review your brief and respond
             within one business day.
           </p>

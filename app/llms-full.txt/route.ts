@@ -43,7 +43,7 @@ export async function GET() {
   const lines = [
     `# ${siteConfig.name} — Complete Practice & Governance Reference`,
     "",
-    `Entity / Brand: ${siteConfig.name} (${siteConfig.legalEntityName}) — Independent HR consulting, executive search, RPO & staffing practice (distinct from software/SaaS ventures)`,
+    `Entity / Brand: ${siteConfig.name} (${siteConfig.legalEntityName}) — Independent talent acquisition, executive search, RPO & specialized staffing practice (distinct from software/SaaS ventures)`,
     `Headquarters: ${siteConfig.registeredAddress}`,
     `Founder & CEO: ${siteConfig.contact.founderName} (${siteConfig.contact.founderLinkedIn})`,
     `Primary Phone / WhatsApp: ${siteConfig.contact.phoneDisplay}`,

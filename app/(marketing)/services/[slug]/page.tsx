@@ -25,10 +25,6 @@ const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
     src: "/images/niche-tech-engineering.webp",
     alt: "Specialized cloud, ERP, and AI engineering project team in studio",
   },
-  "hr-advisory": {
-    src: "/images/consulting-library.webp",
-    alt: "Calm HR consulting advisory practice workspace",
-  },
 };
 
 export async function generateMetadata({

@@ -11,7 +11,6 @@ type ServiceIntent =
   | "TALENT_ACQUISITION"
   | "RPO_GCC"
   | "CONTRACT_STAFFING"
-  | "HR_ADVISORY"
   | "GENERAL";
 
 type Geography = "INDIA" | "INTERNATIONAL" | "BOTH";
@@ -33,11 +32,6 @@ const INTENT_OPTIONS: { value: ServiceIntent; label: string; desc: string }[] = 
     desc: "Vetted IT, cloud, data, or functional contractors.",
   },
   {
-    value: "HR_ADVISORY",
-    label: "Workforce & HR Operations Advisory",
-    desc: "Org design, pay mapping, and Labour Code readiness.",
-  },
-  {
     value: "GENERAL",
     label: "General Business Partnership",
     desc: "Multi-practice or exploratory enterprise inquiry.",
@@ -50,7 +44,6 @@ function mapInitialIntent(raw?: string): ServiceIntent {
   if (norm === "RPO_GCC" || norm === "RPO_GCC_HIRING") return "RPO_GCC";
   if (norm === "CONTRACT_STAFFING" || norm === "SPECIALIZED_STAFFING")
     return "CONTRACT_STAFFING";
-  if (norm === "HR_ADVISORY") return "HR_ADVISORY";
   return "TALENT_ACQUISITION";
 }
 
