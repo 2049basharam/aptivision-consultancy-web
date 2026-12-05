@@ -19,7 +19,7 @@ export function CtaBanner({
   return (
     <section
       id="contact-us"
-      className="bg-plum-ink text-white border-t border-white/10"
+      className="scroll-mt-20 bg-plum-ink text-white border-t border-white/10"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20 space-y-10">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">

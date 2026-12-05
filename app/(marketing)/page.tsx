@@ -172,7 +172,7 @@ export default function HomePage() {
       </section>
 
       {/* 2. Who We Are */}
-      <section id="who-we-are" className="border-b border-hairline bg-surface">
+      <section id="who-we-are" className="scroll-mt-20 border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-5">
@@ -232,7 +232,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. What We Do & How We Do It — Skill-Based Training & Learning */}
-      <section id="what-we-do" className="border-b border-hairline bg-canvas">
+      <section id="what-we-do" className="scroll-mt-20 border-b border-hairline bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-5 order-2 lg:order-1">
@@ -340,7 +340,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. Our Services + Specialized & Niche IT Technologies */}
-      <section id="services" className="border-b border-hairline bg-surface">
+      <section id="services" className="scroll-mt-20 border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-16">
           {/* Part A: Core Workforce Practices */}
           <div className="space-y-8">
@@ -475,7 +475,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. Industries We Serve (All 8 Core Sectors + GCC Integration) */}
-      <section id="industries" className="border-b border-hairline bg-canvas">
+      <section id="industries" className="scroll-mt-20 border-b border-hairline bg-canvas">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-2xl space-y-2">
@@ -534,7 +534,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. Our Values (Dark Architectural Feature Band) */}
-      <section id="values" className="bg-plum-ink text-white border-b border-white/10">
+      <section id="values" className="scroll-mt-20 bg-plum-ink text-white border-b border-white/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-10">
           <div className="max-w-2xl space-y-3">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
@@ -574,7 +574,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. Why Aptivision Consultancy (6 Differentiators) */}
-      <section id="why-aptivision" className="border-b border-hairline bg-surface-tint/60">
+      <section id="why-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface-tint/60">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-2xl space-y-2">
@@ -624,7 +624,7 @@ export default function HomePage() {
       </section>
 
       {/* 8. Life at Aptivision Consultancy */}
-      <section id="life-at-aptivision" className="border-b border-hairline bg-surface">
+      <section id="life-at-aptivision" className="scroll-mt-20 border-b border-hairline bg-surface">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">
