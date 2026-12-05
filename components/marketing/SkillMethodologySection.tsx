@@ -31,7 +31,7 @@ export function SkillMethodologySection({
                   <img
                     src="/images/gcc-engineering-studio.webp"
                     alt="Engineering and advisory specialists mapping technical capabilities on whiteboard"
-                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                   />
                 </div>

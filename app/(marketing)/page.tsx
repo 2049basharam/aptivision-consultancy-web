@@ -150,7 +150,7 @@ export default function HomePage() {
                     <img
                       src="/images/executive-advisory.webp"
                       alt="Senior executive advisors reviewing talent strategy in boardroom"
-                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                     />
                   </div>
@@ -302,7 +302,7 @@ export default function HomePage() {
                     <img
                       src="/images/infrastructure-telecom.webp"
                       alt="Telecom, supply chain, and enterprise infrastructure operations campus"
-                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
                   </div>
@@ -315,7 +315,7 @@ export default function HomePage() {
                     <img
                       src="/images/healthcare-enterprise.webp"
                       alt="Healthcare, life sciences, and BFSI leadership corridor"
-                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
                   </div>
@@ -417,7 +417,7 @@ export default function HomePage() {
                   <img
                     src="/images/why-aptivision-blueprint.webp"
                     alt="Executive advisors evaluating structured competency blueprints and organizational talent charts"
-                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                   />
                 </div>
@@ -520,7 +520,7 @@ export default function HomePage() {
                     <img
                       src="/images/consulting-library.webp"
                       alt="Aptivision Consultancy executive study lounge and collaborative advisory space"
-                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                     />
                   </div>

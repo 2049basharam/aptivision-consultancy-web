@@ -137,7 +137,7 @@ export default function AboutPage() {
               <img
                 src="/images/consulting-library.webp"
                 alt="Aptivision Consultancy practice lounge and advisory space"
-                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
             </div>

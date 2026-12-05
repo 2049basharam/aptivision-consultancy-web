@@ -86,7 +86,7 @@ export function NicheTechShowcase({
               <img
                 src="/images/niche-tech-engineering.webp"
                 alt="Enterprise software, ERP, cloud, and AI architects collaborating"
-                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
               />
             </div>
