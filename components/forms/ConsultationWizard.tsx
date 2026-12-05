@@ -318,7 +318,7 @@ export function ConsultationWizard({
               rows={4}
               value={projectScope}
               onChange={(e) => setProjectScope(e.target.value)}
-              placeholder="Example: Looking to hire 6 senior backend & cloud engineers in Hyderabad over Q1, or seeking advisory support on GCC compensation bands."
+              placeholder="Example: Looking to hire 6 senior SAP / Cloud engineers in Hyderabad over Q1, or scope a dedicated Project RPO pod for our GCC."
               className="w-full rounded-lg border border-hairline-strong bg-canvas px-3.5 py-2.5 text-sm text-ink"
             />
           </div>

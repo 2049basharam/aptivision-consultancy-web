@@ -20,7 +20,7 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     shortName: "Global Capability Centers",
     seoTitle: "GCC Hiring & Workforce Partner",
     seoDescription:
-      "Dedicated RPO, leadership search, and compensation advisory for multinational Global Capability Centers scaling across Hyderabad, Bengaluru, and Pune.",
+      "Dedicated RPO pods, leadership search, and niche IT hiring for multinational Global Capability Centers scaling across Hyderabad, Bengaluru, and Pune.",
     h1: "Workforce Strategy and Talent Scale for Global Capability Centers",
     cardBlurb: "Dedicated RPO pods, site leaders, and pay benchmarks for scaling hubs.",
     summary:

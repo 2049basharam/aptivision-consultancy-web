@@ -255,7 +255,7 @@ export const WHY_APTIVISION_PILLARS: WhyAptivisionItem[] = [
   {
     index: "05",
     title: "Customized Hiring Strategies",
-    detail: "Blended executive search, Project RPO pods, contract staffing, and advisory sprints.",
+    detail: "Blended executive search, Project RPO pods, and specialized contract staffing.",
     metric: "Tailored Pods",
   },
   {

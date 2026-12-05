@@ -21,7 +21,7 @@ export const siteConfig = {
     phoneDisplay: "+91-8143206723",
     phoneHref: "tel:+918143206723",
     whatsappHref:
-      "https://wa.me/918143206723?text=Hello%20Aptivision%20Consultancy%2C%20I%20would%20like%20to%20discuss%20a%20hiring%20or%20HR%20advisory%20requirement.",
+      "https://wa.me/918143206723?text=Hello%20Aptivision%20Consultancy%2C%20I%20would%20like%20to%20discuss%20a%20hiring%20or%20staffing%20mandate.",
     founderLinkedIn: "https://www.linkedin.com/in/rakshith-p-a21798225/",
     companyLinkedIn: "https://www.linkedin.com/company/aptivision-technologies",
     bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL || "",

@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = buildPageMetadata({
   title: "Internal Careers",
   description:
-    "Explore internal career opportunities at Aptivision Consultancy in HR consulting, specialist recruitment, delivery operations, and client advisory.",
+    "Explore internal career opportunities at Aptivision Consultancy in executive search, niche IT sourcing, Project RPO delivery, and client partnerships.",
   path: "/careers",
 });
 

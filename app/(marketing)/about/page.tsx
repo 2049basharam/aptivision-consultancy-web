@@ -52,9 +52,9 @@ export default function AboutPage() {
               Built on Engineering Precision. Focused on Human Capital Excellence.
             </h1>
             <p className="text-lg text-ink-secondary leading-relaxed">
-              Headquartered in Hyderabad, Telangana, Aptivision Consultancy is an integrated HR
-              advisory and talent solutions practice helping organizations across India and global
-              markets build resilient, high-performing teams.
+              Headquartered in Hyderabad, Telangana, Aptivision Consultancy is an independent
+              executive search, Project RPO, and specialized staffing practice helping
+              organizations across India and global markets build resilient, high-performing teams.
             </p>
             <div className="flex flex-wrap gap-4 pt-2">
               <Link
@@ -148,8 +148,8 @@ export default function AboutPage() {
                 </h2>
                 <p className="text-sm text-ink-secondary leading-relaxed">
                   <strong className="text-ink">{siteConfig.name}</strong> operates as an
-                  independent B2B human capital advisory, executive search, RPO, and specialized
-                  staffing practice founded by{" "}
+                  independent B2B executive search, Project RPO, and specialized staffing practice
+                  founded by{" "}
                   <strong className="text-ink">{siteConfig.contact.founderName}</strong>, separate
                   from software and SaaS technology ventures.
                 </p>

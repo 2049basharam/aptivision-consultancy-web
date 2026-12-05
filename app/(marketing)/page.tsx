@@ -156,8 +156,9 @@ export default function HomePage() {
                 </h2>
                 <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
                   Headquartered in Hyderabad with cross-border overlap across the US, UK, Europe,
-                  UAE, and Singapore, Aptivision Consultancy is an independent search, RPO, and HR
-                  advisory firm led directly by domain practitioners—never outsourced call desks.
+                  UAE, and Singapore, Aptivision Consultancy is an independent executive search,
+                  RPO, and specialized staffing firm led directly by domain practitioners—never
+                  outsourced call desks.
                 </p>
               </div>
 
