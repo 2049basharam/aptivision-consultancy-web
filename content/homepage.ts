@@ -37,28 +37,28 @@ export interface WhyAptivisionItem {
 
 export const COMPETE_ON_PILLARS: CompetePillar[] = [
   {
-    label: "01 / NICHE EXPERTISE",
+    label: "NICHE EXPERTISE",
     headline: "Specialist Tech & Functional Depth",
     detail: "Dedicated practices across ERP, Cloud, AI, and Voice—never generalist sourcing.",
   },
   {
-    label: "02 / CANDIDATE QUALITY",
+    label: "CANDIDATE QUALITY",
     headline: "3–5 Verified Shortlist Dossiers",
     detail: "Competency-mapped talent evidence replaces high-volume resume flooding.",
   },
   {
-    label: "03 / DELIVERY SPEED",
+    label: "DELIVERY SPEED",
     headline: "Pre-Mapped Corridor Execution",
     detail: "Curated permanent slates in 2–5 weeks and specialist contractors in 1–3 weeks.",
   },
   {
-    label: "04 / TRANSPARENCY",
+    label: "TRANSPARENCY",
     headline: "Unfiltered Market Telemetry",
     detail: "Open weekly pipeline visibility, pay benchmarks, and honest offer-risk signals.",
   },
   {
-    label: "05 / CLIENT RELATIONSHIP",
-    headline: "Principal-Owned Outcomes",
+    label: "CLIENT RELATIONSHIP",
+    headline: "Dedicated Search Ownership",
     detail: "Senior advisors lead calibration through Day-90 onboarding and retention.",
   },
 ];

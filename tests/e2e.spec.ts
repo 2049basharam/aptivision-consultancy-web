@@ -64,9 +64,9 @@ test.describe("Aptivision Consultancy E2E", () => {
       "Specialized & Niche IT Technologies",
       "Contact Centre & IVR",
       "Eight Core Sectors & Capability Hubs",
-      "05 / Our Values",
-      "06 / Why Aptivision Consultancy",
-      "07 / Life at Aptivision Consultancy",
+      "Our Values",
+      "Why Aptivision Consultancy",
+      "Life at Aptivision Consultancy",
     ]) {
       await expect(page.getByText(phrase).first()).toBeVisible();
     }

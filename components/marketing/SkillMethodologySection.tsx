@@ -7,7 +7,7 @@ import { ScrollReveal } from "@/components/motion/ScrollReveal";
 const MODULE_ICONS = [Target, CheckCircle2, GraduationCap, BookOpen];
 
 export function SkillMethodologySection({
-  eyebrow = "02 / What We Do & How We Do It",
+  eyebrow = "What We Do & How We Do It",
   heading = "Skill-Based Intelligence, Training & Continuous Learning",
   showApproachLink = true,
   sectionId = "what-we-do",
@@ -94,9 +94,7 @@ export function SkillMethodologySection({
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider bg-surface-tint text-brand group-hover:bg-plum-ink group-hover:text-white transition-colors">
-                        <span>{mod.step}</span>
-                        <span>/</span>
+                      <span className="inline-flex items-center rounded-md px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider bg-surface-tint text-brand group-hover:bg-plum-ink group-hover:text-white transition-colors">
                         <span>{mod.tag}</span>
                       </span>
                       <div className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 bg-surface-tint text-brand group-hover:bg-brand group-hover:text-white transition-colors">

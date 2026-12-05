@@ -17,7 +17,6 @@ export const siteConfig = {
     email: "Rakshith@aptivisiontechnologies.com",
     consultEmail: "consult@aptivisionconsultancy.com",
     careersEmail: "careers@aptivisionconsultancy.com",
-    grievanceEmail: "grievance@aptivisionconsultancy.com",
     phoneDisplay: "+91-9704613070",
     phoneHref: "tel:+919704613070",
     whatsappHref:

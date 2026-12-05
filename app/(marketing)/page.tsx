@@ -149,14 +149,14 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-3.5">
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                  01 / Who We Are
+                  Who We Are
                 </p>
                 <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
                   A Focused, Agile, and Accountable Recruitment Partner
                 </h2>
                 <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
                   Headquartered in Hyderabad with cross-border overlap across the US, UK, Europe,
-                  UAE, and Singapore, Aptivision Consultancy is an independent executive search,
+                  UAE, and Singapore, Aptivision Consultancy is a focused executive search,
                   RPO, and specialized staffing firm led directly by domain practitioners—never
                   outsourced call desks.
                 </p>
@@ -173,8 +173,8 @@ export default function HomePage() {
                     />
                   </div>
                   <div className="px-4 py-2.5 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-ink-secondary">
-                    <span>Principal-Led Delivery</span>
-                    <span className="text-brand font-semibold">Independent HR Practice</span>
+                    <span>Hyderabad Practice Desk</span>
+                    <span className="text-brand font-semibold">Domain-Specific Search</span>
                   </div>
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function HomePage() {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
                 <div className="max-w-2xl space-y-1">
                   <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                    03 / Our Services
+                    Our Services
                   </p>
                   <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
                     Talent Acquisition, RPO &amp; GCC Hiring &amp; Contract Staffing
@@ -241,15 +241,17 @@ export default function HomePage() {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-                {SERVICE_PILLARS.map((service) => (
+                {SERVICE_PILLARS.map((service, idx) => {
+                  const ServiceIcon = [Target, Building2, Layers][idx] ?? Target;
+                  return (
                   <div
                     key={service.slug}
                     className="bg-surface border border-hairline-strong/70 border-t-[3px] border-t-brand rounded-xl p-5 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-mono text-xs font-bold text-white bg-plum-ink px-2.5 py-0.5 rounded-md tracking-wide">
-                          {service.index}
+                        <span className="w-8 h-8 rounded-lg bg-plum-ink text-white flex items-center justify-center shrink-0">
+                          <ServiceIcon className="w-4 h-4" aria-hidden="true" />
                         </span>
                         <span className="font-mono text-[11px] font-semibold text-brand bg-surface-tint px-2.5 py-0.5 rounded-full whitespace-nowrap">
                           {service.timelineShort}
@@ -279,7 +281,8 @@ export default function HomePage() {
                       </Link>
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </ScrollReveal>
@@ -298,7 +301,7 @@ export default function HomePage() {
               <div className="lg:col-span-7 space-y-4">
                 <div className="space-y-1.5">
                   <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                    04 / Industries We Serve
+                    Industries We Serve
                   </p>
                   <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight">
                     Eight Core Sectors &amp; Capability Hubs
@@ -359,7 +362,7 @@ export default function HomePage() {
 
           <ScrollReveal delayMs={80}>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {industries.map((ind, idx) => {
+              {industries.map((ind) => {
                 const Icon =
                   INDUSTRY_ICONS[ind.slug as keyof typeof INDUSTRY_ICONS] ?? Cpu;
                 return (
@@ -369,14 +372,9 @@ export default function HomePage() {
                     className="bg-surface border border-hairline-strong/70 rounded-xl p-5 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-lg hover:border-brand hover:-translate-y-1 transition-all duration-300 group"
                   >
                     <div className="space-y-3">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="w-9 h-9 rounded-lg bg-surface-tint text-brand flex items-center justify-center shrink-0 group-hover:bg-brand group-hover:text-white transition-colors">
-                          <Icon className="w-4 h-4" aria-hidden="true" />
-                        </span>
-                        <span className="font-mono text-[10px] font-semibold text-ink-muted tracking-wider">
-                          {String(idx + 1).padStart(2, "0")}
-                        </span>
-                      </div>
+                      <span className="w-9 h-9 rounded-lg bg-surface-tint text-brand flex items-center justify-center shrink-0 group-hover:bg-brand group-hover:text-white transition-colors">
+                        <Icon className="w-4 h-4" aria-hidden="true" />
+                      </span>
                       <h3 className="text-base font-semibold text-ink group-hover:text-brand transition-colors leading-snug">
                         {ind.name}
                       </h3>
@@ -409,7 +407,7 @@ export default function HomePage() {
           <ScrollReveal>
             <div className="max-w-2xl space-y-2">
               <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-accent font-semibold">
-                05 / Our Values
+                Our Values
               </p>
               <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-white tracking-tight">
                 Principles That Govern Every Search &amp; Partnership
@@ -427,14 +425,9 @@ export default function HomePage() {
                     className="bg-white/[0.045] border border-white/12 border-t-2 border-t-brand-accent/65 rounded-xl p-6 flex flex-col justify-between space-y-4 hover:bg-white/[0.08] hover:border-brand-accent/60 hover:-translate-y-1 transition-all duration-300 group"
                   >
                     <div className="space-y-3">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="font-mono text-xs font-bold text-brand-accent bg-brand/35 border border-brand-accent/35 px-2.5 py-0.5 rounded-md">
-                          {val.code}
-                        </span>
-                        <span className="w-9 h-9 rounded-lg bg-brand-accent/15 border border-brand-accent/30 text-brand-accent flex items-center justify-center shrink-0 group-hover:bg-brand-accent group-hover:text-plum-ink transition-colors">
-                          <Icon className="w-4 h-4" aria-hidden="true" />
-                        </span>
-                      </div>
+                      <span className="w-9 h-9 rounded-lg bg-brand-accent/15 border border-brand-accent/30 text-brand-accent flex items-center justify-center shrink-0 group-hover:bg-brand-accent group-hover:text-plum-ink transition-colors">
+                        <Icon className="w-4 h-4" aria-hidden="true" />
+                      </span>
                       <div className="space-y-1">
                         <h3 className="font-editorial text-xl font-semibold text-white group-hover:text-brand-accent transition-colors">
                           {val.title}
@@ -462,7 +455,7 @@ export default function HomePage() {
             <ScrollReveal className="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
               <div className="space-y-1.5">
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                  06 / Why Aptivision Consultancy
+                  Why Aptivision Consultancy
                 </p>
                 <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
                   Six Structural Advantages for High-Stakes Hiring
@@ -504,7 +497,6 @@ export default function HomePage() {
                       <div className="flex-1 space-y-1">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <h3 className="text-base font-semibold text-ink">
-                            <span className="font-mono text-xs text-brand mr-2">{item.index}</span>
                             {item.title}
                           </h3>
                           <span className="font-mono text-[10px] uppercase tracking-wider font-semibold text-brand bg-surface-tint px-2 py-0.5 rounded">
@@ -532,7 +524,7 @@ export default function HomePage() {
               <div className="lg:col-span-6 space-y-5">
                 <div className="space-y-2">
                   <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand font-semibold">
-                    07 / Life at Aptivision Consultancy
+                    Life at Aptivision Consultancy
                   </p>
                   <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-ink tracking-tight leading-[1.15]">
                     Built for Mastery Over Boiler-Room Quotas

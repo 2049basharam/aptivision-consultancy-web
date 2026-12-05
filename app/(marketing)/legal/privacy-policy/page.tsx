@@ -60,7 +60,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-ink">4. Retention &amp; Grievance Contact</h2>
+          <h2 className="text-lg font-semibold text-ink">4. Retention &amp; Data Rights Contact</h2>
           <p>
             Internal career applications for unselected roles are automatically scheduled for purge
             or anonymization after 180 days unless you separately opt in to our 12-month internal
@@ -69,8 +69,8 @@ export default function PrivacyPolicyPage() {
               DPDP Data Protection &amp; Rights Notice
             </Link>{" "}
             or email{" "}
-            <a href={`mailto:${siteConfig.contact.grievanceEmail}`} className="text-brand underline">
-              {siteConfig.contact.grievanceEmail}
+            <a href={`mailto:${siteConfig.contact.email}`} className="text-brand underline">
+              {siteConfig.contact.email}
             </a>
             .
           </p>

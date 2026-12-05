@@ -219,7 +219,6 @@ export default async function ServiceDetailPage({
                     key={st.step}
                     className="p-6 rounded-xl border border-hairline bg-canvas space-y-1.5"
                   >
-                    <div className="font-mono text-xs font-bold text-brand">STAGE {st.step}</div>
                     <h3 className="text-base font-semibold text-ink">{st.title}</h3>
                     <p className="text-sm text-ink-secondary leading-relaxed">{st.detail}</p>
                   </div>

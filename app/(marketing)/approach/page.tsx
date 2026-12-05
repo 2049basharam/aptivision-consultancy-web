@@ -84,7 +84,9 @@ export default function ApproachPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {OPERATING_PRINCIPLES.map((p) => (
               <div key={p.code} className="p-7 rounded-xl border border-hairline bg-canvas space-y-3">
-                <span className="font-mono text-xs font-bold text-brand">PRINCIPLE {p.code}</span>
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-brand">
+                  Core Standard
+                </span>
                 <h3 className="text-lg font-semibold text-ink">{p.title}</h3>
                 <p className="text-sm text-ink-secondary leading-relaxed">{p.desc}</p>
               </div>

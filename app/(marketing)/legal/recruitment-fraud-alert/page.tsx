@@ -42,8 +42,8 @@ export default function RecruitmentFraudAlertPage() {
           <li>
             To report suspicious outreach impersonating {siteConfig.name}, forward screenshots or
             sender details immediately to{" "}
-            <a href={`mailto:${siteConfig.contact.grievanceEmail}`} className="text-brand underline">
-              {siteConfig.contact.grievanceEmail}
+            <a href={`mailto:${siteConfig.contact.email}`} className="text-brand underline">
+              {siteConfig.contact.email}
             </a>{" "}
             or call {siteConfig.contact.phoneDisplay}.
           </li>

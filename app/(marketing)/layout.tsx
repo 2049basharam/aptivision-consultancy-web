@@ -1,6 +1,7 @@
 import React from "react";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { RecruitmentFraudPopup } from "@/components/layout/RecruitmentFraudPopup";
 
 export default function MarketingLayout({
   children,
@@ -10,6 +11,7 @@ export default function MarketingLayout({
       <SiteHeader />
       <main className="flex-1">{children}</main>
       <SiteFooter />
+      <RecruitmentFraudPopup />
     </>
   );
 }

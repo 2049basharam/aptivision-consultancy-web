@@ -15,8 +15,8 @@ export function SiteFooter() {
               <BrandLogo inverted />
             </Link>
             <p className="text-sm text-slate-300 leading-relaxed">
-              An integrated HR consulting, talent acquisition, and specialist workforce partner
-              helping Indian enterprises and Global Capability Centers build high-performing teams.
+              A focused talent acquisition, Project RPO, and specialized staffing partner helping
+              Indian enterprises and Global Capability Centers build high-performing teams.
             </p>
             <div className="space-y-2 pt-1 text-xs text-slate-300 font-mono">
               <div className="flex items-start gap-2">
@@ -192,8 +192,6 @@ export function SiteFooter() {
                   <span className="font-mono">{siteConfig.cin}</span>
                 </>
               ) : null}
-              <span className="mx-2">&bull;</span>
-              <span>Grievance Officer: {siteConfig.contact.grievanceEmail}</span>
             </div>
             <div>&copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</div>
           </div>

@@ -144,12 +144,11 @@ export default function AboutPage() {
 
             <div className="space-y-3">
                 <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-ink">
-                  Governance &amp; Independent Practice Charter
+                  Governance &amp; Practice Charter
                 </h2>
                 <p className="text-sm text-ink-secondary leading-relaxed">
-                  <strong className="text-ink">{siteConfig.name}</strong> operates as an
-                  independent executive search, Project RPO, and specialized staffing practice
-                  founded by{" "}
+                  <strong className="text-ink">{siteConfig.name}</strong> operates as a dedicated
+                  executive search, Project RPO, and specialized staffing practice founded by{" "}
                   <strong className="text-ink">{siteConfig.contact.founderName}</strong>, separate
                   from software and SaaS technology ventures.
                 </p>
@@ -168,8 +167,8 @@ export default function AboutPage() {
                 <ShieldCheck className="w-5 h-5 text-brand" />
                 <h3 className="text-sm font-semibold text-ink">Statutory &amp; Anti-Fraud Rigor</h3>
                 <p className="text-xs text-ink-secondary leading-relaxed">
-                  DPDP Act Section 5/6 consent hygiene, 2026 Labour Code readiness, and zero
-                  candidate placement fees.
+                  DPDP Act Section 5/6 consent hygiene, audited contractor statutory compliance,
+                  and zero candidate placement fees.
                 </p>
               </div>
             </div>

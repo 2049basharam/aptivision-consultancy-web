@@ -57,9 +57,10 @@ export function CareersListClient({ jobs }: { jobs: PublicJobCard[] }) {
               Join Our Core Search, Niche Sourcing &amp; RPO Network
             </h2>
             <p className="text-sm text-ink-secondary leading-relaxed max-w-2xl">
-              While we keep public requisitions selective to maintain principal-led quality, we
-              continuously evaluate practitioners across three internal growth tracks in Hyderabad
-              and hybrid locations. Submit your CV directly below for confidential consideration.
+              While we keep public requisitions selective to maintain candidate evaluation quality,
+              we continuously evaluate practitioners across three internal growth tracks in
+              Hyderabad and hybrid locations. Submit your CV directly below for confidential
+              consideration.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">

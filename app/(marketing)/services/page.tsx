@@ -101,9 +101,9 @@ export default function ServicesOverviewPage() {
                 key={service.slug}
                 className="bg-surface border border-hairline rounded-xl p-7 space-y-5"
               >
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2">
                   <span className="font-mono text-xs font-semibold text-brand bg-surface-tint px-2.5 py-1 rounded">
-                    {service.index}
+                    {service.timelineShort}
                   </span>
                   <span className="text-xs font-mono text-ink-muted">
                     {service.commercialModel}

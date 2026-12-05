@@ -21,8 +21,7 @@ export default function DpdpPage() {
           Data Protection, Candidate Consent &amp; Rights Request
         </h1>
         <p className="font-mono text-xs text-ink-muted">
-          Notice Version: {siteConfig.dpdpNoticeVersion} &bull; Grievance Officer:{" "}
-          {siteConfig.contact.grievanceEmail}
+          Notice Version: {siteConfig.dpdpNoticeVersion}
         </p>
 
         <section className="space-y-2 pt-2">
@@ -62,13 +61,9 @@ export default function DpdpPage() {
           <p>
             To access, correct, withdraw consent, or request erasure of your personal data, email{" "}
             <a
-              href={`mailto:${siteConfig.contact.grievanceEmail}?subject=DPDP%20Data%20Principal%20Request`}
+              href={`mailto:${siteConfig.contact.email}?subject=DPDP%20Data%20Principal%20Request`}
               className="text-brand font-semibold underline"
             >
-              {siteConfig.contact.grievanceEmail}
-            </a>{" "}
-            or{" "}
-            <a href={`mailto:${siteConfig.contact.email}`} className="text-brand underline">
               {siteConfig.contact.email}
             </a>{" "}
             from your registered email address.

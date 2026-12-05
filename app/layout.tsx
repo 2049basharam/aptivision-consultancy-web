@@ -92,9 +92,9 @@ export default function RootLayout({
         logo: `${siteConfig.siteUrl}/brand/aptivision-consultancy-logo.png`,
         image: `${siteConfig.siteUrl}/brand/aptivision-og.png`,
         description:
-          "Independent talent acquisition, executive search, Project RPO, GCC hiring, and specialized contract staffing firm headquartered in Hyderabad, India.",
+          "Dedicated talent acquisition, executive search, Project RPO, GCC hiring, and specialized contract staffing firm headquartered in Hyderabad, India.",
         disambiguatingDescription:
-          "Aptivision Consultancy is an independent talent acquisition, executive search, RPO, and specialized staffing firm founded by Rakshith Patalay, operating separately from software, VMS, and SaaS technology companies.",
+          "Aptivision Consultancy is a dedicated talent acquisition, executive search, RPO, and specialized staffing firm founded by Rakshith Patalay, operating separately from software, VMS, and SaaS technology companies.",
         email: siteConfig.contact.email,
         telephone: siteConfig.contact.phoneDisplay,
         founder: {
